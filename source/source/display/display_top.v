@@ -1,0 +1,162 @@
+module  display_top #(
+    parameter ADC_BASE_WIDTH = 12
+)(
+    input        sys_clk,
+    input        sys_rst_n,
+
+//ADC底层驱动接口
+    input [ADC_BASE_WIDTH-1:0]  adc_base_data,
+    input adc_base_clk,
+
+//串口调整参数
+    input [31:0] sample_div_in,//运行时请求的每桶样本数 初始10
+    input [11:0] trigger_level_in,//触发电平选择 初始2048
+    input acq_mode,//0 = 触发采集, 1 = 自由采集
+    input edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
+   
+//hdmi接口 
+    output       tmds_clk_p,    // TMDS 时钟通道
+    output       tmds_clk_n,
+    output [2:0] tmds_data_p,   // TMDS 数据通道
+    output [2:0] tmds_data_n
+);
+
+//wire define
+wire          pixel_clk;
+wire          pixel_clk_5x;
+wire          clk_locked;
+
+wire  [10:0]  pixel_xpos_w;
+wire  [10:0]  pixel_ypos_w;
+wire  [23:0]  pixel_data_w;
+
+wire          video_hs;
+wire          video_vs;
+wire          video_de;
+wire  [23:0]  video_rgb;
+
+//*****************************************************
+//**                    main code
+//*****************************************************
+
+//例化 PLL IP核 用于hdmi显示
+hdmi_clk hdmi_clk_m0 (
+  .pll_rst          (~sys_rst_n    ),      // input
+  .clkin1           (sys_clk       ),        // input
+  .pll_lock         (clk_locked    ),    // output
+  .clkout0          (pixel_clk     ),      // output pixel_clk_74_25m
+  .clkout1          (pixel_clk_5x  )       // output pixel_clk_x5_371_25m
+);
+
+
+//例化视频显示驱动模块
+video_driver  u_video_driver(
+    .pixel_clk      ( pixel_clk    ),
+    .sys_rst_n      ( sys_rst_n    ),
+
+    .video_hs       ( video_hs     ),
+    .video_vs       ( video_vs     ),
+    .video_de       ( video_de     ),
+    .video_rgb      ( video_rgb    ),
+	.data_req		(),
+
+    .pixel_xpos     ( pixel_xpos_w ),
+    .pixel_ypos     ( pixel_ypos_w ),
+	.pixel_data     ( pixel_data_w )
+);
+
+
+//例化HDMI驱动模块
+dvi_transmitter_top u_rgb2dvi_0(
+    .pclk           (pixel_clk),
+    .pclk_x5        (pixel_clk_5x),
+    .reset_n        (sys_rst_n &clk_locked  ),
+                
+    .video_din      (video_rgb),
+    .video_hsync    (video_hs), 
+    .video_vsync    (video_vs),
+    .video_de       (video_de),
+                
+    .tmds_clk_p     (tmds_clk_p),
+    .tmds_clk_n     (tmds_clk_n),
+    .tmds_data_p    (tmds_data_p),
+    .tmds_data_n    (tmds_data_n)                        
+    );
+
+
+
+//调整示波器采集模式（自由、触发），同步时钟域
+wire [2*ADC_BASE_WIDTH-1:0]      display_data;
+wire frame_start = (pixel_xpos_w==0) && (pixel_ypos_w==0);
+
+adc_data_send_to_display #(
+    .DATA_W(ADC_BASE_WIDTH),               // ADC 位宽
+    .COLUMNS(1024)            // HDMI 有效列数
+)   adc_data_send_to_display_m0(
+    .sys_rst_n(sys_rst_n),         // 异步低电复位（全模块使用）
+    // 写域（ADC 时钟域）
+    .adc_clk(adc_base_clk),           // ADC 时钟（写域）
+    .sample_in(adc_base_data),         // ADC 采样（始终有效）
+    .sample_div_in(sample_div_in),     // 运行时请求的每桶样本数
+    .trigger_level_in(trigger_level_in),  // 触发电平（运行时可调）
+    .acq_mode(acq_mode),          // 0 = 触发采集, 1 = 自由采集（free-run）
+    .trig_en(1),           // 当 acq_mode==0 时是否启用触发检测（1=使能）
+    .edge_sel(edge_sel),          // 0 = 上升沿触发, 1 = 下降沿触发
+    .auto_trig_en(1),      // 自动触发使能（超时后强制触发）
+    // 读域（HDMI 时钟域）
+    .dpram_rd_clk(sys_clk),      // 读时钟（HDMI 像素时钟）
+    .hdmi_x(pixel_xpos_w),          // 当前 HDMI 列（0..COLUMNS-1）
+    // 输出：读域直接获得打包数据 {min,max}（宽度 = 2*DATA_W）
+    .frame_start(frame_start),
+    .display_data(display_data)
+);
+
+//数据预处理
+wire [2*ADC_BASE_WIDTH-1:0] ch1_display_data;
+wave_preprocessing #(
+    .DATA_W(ADC_BASE_WIDTH)   // 9–16 任意值
+)wave_preprocessing_m0(
+    .sys_clk_50m(sys_clk),
+    .sys_rst_n(sys_rst_n),
+    .ch1_initial_data(display_data),
+    .ch2_initial_data(),
+    .ch1_gain_select(4'd5),
+    .ch2_gain_select(),
+    .ch1_offset_select(4'd5),
+    .ch2_offset_select(),
+    .ch1_display_data(ch1_display_data),
+    .ch2_display_data()
+);
+
+//绘图只取高9位
+wire [8:0] ch1_min = display_data[23:15];
+wire [8:0] ch1_max = display_data[11:3];
+wire [10:0]  meas_col_pos = 11'd680;
+wire [10:0]  meas_row_pos = 11'd220;
+wire trigger_on = acq_mode;
+wire [31:0]  timebase_ms = 32'd100;
+
+//真正绘图的模块
+osc_ui_display #(
+   .DATA_W(9)    // 默认显示高9位
+)osc_ui_display_m0(
+    .pixel_clk(pixel_clk),
+    .sys_rst_n(sys_rst_n),
+    .column(pixel_xpos_w),    // 当前像素横坐标 (0..1279)
+    .row(pixel_ypos_w),       // 当前像素纵坐标 (0..719)
+    .vga_rgb888(pixel_data_w), // RGB888 输出
+
+    //参数显示
+    .meas_col_pos(meas_col_pos),
+    .meas_row_pos(meas_row_pos),
+    .trigger_on(trigger_on),
+    .timebase_ms(timebase_ms),
+
+    // 每列对应的 min/max（外部按 column 把对应列的数据驱动到本模块）
+    .ch1_min(9'd400),
+    .ch1_max(9'd410),
+    .ch2_min(ch1_min),    // 可选：第二通道
+    .ch2_max(ch1_max)
+);
+
+endmodule 

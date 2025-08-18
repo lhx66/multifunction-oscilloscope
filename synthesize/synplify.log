@@ -1,0 +1,28 @@
+
+Inputs and Outputs :
++-------------------------------------------------------------------------------------------------------------+
+| Type       | File Name                                                                                     
++-------------------------------------------------------------------------------------------------------------+
+| Input      | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/source/adc_base_drive.v                  
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/source/paradef.v                         
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/ipcore/adc_base_pll/adc_base_pll.idf     
+| Output     | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/synthesize/snr.db                        
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/synthesize/synplify.log                  
++-------------------------------------------------------------------------------------------------------------+
+
+
+Flow Command: synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -system_verilog -include_path {C:/Users/lhx/Desktop/digital wave/digital_wave_test1	} -selected_syn_tool_opt 1 -top_module adc_base_drive
+
+Inputs and Outputs :
++-------------------------------------------------------------------------------------------------------------+
+| Type       | File Name                                                                                     
++-------------------------------------------------------------------------------------------------------------+
+| Input      | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/source/adc_base_drive.v                  
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/source/paradef.v                         
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/ipcore/adc_base_pll/adc_base_pll.idf     
+| Output     | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/synthesize/snr.db                        
+|            | C:/Users/lhx/Desktop/digital wave/digital_wave_test1/synthesize/synplify.log                  
++-------------------------------------------------------------------------------------------------------------+
+
+
+Flow Command: synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -system_verilog -include_path {C:/Users/lhx/Desktop/digital wave/digital_wave_test1	} -selected_syn_tool_opt 1 -top_module adc_base_drive

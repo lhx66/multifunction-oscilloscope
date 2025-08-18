@@ -1,0 +1,1343 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<tables>
+    <table id="synthesize_runtime" title="Synthesize Runtime &amp; Memory" column_number="7">
+        <column_headers>
+            <data>Cpu Time</data>
+            <data>Process Cpu Time</data>
+            <data>Real Time</data>
+            <data>Peak Memory (MB)</data>
+            <data>Operation System</data>
+            <data>CPU</data>
+            <data>RAM(GB)</data>
+        </column_headers>
+        <row>
+            <data>0h:0m:8s</data>
+            <data>0h:0m:9s</data>
+            <data>0h:0m:12s</data>
+            <data>388</data>
+            <data>WINDOWS 10 x86_64</data>
+            <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
+            <data>16</data>
+        </row>
+    </table>
+    <table id="synthesize_messages" title="Synthesize Messages" column_number="1">
+        <column_headers/>
+        <row>
+            <data message="5">ConstraintEditor-4026: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 26)] PAP_IO_DIRECTION is already defined in p:uart_tx, new value OUTPUT will overwrite the current value.</data>
+        </row>
+        <row>
+            <data message="5">ConstraintEditor-4026: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 27)] PAP_IO_LOC is already defined in p:uart_tx, new value T11 will overwrite the current value.</data>
+        </row>
+        <row>
+            <data message="5">ConstraintEditor-4026: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 28)] PAP_IO_VCCIO is already defined in p:uart_tx, new value 3.3 will overwrite the current value.</data>
+        </row>
+        <row>
+            <data message="5">ConstraintEditor-4026: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 29)] PAP_IO_STANDARD is already defined in p:uart_tx, new value LVCMOS33 will overwrite the current value.</data>
+        </row>
+        <row>
+            <data message="5">ConstraintEditor-4031: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 24)] BUS_KEEPER attribute have been defined already, current attribute PAP_IO_NONE will overwrite the old attribute PAP_IO_PULLUP.</data>
+        </row>
+        <row>
+            <data message="6">ConstraintEditor-2002: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 50)] | Port hdmi_data_n[0] has been placed at location J3, whose type is share pin.</data>
+        </row>
+        <row>
+            <data message="6">ConstraintEditor-2002: [C:/Users/lhx/Desktop/digital_wave_test1/source/osc_top.fdc(line number: 71)] | Port hdmi_data_p[0] has been placed at location J1, whose type is share pin.</data>
+        </row>
+        <row>
+            <data message="6">SDC-2025: Clock source 'n:display_top_m0/hdmi_clk_m0/clkout1' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
+        </row>
+        <row>
+            <data message="6">SDC-2025: Clock source 'n:display_top_m0/hdmi_clk_m0/clkout0' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
+        </row>
+        <row>
+            <data message="6">SDC-2025: Clock source 'n:adc_base_driver_m0/adc_base_pll_m0/clkout0' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
+        </row>
+        <row>
+            <data message="6">SDC-2025: Clock source 'n:dds_m0/dds_clk_m0/clkout0' need a clock constraint, please use 'create_clock' or 'create_generate_clock' to generate.</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on adc_base_driver_m0/N0 (bmsREDAND).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N326 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N327 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N328 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N329 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N330 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N331 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N332 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N333 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Constant propagation done on command_control_m0/N334 (bmsWIDEINV).</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsLT inst N6190 that is redundant to N6165</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsLT inst N3144 that is redundant to N3119</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsLT inst N1047 that is redundant to N1022</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsLT inst N5032 that is redundant to N5007</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'sample_div_in_fsm[31:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'sample_div_in_fsm[31:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  command_control_m0/sample_div_in[31] command_control_m0/sample_div_in[30] command_control_m0/sample_div_in[29] command_control_m0/sample_div_in[28] command_control_m0/sample_div_in[27] command_control_m0/sample_div_in[26] command_control_m0/sample_div_in[25] command_control_m0/sample_div_in[24] command_control_m0/sample_div_in[23] command_control_m0/sample_div_in[22] command_control_m0/sample_div_in[21] command_control_m0/sample_div_in[20] command_control_m0/sample_div_in[19] command_control_m0/sample_div_in[18] command_control_m0/sample_div_in[17] command_control_m0/sample_div_in[16] command_control_m0/sample_div_in[15] command_control_m0/sample_div_in[14] command_control_m0/sample_div_in[13] command_control_m0/sample_div_in[12] command_control_m0/sample_div_in[11] command_control_m0/sample_div_in[10] command_control_m0/sample_div_in[9] command_control_m0/sample_div_in[8] command_control_m0/sample_div_in[7] command_control_m0/sample_div_in[6] command_control_m0/sample_div_in[5] command_control_m0/sample_div_in[4] command_control_m0/sample_div_in[3] command_control_m0/sample_div_in[2] command_control_m0/sample_div_in[1] command_control_m0/sample_div_in[0]</data>
+        </row>
+        <row>
+            <data message="4">to  command_control_m0/sample_div_in_reg[4] command_control_m0/sample_div_in_reg[3] command_control_m0/sample_div_in_reg[2] command_control_m0/sample_div_in_reg[1] command_control_m0/sample_div_in_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">00000000000000000000000000000001 =&gt; 00001</data>
+        </row>
+        <row>
+            <data message="4">00000000000000000000000000001010 =&gt; 00010</data>
+        </row>
+        <row>
+            <data message="4">00000000000000000000000001100100 =&gt; 00100</data>
+        </row>
+        <row>
+            <data message="4">00000000000000000000001111101000 =&gt; 01000</data>
+        </row>
+        <row>
+            <data message="4">00000000000000000010011100010000 =&gt; 10000</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'state_fsm[3:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'state_fsm[3:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  command_control_m0/state[3] command_control_m0/state[2] command_control_m0/state[1] command_control_m0/state[0]</data>
+        </row>
+        <row>
+            <data message="4">to  command_control_m0/state_reg[2] command_control_m0/state_reg[1] command_control_m0/state_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">0000 =&gt; 001</data>
+        </row>
+        <row>
+            <data message="4">0001 =&gt; 010</data>
+        </row>
+        <row>
+            <data message="4">0010 =&gt; 100</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'state_fsm[2:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'state_fsm[2:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  command_control_m0/uart_rx_inst/state[2] command_control_m0/uart_rx_inst/state[1] command_control_m0/uart_rx_inst/state[0]</data>
+        </row>
+        <row>
+            <data message="4">to  command_control_m0/uart_rx_inst/state_reg[4] command_control_m0/uart_rx_inst/state_reg[3] command_control_m0/uart_rx_inst/state_reg[2] command_control_m0/uart_rx_inst/state_reg[1] command_control_m0/uart_rx_inst/state_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">001 =&gt; 00001</data>
+        </row>
+        <row>
+            <data message="4">010 =&gt; 00010</data>
+        </row>
+        <row>
+            <data message="4">011 =&gt; 00100</data>
+        </row>
+        <row>
+            <data message="4">100 =&gt; 01000</data>
+        </row>
+        <row>
+            <data message="4">101 =&gt; 10000</data>
+        </row>
+        <row>
+            <data message="4">Encoding type of FSM 'state_fsm[2:0]' is: onehot.</data>
+        </row>
+        <row>
+            <data message="4">Encoding table of FSM 'state_fsm[2:0]':</data>
+        </row>
+        <row>
+            <data message="4">from  command_control_m0/uart_tx_inst/state[2] command_control_m0/uart_tx_inst/state[1] command_control_m0/uart_tx_inst/state[0]</data>
+        </row>
+        <row>
+            <data message="4">to  command_control_m0/uart_tx_inst/state_reg[3] command_control_m0/uart_tx_inst/state_reg[2] command_control_m0/uart_tx_inst/state_reg[1] command_control_m0/uart_tx_inst/state_reg[0]</data>
+        </row>
+        <row>
+            <data message="4">001 =&gt; 0001</data>
+        </row>
+        <row>
+            <data message="4">010 =&gt; 0010</data>
+        </row>
+        <row>
+            <data message="4">011 =&gt; 0100</data>
+        </row>
+        <row>
+            <data message="4">100 =&gt; 1000</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 1 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 3 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 4 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 5 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 6 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 7 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 8 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 9 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 10 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 11 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 12 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 13 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 14 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 15 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 21 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 22 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 26 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 27 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 30 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 36 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 37 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 45 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 53 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 62 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 70 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 86 that is stuck at constant 1.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 103 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 105 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 111 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 112 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 113 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 115 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 119 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 120 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 121 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 122 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 123 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 124 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 125 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 126 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst send_data[127:0] at 127 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst freq_adj[7:0] at 3 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst ch1_shift_tmp[17:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst ch1_shift_tmp_max[17:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst ch2_shift_tmp[17:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst ch2_shift_tmp_max[17:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_shift_tmp[17:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_shift_tmp_max[17:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_display_data[23:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_max_final[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_min_final[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_offset_data[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_offset_data_max[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_shift_tmp[17:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch2_shift_tmp_max[17:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_display_data[23:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_max_final[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_min_final[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_offset_data[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'wave_preprocessing_m0/ch1_offset_data_max[11:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 11 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 12 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 14 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 15 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 16 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 18 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 19 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 20 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 21 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 22 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 23 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 24 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 25 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 26 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 27 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 28 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 29 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 30 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31:0] at 31 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_max[8:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_max[8:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_max[8:0] at 5 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_max[8:0] at 6 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 3 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 5 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/osc_ui_display_m0/r_ch1_min[8:0] at 6 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/c0_q that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/c1_q that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/c0_q that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/c1_q that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/prev_sample[11:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/prev_sample[11:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/prev_sample[11:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/prev_sample[11:0] at 3 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/c0_reg that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/c1_reg that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/c0_reg that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/c1_reg that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 11 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 12 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 15 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 20 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 21 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 22 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 23 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 24 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 25 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 26 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 27 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 28 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 29 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 30 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 31 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/de_q that is redundant to display_top_m0/u_rgb2dvi_0/encoder_b/de_q</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/de_q that is redundant to display_top_m0/u_rgb2dvi_0/encoder_b/de_q</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_g/de_reg that is redundant to display_top_m0/u_rgb2dvi_0/encoder_b/de_reg</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsWIDEDFFRSE inst display_top_m0/u_rgb2dvi_0/encoder_r/de_reg that is redundant to display_top_m0/u_rgb2dvi_0/encoder_b/de_reg</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/cur_max[11:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/packed_write_data[23:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[23:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 14 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 16 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 17 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 18 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31:0] at 19 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="4">Removed inst display_top_m0/u_rgb2dvi_0/serializer_clk/bit_cnt[2:0] which is redundant to display_top_m0/u_rgb2dvi_0/serializer_g/bit_cnt[2:0] (type bmsWIDEDFFRSE)</data>
+        </row>
+        <row>
+            <data message="4">Removed inst display_top_m0/u_rgb2dvi_0/serializer_b/bit_cnt[2:0] which is redundant to display_top_m0/u_rgb2dvi_0/serializer_g/bit_cnt[2:0] (type bmsWIDEDFFRSE)</data>
+        </row>
+        <row>
+            <data message="5">pmux inst 'display_top_m0/osc_ui_display_m0/N574[3:0]_8' has no active select, tie output to 0</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsDPRAM inst display_top_m0/osc_ui_display_m0/N4495 that is redundant to display_top_m0/osc_ui_display_m0/N4238</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsDPRAM inst display_top_m0/osc_ui_display_m0/N2911 that is redundant to display_top_m0/osc_ui_display_m0/N2140</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsDPRAM inst display_top_m0/osc_ui_display_m0/N4752 that is redundant to display_top_m0/osc_ui_display_m0/N2140</data>
+        </row>
+        <row>
+            <data message="4">Removed bmsREDOR inst display_top_m0/osc_ui_display_m0/N5874_or that is redundant to display_top_m0/osc_ui_display_m0/N5699_or</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst command_control_m0/trigger_level_in[11:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst command_control_m0/trigger_level_in[11:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFPATCE inst command_control_m0/trigger_level_in[11:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/trigger_level[11:0] at 0 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/trigger_level[11:0] at 1 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Removed bmsWIDEDFFCPE inst display_top_m0/adc_data_send_to_display_m0/trigger_level[11:0] at 2 that is stuck at constant 0.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/rx_cnt[3:0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[4]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[5]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[6]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[7]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[8]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[9]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[10]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[11]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[12]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[13]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[15]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[21]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[22]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[26]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[27]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[30]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[36]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[37]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[45]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[53]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[62]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[70]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[86]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[103]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[105]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[111]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[112]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[113]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[115]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[119]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[120]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[121]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[122]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[123]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[124]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[125]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[126]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/send_data[127]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/trigger_level_in[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/trigger_level_in[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'command_control_m0/trigger_level_in[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'dds_m0/u_da_wave_send/freq_adj[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'dds_m0/u_da_wave_send/freq_adj[4]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'dds_m0/u_da_wave_send/freq_adj[5]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'dds_m0/u_da_wave_send/freq_adj[6]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'dds_m0/u_da_wave_send/freq_adj[7]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_max[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_max[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_max[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_max[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_min[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_min[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/cur_min[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[12]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[13]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/display_data_reg[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[13]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data[15]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[13]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/packed_write_data_reg[15]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/prev_sample[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/prev_sample[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/prev_sample[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/prev_sample[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][12]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][13]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/ram_q_stage[0][14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[11]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[12]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[15]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[16]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[17]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[18]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[19]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[20]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[21]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[22]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[23]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[24]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[25]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[26]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[27]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[28]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[29]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[30]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/sample_div_pending[31]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[11]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[12]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[14]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[15]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[16]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[17]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[18]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[19]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[20]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[21]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[22]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[23]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[24]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[25]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[26]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[27]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[28]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[29]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[30]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[31]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/trigger_level[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/trigger_level[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/adc_data_send_to_display_m0/trigger_level[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[4]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[5]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[6]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[7]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_max[8]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[0]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[1]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[2]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[3]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[5]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[6]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[7]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="5">Public-4008: Instance 'display_top_m0/osc_ui_display_m0/r_ch1_min[8]' of 'bmsWIDEDFFCPE' unit is dangling and will be cleaned.</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_R inst display_top_m0/u_rgb2dvi_0/serializer_clk/datain_rise_shift[4] that is redundant to display_top_m0/u_rgb2dvi_0/serializer_clk/datain_fall_shift[4]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[54] that is redundant to command_control_m0/send_data[48]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[33] that is redundant to command_control_m0/send_data[32]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[34] that is redundant to command_control_m0/send_data[32]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[38] that is redundant to command_control_m0/send_data[32]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[99] that is redundant to command_control_m0/send_data[96]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[106] that is redundant to command_control_m0/send_data[97]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF inst display_top_m0/u_rgb2dvi_0/encoder_b/n1q_m[0] that is redundant to display_top_m0/u_rgb2dvi_0/encoder_b/n0q_m[0]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF inst display_top_m0/u_rgb2dvi_0/encoder_g/n1q_m[0] that is redundant to display_top_m0/u_rgb2dvi_0/encoder_g/n0q_m[0]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF inst display_top_m0/u_rgb2dvi_0/encoder_r/n1q_m[0] that is redundant to display_top_m0/u_rgb2dvi_0/encoder_r/n0q_m[0]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[102] that is redundant to command_control_m0/send_data[101]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[110] that is redundant to command_control_m0/send_data[109]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[107] that is redundant to command_control_m0/send_data[104]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[114] that is redundant to command_control_m0/send_data[104]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[116] that is redundant to command_control_m0/send_data[104]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[117] that is redundant to command_control_m0/send_data[104]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[118] that is redundant to command_control_m0/send_data[104]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[52] that is redundant to command_control_m0/send_data[49]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[50] that is redundant to command_control_m0/send_data[44]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_C inst display_top_m0/osc_ui_display_m0/r_ch1_min[4] that is redundant to display_top_m0/osc_ui_display_m0/r_ch1_max[1]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[46] that is redundant to command_control_m0/send_data[29]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[61] that is redundant to command_control_m0/send_data[29]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[69] that is redundant to command_control_m0/send_data[29]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[77] that is redundant to command_control_m0/send_data[29]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst command_control_m0/send_data[85] that is redundant to command_control_m0/send_data[29]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[31] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[39] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[47] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[55] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[59] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[63] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[67] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[71] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[79] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[87] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[95] that is redundant to command_control_m0/send_data[23]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_C inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[10] that is redundant to display_top_m0/adc_data_send_to_display_m0/sample_div_pending[4]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_C inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[13] that is redundant to display_top_m0/adc_data_send_to_display_m0/sample_div_pending[4]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_C inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[6] that is redundant to display_top_m0/adc_data_send_to_display_m0/sample_div_pending[5]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_C inst display_top_m0/adc_data_send_to_display_m0/sample_div_pending[9] that is redundant to display_top_m0/adc_data_send_to_display_m0/sample_div_pending[8]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[35] that is redundant to command_control_m0/send_data[18]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[75] that is redundant to command_control_m0/send_data[41]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[92] that is redundant to command_control_m0/send_data[41]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[93] that is redundant to command_control_m0/send_data[72]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_PE inst command_control_m0/send_data[91] that is redundant to command_control_m0/send_data[80]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[10] that is redundant to display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[4]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[13] that is redundant to display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[4]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[6] that is redundant to display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[5]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_CE inst display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[9] that is redundant to display_top_m0/adc_data_send_to_display_m0/samples_per_bucket_eff[8]</data>
+        </row>
+        <row>
+            <data message="4">Removed GTP_DFF_R inst display_top_m0/u_rgb2dvi_0/serializer_clk/datain_rise_shift[3] that is redundant to display_top_m0/u_rgb2dvi_0/serializer_clk/datain_fall_shift[3]</data>
+        </row>
+        <row>
+            <data message="5">GTP_LUT5CARRY inst 'display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_6' input pin 'I4' is dangling in module osc_top.</data>
+        </row>
+        <row>
+            <data message="7">DRC-0006: The pin I4 of inst display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_6 (GTP_LUT5CARRY) is used and can not be floating.</data>
+        </row>
+        <row>
+            <data message="5">GTP_LUT5CARRY inst 'display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_7' input pin 'I4' is dangling in module osc_top.</data>
+        </row>
+        <row>
+            <data message="7">DRC-0006: The pin I4 of inst display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_7 (GTP_LUT5CARRY) is used and can not be floating.</data>
+        </row>
+        <row>
+            <data message="5">GTP_LUT5CARRY inst 'display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_8' input pin 'I4' is dangling in module osc_top.</data>
+        </row>
+        <row>
+            <data message="7">DRC-0006: The pin I4 of inst display_top_m0/osc_ui_display_m0/N771[3:0]_7.fsub_8 (GTP_LUT5CARRY) is used and can not be floating.</data>
+        </row>
+    </table>
+    <general_container id="synthesize_settings">
+        <table_container>
+            <table id="synthesize_settings" title="Synthesize Settings" column_number="2">
+                <column_headers>
+                    <data>Name</data>
+                    <data>Value</data>
+                </column_headers>
+                <row>
+                    <data>Part</data>
+                    <data>PGL50G-6MBG324</data>
+                </row>
+                <row>
+                    <data>Top Module</data>
+                    <data>osc_top</data>
+                </row>
+            </table>
+        </table_container>
+        <general_container align="3">
+            <table_container>
+                <data>Option</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Fanout Guide</data>
+                        <data>10000</data>
+                    </row>
+                    <row>
+                        <data>Disable I/O Insertion</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Enable Advanced LUT Combining</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Automatic Read/Write Check Insertion for RAM</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Resource Sharing</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Pipelining</data>
+                        <data>true</data>
+                    </row>
+                    <row>
+                        <data>Retiming</data>
+                        <data>false</data>
+                    </row>
+                    <row>
+                        <data>Minimum Control-set Size</data>
+                        <data>2</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Timing Report</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Total Number of Paths (-max_path)</data>
+                        <data>3</data>
+                    </row>
+                    <row>
+                        <data>Number of Paths per Endpoint (-nworst)</data>
+                        <data>1</data>
+                    </row>
+                    <row>
+                        <data>Report Exception</data>
+                        <data>true</data>
+                    </row>
+                </table>
+            </table_container>
+            <table_container>
+                <data>Constraints</data>
+                <table id="" title="" column_number="2">
+                    <column_headers>
+                        <data>Name</data>
+                        <data>Value</data>
+                    </column_headers>
+                    <row>
+                        <data>Frequency (MHz)</data>
+                        <data>1</data>
+                    </row>
+                    <row>
+                        <data>Use Clock Period for Unconstrained IO</data>
+                        <data>false</data>
+                    </row>
+                </table>
+            </table_container>
+        </general_container>
+    </general_container>
+</tables>
