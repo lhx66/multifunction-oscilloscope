@@ -120,7 +120,7 @@
             <data>0h:0m:3s</data>
             <data>0h:0m:3s</data>
             <data>0h:0m:6s</data>
-            <data>172</data>
+            <data>173</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -180,7 +180,7 @@
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 10)] Analyzing module adc_data_send_to_display (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 5)] Analyzing module adc_data_send_to_display (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v</data>
@@ -207,7 +207,10 @@
             <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 4)] Analyzing module osc_top (library work)</data>
         </row>
         <row>
-            <data message="5">Verilog-2015: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 147)] adc_base_db is already declared in this scope</data>
+            <data message="5">Verilog-2015: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 166)] adc_base_db1 is already declared in this scope</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2015: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 167)] adc_base_db2 is already declared in this scope</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v</data>
@@ -709,7 +712,7 @@
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.v(line number: 300)] Elaborating instance u_gpll</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 52)] Elaborating instance adc_base_driver_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 54)] Elaborating instance adc_base_driver_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v(line number: 1)] Elaborating module adc_base_drive</data>
@@ -730,10 +733,25 @@
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v(line number: 304)] Elaborating instance u_gpll</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 48)] Width mismatch between port adc_base_start and signal bound to it for instantiated module adc_base_drive</data>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 50)] Width mismatch between port adc_base_start and signal bound to it for instantiated module adc_base_drive</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 72)] Elaborating instance display_top_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 67)] Elaborating instance adc_base_driver_m1</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v(line number: 1)] Elaborating module adc_base_drive</data>
+        </row>
+        <row>
+            <data message="4">Module instance {osc_top/adc_base_driver_m1} parameter value:
+    ADC_BASE_WIDTH = 32'b00000000000000000000000000001100
+    AC_CAPABLE = 32'b00000000000000000000000000000000
+    ADC_SAMPLERATE = 32'b00000000000000000000000000001010</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 63)] Width mismatch between port adc_base_start and signal bound to it for instantiated module adc_base_drive</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 88)] Elaborating instance display_top_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 1)] Elaborating module display_top</data>
@@ -743,7 +761,7 @@
     ADC_BASE_WIDTH = 32'b00000000000000000000000000001100</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 50)] Elaborating instance u_hdmi_pll</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 52)] Elaborating instance u_hdmi_pll</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v(line number: 18)] Elaborating module hdmi_pll</data>
@@ -752,7 +770,7 @@
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v(line number: 300)] Elaborating instance u_gpll</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 57)] Elaborating instance u_video_driver</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 59)] Elaborating instance u_video_driver</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v(line number: 24)] Elaborating module video_driver</data>
@@ -771,7 +789,7 @@
     V_TOTAL = 11'b01011101110</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 74)] Elaborating instance u_hdmi_drive</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 76)] Elaborating instance u_hdmi_drive</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/hdmi/hdmi_loop.v(line number: 23)] Elaborating module hdmi_drive</data>
@@ -838,10 +856,10 @@
     DATA_BYTE = 2'b01</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 107)] Elaborating instance adc_data_send_to_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 110)] Elaborating instance adc_data_send_to_display_m0</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 10)] Elaborating module adc_data_send_to_display</data>
+            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 5)] Elaborating module adc_data_send_to_display</data>
         </row>
         <row>
             <data message="4">Module instance {osc_top/display_top_m0/adc_data_send_to_display_m0} parameter value:
@@ -850,7 +868,7 @@
     RAM_OUTPUT_LATENCY = 32'b00000000000000000000000000000001</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 377)] Elaborating instance ram_adc_data_to_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 476)] Elaborating instance ram_adc_data_to_display_ch1</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v(line number: 16)] Elaborating module ram_adc_data_to_display</data>
@@ -862,7 +880,7 @@
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 18)] Elaborating module ipm2l_sdpram_v1_10_ram_adc_data_to_display</data>
         </row>
         <row>
-            <data message="4">Module instance {osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_m0/U_ipm2l_sdpram_ram_adc_data_to_display} parameter value:
+            <data message="4">Module instance {osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display} parameter value:
     c_CAS_MODE = 36K
     c_WR_ADDR_WIDTH = 32'b00000000000000000000000000001011
     c_WR_DATA_WIDTH = 32'b00000000000000000000000000011000
@@ -941,16 +959,16 @@
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Elaborating instance U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_m0/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_m0/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_m0/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_m0/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
         </row>
         <row>
             <data message="5">Verilog-2020: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 780)] Net DA_bus[8] in ipm2l_sdpram_v1_10_ram_adc_data_to_display(original module ipm2l_sdpram_v1_10_ram_adc_data_to_display) does not have a driver, tie it to 0</data>
@@ -1193,22 +1211,34 @@
             <data message="5">Verilog-2020: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 781)] Net DB_bus[71] in ipm2l_sdpram_v1_10_ram_adc_data_to_display(original module ipm2l_sdpram_v1_10_ram_adc_data_to_display) does not have a driver, tie it to 0</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 377)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 488)] Elaborating instance ram_adc_data_to_display_ch2</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 377)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_m0</data>
+            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v(line number: 16)] Elaborating module ram_adc_data_to_display</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 104)] Width mismatch between port trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 476)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch1</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 104)] Width mismatch between port auto_trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 476)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch1</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 104)] Width mismatch between port hdmi_x and signal bound to it for instantiated module adc_data_send_to_display</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 488)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch2</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 130)] Elaborating instance wave_preprocessing_m0</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 488)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch2</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 107)] Width mismatch between port trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 107)] Width mismatch between port auto_trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 107)] Width mismatch between port hdmi_x and signal bound to it for instantiated module adc_data_send_to_display</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 137)] Elaborating instance wave_preprocessing_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v(line number: 10)] Elaborating module wave_preprocessing</data>
@@ -1218,7 +1248,7 @@
     DATA_W = 32'b00000000000000000000000000001100</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 154)] Elaborating instance osc_ui_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 163)] Elaborating instance osc_ui_display_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(line number: 5)] Elaborating module osc_ui_display</data>
@@ -6262,16 +6292,7 @@
             <data message="5">Verilog-2021: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(line number: 455)] Net char6_pixel_on.char_x_12 in osc_ui_display(original module osc_ui_display) does not have a driver, tie it to 0</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 130)] Give initial value 0 for the no drive pin ch2_initial_data in module instance osc_top/display_top_m0.wave_preprocessing_m0</data>
-        </row>
-        <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 130)] Give initial value 0 for the no drive pin ch2_gain_select in module instance osc_top/display_top_m0.wave_preprocessing_m0</data>
-        </row>
-        <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 130)] Give initial value 0 for the no drive pin ch2_offset_select in module instance osc_top/display_top_m0.wave_preprocessing_m0</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 104)] Elaborating instance dds_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 122)] Elaborating instance dds_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v(line number: 19)] Elaborating module dds</data>
@@ -6426,7 +6447,7 @@
     FREQ_ADJ3 = 8'b00000111</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 117)] Elaborating instance command_control_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 135)] Elaborating instance command_control_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v(line number: 1)] Elaborating module command_control</data>
@@ -6463,91 +6484,91 @@
             <data message="5">Loop was found during constant probe.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[31] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[31] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[30] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[30] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[29] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[29] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[28] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[28] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[27] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[27] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[26] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[26] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[25] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[25] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[24] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[24] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[23] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[23] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[22] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[22] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[21] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[21] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[20] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[20] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[19] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[19] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[18] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[18] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[17] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[17] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[16] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[16] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[15] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[15] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[14] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[14] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[13] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[13] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[12] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[12] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[11] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[11] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[10] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[10] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[9] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[9] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[8] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[8] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[7] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[7] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[6] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[6] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[5] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[5] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[4] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[4] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 134)] Removed register node wav_cnt[3] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 153)] Removed register node wav_cnt[3] that is stuck at constant 0.</data>
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v(line number: 36)] Removed register node command_control_m0/tx_cnt[7] that is stuck at constant 0.</data>
@@ -6574,46 +6595,40 @@
             <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v(line number: 36)] Removed register node command_control_m0/rx_cnt[4] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[31] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[31] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[30] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[30] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[29] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[29] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[28] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[28] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[27] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[27] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[26] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[26] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[25] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[25] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[24] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[24] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[23] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[23] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[22] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[22] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[21] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[21] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 108)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[20] that is stuck at constant 0.</data>
-        </row>
-        <row>
-            <data message="5">Sdm-2014: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 85)] Feedback mux created for signal 'ack_toggle_rd'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
-        </row>
-        <row>
-            <data message="5">Sdm-2014: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 82)] Feedback mux created for signal 'req_seen_rd'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 118)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[20] that is stuck at constant 0.</data>
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v(line number: 75)] Removed register node display_top_m0/u_video_driver/cnt_h[11] that is stuck at constant 0.</data>
@@ -6649,10 +6664,10 @@
             <data message="5">Loop was found during constant probe.</data>
         </row>
         <row>
-            <data message="4">FSM state_fsm[3:0] inferred.</data>
+            <data message="4">FSM sample_div_in_fsm[31:0] inferred.</data>
         </row>
         <row>
-            <data message="4">FSM sample_div_in_fsm[31:0] inferred.</data>
+            <data message="4">FSM state_fsm[3:0] inferred.</data>
         </row>
         <row>
             <data message="5">Loop was found during constant probe.</data>

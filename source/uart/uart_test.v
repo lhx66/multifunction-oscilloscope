@@ -7,8 +7,8 @@ module command_control(
     output reg [31:0] sample_div_in,//运行时请求的每桶样本数 初始10
     output reg [11:0] trigger_level_in,//触发电平选择 初始2048
     output reg acq_mode,//0 = 触发采集, 1 = 自由采集
-    output reg edge_sel//0 = 上升沿触发, 1 = 下降沿触发
-
+    output reg edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
+    output reg [1:0] trig_mode// 00:ch1, 01:ch2, 10:any
 );
 
 parameter                        CLK_FRE  = 50;//Mhz
@@ -142,6 +142,7 @@ always @ (posedge clk or negedge rst_n) begin
         trigger_level_in <= 12'd2048;
         acq_mode <= 0;
         edge_sel <= 0;
+        trig_mode <= 2'b00;
         send_data <= {"高速示波器",16'h0d0a};
         send_start <= 1'b1;
     end  else  begin
@@ -176,6 +177,11 @@ always @ (posedge clk or negedge rst_n) begin
                 edge_sel <= ~edge_sel;
                 send_data <= (edge_sel)?{"up-trigger",16'h0d0a}:{"down-trigger",16'h0d0a};send_start <= 1'b1; 
                 receive_data <= 0; end //0 = 上升沿触发, 1 = 下降沿触发
+
+                32'hCACA_0D0A:begin
+                trig_mode <= receive_data[17:16];
+                //send_data <= (edge_sel)?{"up-trigger",16'h0d0a}:{"down-trigger",16'h0d0a};send_start <= 1'b1; 
+                receive_data <= 0; end // 00:ch1, 01:ch2, 10:any
 
                 default:send_start <= 1'b0;       
             endcase

@@ -1,12 +1,7 @@
 `timescale 1ns/100ps
-// adc_data_send_to_display
-// - DATA_W: ADC bits
-// - COLUMNS: 波形宽度 (e.g. 1024)
-// - RAM_OUTPUT_LATENCY: RAM 从 rd_addr 到 rd_data 的周期延迟（1 或 2 常见）
-//
-// 说明：实现了 toggle-request / toggle-ack 双向握手，确保 writer 不会覆盖 reader 正在读的 bank。
-//       读域在 frame_start 时根据同步过来的 request 决定是否切换 read_bank_active，并把 ack toggle 回传给 writer。
-//       Writer 在收到 ack 后才切换 write_bank 并继续写入下一帧。
+// adc_data_send_to_display 双通道（两个独立 RAM 实例）
+// - 严谨的写时序：write data/addr 先寄存，一个周期后再assert wr_pulse
+// - 可配置触发模式：ch1 / ch2 / any
 module adc_data_send_to_display #(
     parameter integer DATA_W = 12,
     parameter integer COLUMNS = 1024,
@@ -15,19 +10,22 @@ module adc_data_send_to_display #(
     input  wire                     sys_rst_n,
     // 写域（ADC 时钟域）
     input  wire                     adc_clk,
-    input  wire [DATA_W-1:0]        sample_in,
-    input  wire [31:0]              sample_div_in,
+    input  wire [DATA_W-1:0]        adc_sample_in1, // 通道1
+    input  wire [DATA_W-1:0]        adc_sample_in2, // 通道2
+    input  wire [31:0]              sample_div_in,   // 共享
     input  wire [DATA_W-1:0]        trigger_level_in,
     input  wire                     acq_mode,
     input  wire                     trig_en,
     input  wire                     edge_sel,
     input  wire                     auto_trig_en,
+    input  wire [1:0]               trig_mode,       // 00:ch1, 01:ch2, 10:any
     // 读域（HDMI/显示时钟域）
     input  wire                     dpram_rd_clk,
     input  wire [$clog2(COLUMNS)-1:0] hdmi_x,
     input  wire                     frame_start, // 在读域，当 line/col 为 0 时拉高一个周期
-    // 输出
-    output wire [2*DATA_W-1:0]      display_data
+    // 输出：两路 display data，每路为 {min,max}
+    output wire [2*DATA_W-1:0]      display_data1,
+    output wire [2*DATA_W-1:0]      display_data2
 );
 
     // constants
@@ -38,8 +36,11 @@ module adc_data_send_to_display #(
     localparam integer PONG_BASE = COLUMNS;
     localparam integer HDMI_X_W = $clog2(COLUMNS);
 
+    localparam integer PACK_W = 2*DATA_W; // 每路 RAM 存 {min,max}
+
     // ------------------ 写域信号 ------------------
-    reg [DATA_W-1:0] cur_min, cur_max;
+    reg [DATA_W-1:0] cur_min1, cur_max1;
+    reg [DATA_W-1:0] cur_min2, cur_max2;
     reg [31:0] sample_cnt;
     reg [31:0] sample_div_pending;
     reg [31:0] samples_per_bucket_eff;
@@ -48,14 +49,19 @@ module adc_data_send_to_display #(
     reg write_bank; // 0->ping, 1->pong (which bank writer will write to next)
     reg [HDMI_X_W-1:0] bucket_idx;
     reg [31:0] since_idle_cnt;
-    reg [DATA_W-1:0] prev_sample;
-    reg [2*DATA_W-1:0] packed_write_data;
+    reg [DATA_W-1:0] prev_sample1; // 用于触发判断
+    reg [DATA_W-1:0] prev_sample2;
+    reg [PACK_W-1:0] packed_write_data_ch1; // ch1: {min1,max1}
+    reg [PACK_W-1:0] packed_write_data_ch2; // ch2: {min2,max2}
     reg write_enable_pulse;
 
-    // write registers to RAM (registered with wr_pulse_reg)
-    reg [ADDR_W-1:0] wr_addr_reg;
-    reg [2*DATA_W-1:0] packed_write_data_reg;
-    reg wr_pulse_reg;
+    // write registers to RAM (registered) — 严格对齐：capture -> next-cycle pulse
+    reg [ADDR_W-1:0] write_idx_reg;            // capture bucket index for write (old index)
+    reg [ADDR_W-1:0] write_idx_capture;        // temporary capture when bucket finished
+    reg [PACK_W-1:0] packed_write_data_reg_ch1; // stable data for RAM when wr_en asserted
+    reg [PACK_W-1:0] packed_write_data_reg_ch2;
+    reg wr_pulse_reg;                          // asserted ONE cycle after capture
+    reg write_req;                             // request flag: capture done, waiting to pulse
 
     // request/ack toggles (handshake)
     reg req_toggle_adc;             // writer toggles when a bank is ready for read (frame done)
@@ -66,13 +72,19 @@ module adc_data_send_to_display #(
     reg ack_sync1_adc_prev;               // previous snapshot for edge detection
 
     // ------------------ read-domain signals ------------------
-    wire [2*DATA_W-1:0] ram_q;
-    reg [2*DATA_W-1:0] ram_q_stage [0:RAM_OUTPUT_LATENCY-1];
-    reg [2*DATA_W-1:0] display_data_reg;
-    assign display_data = display_data_reg;
+    wire [PACK_W-1:0] ram_q_ch1; // rd_data from RAM ch1
+    wire [PACK_W-1:0] ram_q_ch2; // rd_data from RAM ch2
 
-    reg rden_reg;
+    reg [PACK_W-1:0] ram_q_ch1_stage [0:RAM_OUTPUT_LATENCY-1];
+    reg [PACK_W-1:0] ram_q_ch2_stage [0:RAM_OUTPUT_LATENCY-1];
+
+    reg [PACK_W-1:0] display_data1_reg;
+    reg [PACK_W-1:0] display_data2_reg;
+    assign display_data1 = display_data1_reg;
+    assign display_data2 = display_data2_reg;
+
     reg [ADDR_W-1:0] rd_addr_reg;
+    reg rden_reg;
 
     // writer's bank synchronized into read domain
     reg write_bank_sync0_rd, write_bank_sync1_rd;
@@ -83,7 +95,6 @@ module adc_data_send_to_display #(
 
     // ack toggle generated in read domain and synchronized back to ADC domain
     reg ack_toggle_rd;        // toggled by read domain when it sees new req at frame_start
-    // ack_sync0_adc / ack_sync1_adc are used in ADC domain to detect ack
 
     reg read_bank_active; // which bank reader reads from (0 ping, 1 pong)
 
@@ -104,25 +115,27 @@ module adc_data_send_to_display #(
     endfunction
 
     // ------------------ 写域：同步 ack_toggle_rd (来自 read 域) ------------------
-    // ack_toggle_rd 来自读域（异域），在 ADC 域做两级同步到 ack_sync1_adc
     always @(posedge adc_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
             ack_sync0_adc <= 1'b0;
             ack_sync1_adc <= 1'b0;
             ack_sync1_adc_prev <= 1'b0;
         end else begin
-            // ack_toggle_rd is a signal from read domain (cross-domain)
             ack_sync0_adc <= ack_toggle_rd;
             ack_sync1_adc <= ack_sync0_adc;
-            ack_sync1_adc_prev <= ack_sync1_adc; // keep previous for edge detection
+            ack_sync1_adc_prev <= ack_sync1_adc;
         end
     end
 
     // ------------------ 写域：主采样与聚合逻辑（含 request 发出与 ack 处理） ------------------
+    // 说明：当 bucket 满时（同原逻辑） -> 立即生成 packed_write_data_chX 与 write_idx_capture，
+    //      并置 write_req=1；下一周期，根据 write_idx_capture 把 write_idx_reg/packed_write_data_reg_* 置稳并产生 wr_pulse_reg=1。
     always @(posedge adc_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
-            cur_min <= {DATA_W{1'b1}};
-            cur_max <= {DATA_W{1'b0}};
+            cur_min1 <= {DATA_W{1'b1}};
+            cur_max1 <= {DATA_W{1'b0}};
+            cur_min2 <= {DATA_W{1'b1}};
+            cur_max2 <= {DATA_W{1'b0}};
             sample_cnt <= 32'd0;
             sample_div_pending <= 32'd10;
             samples_per_bucket_eff <= 32'd10;
@@ -131,13 +144,18 @@ module adc_data_send_to_display #(
             write_bank <= 1'b0;
             bucket_idx <= {HDMI_X_W{1'b0}};
             since_idle_cnt <= 32'd0;
-            prev_sample <= {DATA_W{1'b0}};
-            packed_write_data <= {(2*DATA_W){1'b0}};
+            prev_sample1 <= {DATA_W{1'b0}};
+            prev_sample2 <= {DATA_W{1'b0}};
+            packed_write_data_ch1 <= {(PACK_W){1'b0}};
+            packed_write_data_ch2 <= {(PACK_W){1'b0}};
             write_enable_pulse <= 1'b0;
 
-            wr_addr_reg <= {ADDR_W{1'b0}};
-            packed_write_data_reg <= {(2*DATA_W){1'b0}};
+            write_idx_reg <= {ADDR_W{1'b0}};
+            write_idx_capture <= {ADDR_W{1'b0}};
+            packed_write_data_reg_ch1 <= {(PACK_W){1'b0}};
+            packed_write_data_reg_ch2 <= {(PACK_W){1'b0}};
             wr_pulse_reg <= 1'b0;
+            write_req <= 1'b0;
 
             req_toggle_adc <= 1'b0;
             req_pending_adc <= 1'b0;
@@ -152,68 +170,130 @@ module adc_data_send_to_display #(
 
             // MAIN SAMPLING & AGGREGATION
             if (!req_pending_adc) begin
-                // only sample/aggregate when there's no outstanding request; if pending, writer waits
                 if (!armed) begin
                     // decide to arm
                     if (acq_mode == 1'b1) begin
                         armed <= 1'b1;
                         bucket_idx <= {HDMI_X_W{1'b0}};
-                        cur_min <= sample_in;
-                        cur_max <= sample_in;
+                        cur_min1 <= adc_sample_in1;
+                        cur_max1 <= adc_sample_in1;
+                        cur_min2 <= adc_sample_in2;
+                        cur_max2 <= adc_sample_in2;
                         sample_cnt <= 32'd0;
                         since_idle_cnt <= 32'd0;
                     end else begin
                         if (!trig_en) begin
                             armed <= 1'b1;
                             bucket_idx <= {HDMI_X_W{1'b0}};
-                            cur_min <= sample_in;
-                            cur_max <= sample_in;
+                            cur_min1 <= adc_sample_in1;
+                            cur_max1 <= adc_sample_in1;
+                            cur_min2 <= adc_sample_in2;
+                            cur_max2 <= adc_sample_in2;
                             sample_cnt <= 32'd0;
                             since_idle_cnt <= 32'd0;
                         end else begin
-                            if ((edge_sel == 1'b0 && (prev_sample < trigger_level) && (sample_in >= trigger_level))
-                                || (edge_sel == 1'b1 && (prev_sample > trigger_level) && (sample_in <= trigger_level))) begin
-                                armed <= 1'b1;
-                                bucket_idx <= {HDMI_X_W{1'b0}};
-                                cur_min <= sample_in;
-                                cur_max <= sample_in;
-                                sample_cnt <= 32'd0;
-                                since_idle_cnt <= 32'd0;
-                            end else begin
-                                if (auto_trig_en) begin
-                                    if (since_idle_cnt >= AUTO_TIMEOUT_SAMPLES) begin
+                            // 触发判定：根据 trig_mode 选择
+                            case (trig_mode)
+                                2'b00: // ch1
+                                    if ((edge_sel == 1'b0 && (prev_sample1 < trigger_level) && (adc_sample_in1 >= trigger_level))
+                                        || (edge_sel == 1'b1 && (prev_sample1 > trigger_level) && (adc_sample_in1 <= trigger_level))) begin
                                         armed <= 1'b1;
                                         bucket_idx <= {HDMI_X_W{1'b0}};
-                                        cur_min <= sample_in;
-                                        cur_max <= sample_in;
+                                        cur_min1 <= adc_sample_in1;
+                                        cur_max1 <= adc_sample_in1;
+                                        cur_min2 <= adc_sample_in2;
+                                        cur_max2 <= adc_sample_in2;
                                         sample_cnt <= 32'd0;
                                         since_idle_cnt <= 32'd0;
-                                    end else begin
-                                        since_idle_cnt <= since_idle_cnt + 1;
                                     end
+                                2'b01: // ch2
+                                    if ((edge_sel == 1'b0 && (prev_sample2 < trigger_level) && (adc_sample_in2 >= trigger_level))
+                                        || (edge_sel == 1'b1 && (prev_sample2 > trigger_level) && (adc_sample_in2 <= trigger_level))) begin
+                                        armed <= 1'b1;
+                                        bucket_idx <= {HDMI_X_W{1'b0}};
+                                        cur_min1 <= adc_sample_in1;
+                                        cur_max1 <= adc_sample_in1;
+                                        cur_min2 <= adc_sample_in2;
+                                        cur_max2 <= adc_sample_in2;
+                                        sample_cnt <= 32'd0;
+                                        since_idle_cnt <= 32'd0;
+                                    end
+                                2'b10: // any channel
+                                    if (
+                                        ((edge_sel == 1'b0 && (prev_sample1 < trigger_level) && (adc_sample_in1 >= trigger_level))
+                                         || (edge_sel == 1'b1 && (prev_sample1 > trigger_level) && (adc_sample_in1 <= trigger_level)))
+                                     || (((edge_sel == 1'b0 && (prev_sample2 < trigger_level) && (adc_sample_in2 >= trigger_level))
+                                         || (edge_sel == 1'b1 && (prev_sample2 > trigger_level) && (adc_sample_in2 <= trigger_level))))
+                                       ) begin
+                                        armed <= 1'b1;
+                                        bucket_idx <= {HDMI_X_W{1'b0}};
+                                        cur_min1 <= adc_sample_in1;
+                                        cur_max1 <= adc_sample_in1;
+                                        cur_min2 <= adc_sample_in2;
+                                        cur_max2 <= adc_sample_in2;
+                                        sample_cnt <= 32'd0;
+                                        since_idle_cnt <= 32'd0;
+                                    end
+                                default: // fallback to ch1
+                                    if ((edge_sel == 1'b0 && (prev_sample1 < trigger_level) && (adc_sample_in1 >= trigger_level))
+                                        || (edge_sel == 1'b1 && (prev_sample1 > trigger_level) && (adc_sample_in1 <= trigger_level))) begin
+                                        armed <= 1'b1;
+                                        bucket_idx <= {HDMI_X_W{1'b0}};
+                                        cur_min1 <= adc_sample_in1;
+                                        cur_max1 <= adc_sample_in1;
+                                        cur_min2 <= adc_sample_in2;
+                                        cur_max2 <= adc_sample_in2;
+                                        sample_cnt <= 32'd0;
+                                        since_idle_cnt <= 32'd0;
+                                    end
+                            endcase
+
+                            // auto trigger fallback
+                            if (!armed && auto_trig_en) begin
+                                if (since_idle_cnt >= AUTO_TIMEOUT_SAMPLES) begin
+                                    armed <= 1'b1;
+                                    bucket_idx <= {HDMI_X_W{1'b0}};
+                                    cur_min1 <= adc_sample_in1;
+                                    cur_max1 <= adc_sample_in1;
+                                    cur_min2 <= adc_sample_in2;
+                                    cur_max2 <= adc_sample_in2;
+                                    sample_cnt <= 32'd0;
+                                    since_idle_cnt <= 32'd0;
+                                end else begin
+                                    since_idle_cnt <= since_idle_cnt + 1;
                                 end
                             end
                         end
                     end
                 end else begin
-                    // armed: aggregate
-                    if (sample_in < cur_min) cur_min <= sample_in;
-                    if (sample_in > cur_max) cur_max <= sample_in;
+                    // armed: aggregate 两通道同时更新 min/max
+                    if (adc_sample_in1 < cur_min1) cur_min1 <= adc_sample_in1;
+                    if (adc_sample_in1 > cur_max1) cur_max1 <= adc_sample_in1;
+
+                    if (adc_sample_in2 < cur_min2) cur_min2 <= adc_sample_in2;
+                    if (adc_sample_in2 > cur_max2) cur_max2 <= adc_sample_in2;
 
                     if (sample_cnt + 1 >= samples_per_bucket_eff) begin
-                        // output bucket
-                        packed_write_data <= {cur_min, cur_max};
+                        // bucket 输出：capture packed data and index (capture stage)
+                        packed_write_data_ch1 <= {cur_min1, cur_max1};
+                        packed_write_data_ch2 <= {cur_min2, cur_max2};
+
+                        // capture the write index (use current bucket_idx as the index of the bucket just completed)
+                        write_idx_capture <= bucket_idx;
+
+                        // assert write_enable_pulse for capture (used locally)
                         write_enable_pulse <= 1'b1;
+
                         // reset aggregator
-                        cur_min <= {DATA_W{1'b1}};
-                        cur_max <= {DATA_W{1'b0}};
+                        cur_min1 <= {DATA_W{1'b1}};
+                        cur_max1 <= {DATA_W{1'b0}};
+                        cur_min2 <= {DATA_W{1'b1}};
+                        cur_max2 <= {DATA_W{1'b0}};
                         sample_cnt <= 32'd0;
 
                         // advance bucket_idx or finish frame
                         if (bucket_idx + 1 >= COLUMNS) begin
                             // frame done for this bank -> REQUEST read side to switch (toggle request)
-                            // do NOT flip write_bank yet; wait for ack from read side
-                            // ensure we only toggle once per frame
                             if (!req_pending_adc) begin
                                 req_toggle_adc <= ~req_toggle_adc;
                                 req_pending_adc <= 1'b1;
@@ -230,18 +310,30 @@ module adc_data_send_to_display #(
             end
             // else: when req_pending_adc==1, writer pauses sampling/writing until ack arrives
 
-            // write timing: register write address/data/use pulse
-            wr_pulse_reg <= 1'b0;
+            // -----------------------------------------------------------------
+            // Strict write timing: capture -> next cycle pulse
+            // If capture just occurred (write_enable_pulse), latch data into stable regs and set write_req.
             if (write_enable_pulse) begin
-                // writer writes to current write_bank at bucket_idx (the bucket_idx was just advanced for next)
-                if (write_bank == 1'b0) wr_addr_reg <= PING_BASE + bucket_idx;
-                else wr_addr_reg <= PONG_BASE + bucket_idx;
-                packed_write_data_reg <= packed_write_data;
+                // compute next write address base according to current write_bank
+                // NOTE: use write_idx_capture (captured above) as the bucket index to write
+                // store address and data into _reg (stable values)
+                write_idx_reg <= (write_bank == 1'b0) ? (PING_BASE + write_idx_capture) : (PONG_BASE + write_idx_capture);
+                packed_write_data_reg_ch1 <= packed_write_data_ch1;
+                packed_write_data_reg_ch2 <= packed_write_data_ch2;
+                // set request: will assert wr_pulse_reg next cycle
+                write_req <= 1'b1;
+            end
+
+            // On next cycle, if write_req is set, assert wr_pulse_reg for exactly one cycle and clear write_req.
+            // Also ensure wr_addr_reg holds the address for RAM in that same cycle (it was assigned above).
+            if (write_req) begin
                 wr_pulse_reg <= 1'b1;
+                write_req <= 1'b0;
+            end else begin
+                wr_pulse_reg <= 1'b0;
             end
 
             // check for ack from read domain (synchronized into ADC domain)
-            // ack_sync1_adc_prev updated in the earlier always block each cycle; here we can detect rising toggles
             if (req_pending_adc && (ack_sync1_adc ^ ack_sync1_adc_prev)) begin
                 // ack pulse observed: reader saw our request and switched read bank -> now safe to flip write_bank
                 write_bank <= ~write_bank;
@@ -251,25 +343,25 @@ module adc_data_send_to_display #(
                     armed <= 1'b1;
                     bucket_idx <= {HDMI_X_W{1'b0}};
                     sample_cnt <= 32'd0;
-                    cur_min <= sample_in;
-                    cur_max <= sample_in;
+                    cur_min1 <= adc_sample_in1;
+                    cur_max1 <= adc_sample_in1;
+                    cur_min2 <= adc_sample_in2;
+                    cur_max2 <= adc_sample_in2;
                     since_idle_cnt <= 32'd0;
                 end else begin
-                    // triggered: remain disarmed
                     armed <= 1'b0;
                     bucket_idx <= {HDMI_X_W{1'b0}};
                     sample_cnt <= 32'd0;
                 end
             end
 
-            // update prev sample
-            prev_sample <= sample_in;
+            // update prev samples（用于触发判断）
+            prev_sample1 <= adc_sample_in1;
+            prev_sample2 <= adc_sample_in2;
         end
     end
 
     // ------------------ 读域：产生 frame toggle（保留原逻辑） ------------------
-    // 读域只负责接收 request_toggle（来自 ADC）和根据 frame_start 在边界处理它
-    // write_bank synchronized into read domain
     always @(posedge dpram_rd_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
             write_bank_sync0_rd <= 1'b0;
@@ -286,9 +378,8 @@ module adc_data_send_to_display #(
             req_sync0_rd <= 1'b0;
             req_sync1_rd <= 1'b0;
         end else begin
-            req_sync0_rd <= req_toggle_adc;   // req_toggle_adc is driven in ADC domain (cross-domain)
-            req_sync1_rd <= req_sync0_rd;     // stable version used at frame boundary
-            // ack_toggle_rd will be toggled when a new req_sync1_rd is seen at frame_start (see below)
+            req_sync0_rd <= req_toggle_adc;
+            req_sync1_rd <= req_sync0_rd;
         end
     end
 
@@ -298,26 +389,20 @@ module adc_data_send_to_display #(
     always @(posedge dpram_rd_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
             read_bank_active <= 1'b0;
+            ack_toggle_rd <= 1'b0;
+            req_seen_rd <= 1'b0;
         end else begin
             if (frame_start) begin
                 if (req_sync1_rd != req_seen_rd) begin
-                    // new request observed at frame boundary
-                    read_bank_active <= write_bank_sync1_rd; // read the bank that writer marked ready
-                    ack_toggle_rd <= ~ack_toggle_rd;         // toggle ack back to ADC domain
-                    req_seen_rd <= req_sync1_rd;             // remember we've handled this request
-                end else begin
-                    // no new request this frame_start -> do nothing special
+                    read_bank_active <= write_bank_sync1_rd;
+                    ack_toggle_rd <= ~ack_toggle_rd;
+                    req_seen_rd <= req_sync1_rd;
                 end
             end
-            // when there's no request signal at all, req_seen_rd will follow req_sync1_rd on the next frame_start anyway
         end
     end
 
-    // ------------------ ack_toggle_rd 已由读域生成，现在在 ADC 域同步到 ack_sync0_adc/ack_sync1_adc（上面） --
-    // note: ack_sync0_adc & ack_sync1_adc are updated in ADC always block reading ack_toggle_rd (cross-domain)
-
     // ------------------ 读域：rd_addr 注册化 & rden, hdmi_x pipeline ------------------
-    // compute rd base (uses read_bank_active)
     wire [ADDR_W-1:0] rd_addr_base = (read_bank_active == 1'b0) ? PING_BASE : PONG_BASE;
     wire [ADDR_W-1:0] hdmi_x_ext = { {(ADDR_W - HDMI_X_W){1'b0}}, hdmi_x };
     wire [ADDR_W-1:0] rd_addr_next = rd_addr_base + hdmi_x_ext;
@@ -355,33 +440,59 @@ module adc_data_send_to_display #(
     always @(posedge dpram_rd_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
             for (kk = 0; kk < RAM_OUTPUT_LATENCY; kk = kk + 1) begin
-                ram_q_stage[kk] <= {(2*DATA_W){1'b0}};
+                ram_q_ch1_stage[kk] <= {(PACK_W){1'b0}};
+                ram_q_ch2_stage[kk] <= {(PACK_W){1'b0}};
             end
-            display_data_reg <= {(2*DATA_W){1'b0}};
+            display_data1_reg <= {(PACK_W){1'b0}};
+            display_data2_reg <= {(PACK_W){1'b0}};
         end else begin
             if (RAM_OUTPUT_LATENCY > 0) begin
-                ram_q_stage[0] <= ram_q;
-                for (kk = 1; kk < RAM_OUTPUT_LATENCY; kk = kk + 1) ram_q_stage[kk] <= ram_q_stage[kk-1];
+                ram_q_ch1_stage[0] <= ram_q_ch1;
+                ram_q_ch2_stage[0] <= ram_q_ch2;
+                for (kk = 1; kk < RAM_OUTPUT_LATENCY; kk = kk + 1) begin
+                    ram_q_ch1_stage[kk] <= ram_q_ch1_stage[kk-1];
+                    ram_q_ch2_stage[kk] <= ram_q_ch2_stage[kk-1];
+                end
             end
 
             if (RAM_OUTPUT_LATENCY == 0) begin
-                display_data_reg <= {(2*DATA_W){1'b0}};
+                display_data1_reg <= {(PACK_W){1'b0}};
+                display_data2_reg <= {(PACK_W){1'b0}};
             end else begin
-                if (in_valid_pipe[LAST_STAGE]) display_data_reg <= ram_q_stage[LAST_STAGE];
-                else display_data_reg <= {(2*DATA_W){1'b0}};
+                if (in_valid_pipe[LAST_STAGE]) begin
+                    display_data1_reg <= ram_q_ch1_stage[LAST_STAGE];
+                    display_data2_reg <= ram_q_ch2_stage[LAST_STAGE];
+                end else begin
+                    display_data1_reg <= {(PACK_W){1'b0}};
+                    display_data2_reg <= {(PACK_W){1'b0}};
+                end
             end
         end
     end
 
-    // ------------------ DUAL-PORT RAM instance (user IP) ------------------
-    ram_adc_data_to_display ram_adc_data_to_display_m0 (
-        .wr_data   (packed_write_data_reg),
-        .wr_addr   (wr_addr_reg),
+    // ------------------ 两个独立 DUAL-PORT RAM 实例（ch1, ch2） ------------------
+    // 保持原 RAM IP 接口：wr_data/rd_data 宽度为 PACK_W (2*DATA_W)
+    // 注意：wr_addr/reg 为 write_idx_reg（已在 ADC 域的 capture->next-cycle 中准备好）
+    ram_adc_data_to_display ram_adc_data_to_display_ch1 (
+        .wr_data   (packed_write_data_reg_ch1), // PACK_W
+        .wr_addr   (write_idx_reg[ADDR_W-1:0]),
         .wr_clk    (adc_clk),
         .wr_en     (wr_pulse_reg),
         .rd_addr   (rd_addr_reg),
         .rd_clk    (dpram_rd_clk),
-        .rd_data   (ram_q),
+        .rd_data   (ram_q_ch1),
+        .wr_rst    (),
+        .rd_rst    ()
+    );
+
+    ram_adc_data_to_display ram_adc_data_to_display_ch2 (
+        .wr_data   (packed_write_data_reg_ch2), // PACK_W
+        .wr_addr   (write_idx_reg[ADDR_W-1:0]),
+        .wr_clk    (adc_clk),
+        .wr_en     (wr_pulse_reg),
+        .rd_addr   (rd_addr_reg),
+        .rd_clk    (dpram_rd_clk),
+        .rd_data   (ram_q_ch2),
         .wr_rst    (),
         .rd_rst    ()
     );

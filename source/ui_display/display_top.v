@@ -5,7 +5,8 @@ module  display_top #(
     input        sys_rst_n,
 
 //ADC底层驱动接口
-    input [ADC_BASE_WIDTH-1:0]  adc_base_data,
+    input [ADC_BASE_WIDTH-1:0]  adc_base_data1,
+    input [ADC_BASE_WIDTH-1:0]  adc_base_data2,
     input adc_base_clk,
 
 //串口调整参数
@@ -13,6 +14,7 @@ module  display_top #(
     input [11:0] trigger_level_in,//触发电平选择 初始2048
     input acq_mode,//0 = 触发采集, 1 = 自由采集
     input edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
+    input  [1:0]  trig_mode,       // 00:ch1, 01:ch2, 10:any
    
 //hdmi接口 
     output rstn_out,
@@ -98,7 +100,8 @@ hdmi_drive u_hdmi_drive(
 
 
 //调整示波器采集模式（自由、触发），同步时钟域
-wire [2*ADC_BASE_WIDTH-1:0]      display_data;
+wire [2*ADC_BASE_WIDTH-1:0]      display_data1;
+wire [2*ADC_BASE_WIDTH-1:0]      display_data2;
 wire frame_start = (pixel_xpos_w==0) && (pixel_ypos_w==0);
 
 adc_data_send_to_display #(
@@ -108,41 +111,47 @@ adc_data_send_to_display #(
     .sys_rst_n(sys_rst_n),         // 异步低电复位（全模块使用）
     // 写域（ADC 时钟域）
     .adc_clk(adc_base_clk),           // ADC 时钟（写域）
-    .sample_in(adc_base_data),         // ADC 采样（始终有效）
+    .adc_sample_in1(adc_base_data1),         // ADC 采样（始终有效）
+    .adc_sample_in2(adc_base_data2),
     .sample_div_in(sample_div_in),     // 运行时请求的每桶样本数
     .trigger_level_in(trigger_level_in),  // 触发电平（运行时可调）
     .acq_mode(acq_mode),          // 0 = 触发采集, 1 = 自由采集（free-run）
     .trig_en(1),           // 当 acq_mode==0 时是否启用触发检测（1=使能）
     .edge_sel(edge_sel),          // 0 = 上升沿触发, 1 = 下降沿触发
     .auto_trig_en(1),      // 自动触发使能（超时后强制触发）
+    .trig_mode(trig_mode),
     // 读域（HDMI 时钟域）
     .dpram_rd_clk(sys_clk),      // 读时钟（HDMI 像素时钟）
     .hdmi_x(pixel_xpos_w),          // 当前 HDMI 列（0..COLUMNS-1）
     // 输出：读域直接获得打包数据 {min,max}（宽度 = 2*DATA_W）
     .frame_start(frame_start),
-    .display_data(display_data)
+    .display_data1(display_data1),
+    .display_data2(display_data2)
 );
 
 //数据预处理
 wire [2*ADC_BASE_WIDTH-1:0] ch1_display_data;
+wire [2*ADC_BASE_WIDTH-1:0] ch2_display_data;
 wave_preprocessing #(
     .DATA_W(ADC_BASE_WIDTH)   // 9–16 任意值
 )wave_preprocessing_m0(
     .sys_clk_50m(sys_clk),
     .sys_rst_n(sys_rst_n),
-    .ch1_initial_data(display_data),
-    .ch2_initial_data(),
+    .ch1_initial_data(display_data1),
+    .ch2_initial_data(display_data2),
     .ch1_gain_select(4'd5),
-    .ch2_gain_select(),
+    .ch2_gain_select(4'd5),
     .ch1_offset_select(4'd5),
-    .ch2_offset_select(),
+    .ch2_offset_select(4'd5),
     .ch1_display_data(ch1_display_data),
-    .ch2_display_data()
+    .ch2_display_data(ch2_display_data)
 );
 
 //绘图只取高9位
-wire [8:0] ch1_min = display_data[23:15];
-wire [8:0] ch1_max = display_data[11:3];
+wire [8:0] ch1_min = display_data1[23:15];
+wire [8:0] ch1_max = display_data1[11:3];
+wire [8:0] ch2_min = display_data2[23:15];
+wire [8:0] ch2_max = display_data2[11:3];
 wire [10:0]  meas_col_pos = 11'd680;
 wire [10:0]  meas_row_pos = 11'd220;
 wire trigger_on = acq_mode;
@@ -165,10 +174,10 @@ osc_ui_display #(
     .timebase_ms(timebase_ms),
 
     // 每列对应的 min/max（外部按 column 把对应列的数据驱动到本模块）
-    .ch1_min(9'd400),
-    .ch1_max(9'd410),
-    .ch2_min(ch1_min),    // 可选：第二通道
-    .ch2_max(ch1_max)
+    .ch1_min(ch1_min),
+    .ch1_max(ch1_max),
+    .ch2_min(ch2_min),    // 可选：第二通道
+    .ch2_max(ch2_max)
 );
 
 endmodule 

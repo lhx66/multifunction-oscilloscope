@@ -42,8 +42,10 @@ sys_clk_gen sys_clk_gen_m0 (
 );
 
 //ADC底层驱动
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db;
-wire [ADC_BASE_WIDTH-1:0]      adc_base_data;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_db1;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_db2;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_data1;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_data2;
 wire adc_base_clk;
 adc_base_drive#(
     .ADC_BASE_WIDTH(ADC_BASE_WIDTH),
@@ -53,9 +55,22 @@ adc_base_drive#(
     .sys_clk_50M(sys_clk),
     .rst_n(sys_rst_n), 
     .adc_base_start(1), 
-    .adc_base_db(adc_base_db),	
-    .adc_base_data(adc_base_data),   		
+    .adc_base_db(adc_base_db1),	
+    .adc_base_data(adc_base_data1),   		
     .adc_base_clk(adc_base_clk)
+);
+
+adc_base_drive#(
+    .ADC_BASE_WIDTH(ADC_BASE_WIDTH),
+    .AC_CAPABLE(0),            // 1=ADC支持AC耦合, 0=仅DC
+    .ADC_SAMPLERATE(10) //MHz
+)adc_base_driver_m1(
+    .sys_clk_50M(sys_clk),
+    .rst_n(sys_rst_n), 
+    .adc_base_start(1), 
+    .adc_base_db(adc_base_db2),	
+    .adc_base_data(adc_base_data2),   		
+    .adc_base_clk( )
 );
 
 // ------------------------------------------------------
@@ -66,6 +81,7 @@ wire [31:0] sample_div_in;
 wire [11:0] trigger_level_in;
 wire acq_mode;
 wire edge_sel;
+wire [1:0] trig_mode;
 
 display_top #(
     .ADC_BASE_WIDTH(ADC_BASE_WIDTH)
@@ -74,7 +90,8 @@ display_top #(
     .sys_rst_n     (sys_rst_n),
 
     // ADC 底层驱动接口（顶层输入直接连入）
-    .adc_base_data (adc_base_data),
+    .adc_base_data1 (adc_base_data1),
+    .adc_base_data2 (adc_base_data2),
     .adc_base_clk  (adc_base_clk),
 
     //采集参数设置
@@ -82,6 +99,7 @@ display_top #(
     .trigger_level_in(trigger_level_in),//触发电平选择 初始2048
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
+    .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
 
     // HDMI
     .rstn_out(rstn_out)      ,
@@ -124,7 +142,8 @@ command_control command_control_m0 (
     .sample_div_in(sample_div_in),//运行时请求的每桶样本数 初始10
     .trigger_level_in(trigger_level_in),//触发电平选择 初始2048
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
-    .edge_sel(edge_sel)//0 = 上升沿触发, 1 = 下降沿触发
+    .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
+    .trig_mode(trig_mode)// 00:ch1, 01:ch2, 10:any
 );
 
 
@@ -144,6 +163,7 @@ always @(posedge sys_clk or negedge sys_rst_n) begin
     end
 end
 
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db = test_wave;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_db1 = da_data;
+wire [ADC_BASE_WIDTH-1:0]      adc_base_db2 = test_wave;
 
 endmodule

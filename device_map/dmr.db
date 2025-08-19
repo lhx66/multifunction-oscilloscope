@@ -2724,28 +2724,35 @@
             <data>sys_clk_gen_m0/u_gpll</data>
             <data>clkbufg_0</data>
             <data>ntclkbufg_0</data>
-            <data>310</data>
+            <data>350</data>
         </row>
         <row>
             <data>CLKOUT0</data>
             <data>adc_base_driver_m0/adc_base_pll_m0/u_gpll</data>
             <data>clkbufg_1</data>
             <data>ntclkbufg_1</data>
-            <data>193</data>
-        </row>
-        <row>
-            <data>CLKOUT0</data>
-            <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll</data>
-            <data>clkbufg_2</data>
-            <data>ntclkbufg_2</data>
-            <data>143</data>
+            <data>274</data>
         </row>
         <row>
             <data>CLKOUT0</data>
             <data>display_top_m0/u_hdmi_pll/u_gpll</data>
+            <data>clkbufg_2</data>
+            <data>ntclkbufg_2</data>
+            <data>157</data>
+        </row>
+        <row>
+            <data>CLKOUT0</data>
+            <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll</data>
             <data>clkbufg_3</data>
             <data>ntclkbufg_3</data>
-            <data>140</data>
+            <data>143</data>
+        </row>
+        <row>
+            <data>CLKOUT0</data>
+            <data>dds_m0/dds_clk_m0/u_gpll</data>
+            <data>clkbufg_4</data>
+            <data>ntclkbufg_4</data>
+            <data>71</data>
         </row>
     </table>
     <table id="device_map_reset_signal" title="Reset Signal" column_number="3">
@@ -2755,14 +2762,19 @@
             <data>Fanout</data>
         </column_headers>
         <row>
-            <data>N22</data>
-            <data>N22</data>
-            <data>598</data>
+            <data>N25</data>
+            <data>N25</data>
+            <data>734</data>
         </row>
         <row>
             <data>_$$_GND_$$_</data>
             <data>_$$_GND_$$_</data>
-            <data>20</data>
+            <data>26</data>
+        </row>
+        <row>
+            <data>dds_m0/N4</data>
+            <data>dds_m0/N4</data>
+            <data>71</data>
         </row>
         <row>
             <data>display_top_m0/video_de_inv</data>
@@ -2816,7 +2828,7 @@
         </row>
         <row>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/start</data>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N39</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N310_8</data>
             <data>4</data>
         </row>
     </table>
@@ -2827,34 +2839,34 @@
             <data>Fanout</data>
         </column_headers>
         <row>
-            <data>N22</data>
-            <data>N22</data>
-            <data>598</data>
+            <data>N25</data>
+            <data>N25</data>
+            <data>734</data>
         </row>
         <row>
             <data>ntclkbufg_0</data>
             <data>clkbufg_0</data>
-            <data>310</data>
+            <data>350</data>
         </row>
         <row>
             <data>ntclkbufg_1</data>
             <data>clkbufg_1</data>
-            <data>193</data>
+            <data>274</data>
         </row>
         <row>
             <data>ntclkbufg_2</data>
             <data>clkbufg_2</data>
-            <data>143</data>
+            <data>157</data>
         </row>
         <row>
             <data>ntclkbufg_3</data>
             <data>clkbufg_3</data>
-            <data>140</data>
+            <data>143</data>
         </row>
         <row>
             <data>display_top_m0/pixel_ypos_w [0]</data>
             <data>display_top_m0/u_video_driver/pixel_ypos[0]</data>
-            <data>89</data>
+            <data>91</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [3]</data>
@@ -2864,42 +2876,47 @@
         <row>
             <data>display_top_m0/pixel_xpos_w [1]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[1]</data>
-            <data>76</data>
+            <data>75</data>
+        </row>
+        <row>
+            <data>ntclkbufg_4</data>
+            <data>clkbufg_4</data>
+            <data>71</data>
+        </row>
+        <row>
+            <data>dds_m0/N4</data>
+            <data>dds_m0/N4</data>
+            <data>71</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [4]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[4]</data>
-            <data>67</data>
+            <data>69</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [2]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[2]</data>
-            <data>64</data>
+            <data>65</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [5]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[5]</data>
-            <data>59</data>
+            <data>61</data>
         </row>
         <row>
-            <data>acq_mode</data>
-            <data>command_control_m0/acq_mode</data>
-            <data>57</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/write_enable_pulse</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/write_enable_pulse</data>
+            <data>56</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1191</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1191</data>
+            <data>55</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [0]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[0]</data>
-            <data>56</data>
-        </row>
-        <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N182</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N459_1</data>
-            <data>54</data>
-        </row>
-        <row>
-            <data>display_top_m0/pixel_xpos_w [6]</data>
-            <data>display_top_m0/u_video_driver/pixel_xpos[6]</data>
-            <data>54</data>
+            <data>55</data>
         </row>
         <row>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N3_1</data>
@@ -2907,24 +2924,34 @@
             <data>52</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [5]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[5]</data>
+            <data>display_top_m0/pixel_xpos_w [6]</data>
+            <data>display_top_m0/u_video_driver/pixel_xpos[6]</data>
             <data>51</data>
         </row>
         <row>
-            <data>command_control_m0/N549</data>
-            <data>command_control_m0/N549</data>
+            <data>command_control_m0/N564</data>
+            <data>command_control_m0/N564</data>
             <data>49</data>
         </row>
         <row>
-            <data>command_control_m0/N511</data>
-            <data>command_control_m0/N511</data>
+            <data>command_control_m0/N524</data>
+            <data>command_control_m0/N524</data>
             <data>48</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [10]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[10]</data>
-            <data>45</data>
+            <data>48</data>
+        </row>
+        <row>
+            <data>display_top_m0/pixel_ypos_w [5]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[5]</data>
+            <data>47</data>
+        </row>
+        <row>
+            <data>display_top_m0/pixel_ypos_w [6]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[6]</data>
+            <data>46</data>
         </row>
         <row>
             <data>display_top_m0/pixel_ypos_w [4]</data>
@@ -2932,9 +2959,14 @@
             <data>45</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [6]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[6]</data>
-            <data>44</data>
+            <data>display_top_m0/pixel_xpos_w [8]</data>
+            <data>display_top_m0/u_video_driver/pixel_xpos[8]</data>
+            <data>45</data>
+        </row>
+        <row>
+            <data>display_top_m0/pixel_ypos_w [7]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[7]</data>
+            <data>43</data>
         </row>
         <row>
             <data>command_control_m0/state_reg [1]</data>
@@ -2942,68 +2974,63 @@
             <data>43</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [7]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[7]</data>
-            <data>42</data>
-        </row>
-        <row>
-            <data>display_top_m0/pixel_xpos_w [8]</data>
-            <data>display_top_m0/u_video_driver/pixel_xpos[8]</data>
-            <data>41</data>
-        </row>
-        <row>
             <data>display_top_m0/pixel_ypos_w [3]</data>
             <data>display_top_m0/u_video_driver/pixel_ypos[3]</data>
-            <data>39</data>
+            <data>42</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [9]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[9]</data>
-            <data>37</data>
+            <data>41</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/N356</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N356</data>
+            <data>39</data>
         </row>
         <row>
             <data>display_top_m0/pixel_ypos_w [2]</data>
             <data>display_top_m0/u_video_driver/pixel_ypos[2]</data>
-            <data>37</data>
+            <data>39</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/write_enable_pulse</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/write_enable_pulse</data>
-            <data>36</data>
-        </row>
-        <row>
-            <data>command_control_m0/rx_data_valid</data>
-            <data>command_control_m0/uart_rx_inst/rx_data_valid</data>
-            <data>34</data>
-        </row>
-        <row>
-            <data>display_top_m0/pixel_ypos_w [8]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[8]</data>
-            <data>34</data>
-        </row>
-        <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/_N20798</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N816_3</data>
-            <data>33</data>
+            <data>acq_mode</data>
+            <data>command_control_m0/acq_mode</data>
+            <data>38</data>
         </row>
         <row>
             <data>display_top_m0/pixel_xpos_w [7]</data>
             <data>display_top_m0/u_video_driver/pixel_xpos[7]</data>
+            <data>37</data>
+        </row>
+        <row>
+            <data>command_control_m0/rx_data_valid</data>
+            <data>command_control_m0/uart_rx_inst/rx_data_valid</data>
+            <data>35</data>
+        </row>
+        <row>
+            <data>nt_sys_rst_n</data>
+            <data>sys_rst_n_ibuf</data>
             <data>33</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N458</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N458_5</data>
+            <data>display_top_m0/pixel_ypos_w [8]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[8]</data>
+            <data>33</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/N969_1</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N356</data>
             <data>32</data>
         </row>
         <row>
             <data>command_control_m0/state_reg[0]_inv_1</data>
-            <data>command_control_m0/state_reg_inv_3</data>
+            <data>command_control_m0/state_reg_inv_2</data>
             <data>32</data>
         </row>
         <row>
             <data>command_control_m0/up_down</data>
-            <data>command_control_m0/N305_9</data>
+            <data>command_control_m0/N321_19</data>
             <data>30</data>
         </row>
         <row>
@@ -3012,9 +3039,9 @@
             <data>28</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N720</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N459_1</data>
-            <data>27</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/req_pending_adc</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/req_pending_adc</data>
+            <data>28</data>
         </row>
         <row>
             <data>command_control_m0/tx_cnt [3]</data>
@@ -3027,13 +3054,13 @@
             <data>27</data>
         </row>
         <row>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/state_reg [2]</data>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/state_reg[2]</data>
+            <data>display_top_m0/osc_ui_display_m0/in_logo_area</data>
+            <data>display_top_m0/osc_ui_display_m0/N7348</data>
             <data>26</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N555</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N555</data>
+            <data>display_top_m0/pixel_ypos_w [9]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[9]</data>
             <data>26</data>
         </row>
         <row>
@@ -3042,14 +3069,14 @@
             <data>26</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N119</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N118.lt_14</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/state_reg [2]</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/state_reg[2]</data>
             <data>26</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [9]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[9]</data>
-            <data>25</data>
+            <data>display_top_m0/video_de_inv</data>
+            <data>display_top_m0/video_de_inv</data>
+            <data>24</data>
         </row>
         <row>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/state_reg [1]</data>
@@ -3057,33 +3084,33 @@
             <data>24</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/_N17451</data>
-            <data>display_top_m0/osc_ui_display_m0/N9333_13_1</data>
+            <data>display_top_m0/pixel_ypos_w [10]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[10]</data>
             <data>24</data>
         </row>
         <row>
-            <data>display_top_m0/video_de_inv</data>
-            <data>display_top_m0/video_de_inv</data>
-            <data>24</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/_N17452</data>
-            <data>display_top_m0/osc_ui_display_m0/N9333_14_4</data>
+            <data>display_top_m0/pixel_ypos_w [1]</data>
+            <data>display_top_m0/u_video_driver/pixel_ypos[1]</data>
             <data>23</data>
         </row>
         <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/armed</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/armed</data>
+            <data>23</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/N208</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N208_mux13_5</data>
+            <data>22</data>
+        </row>
+        <row>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N539</data>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N539</data>
             <data>22</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [10]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[10]</data>
-            <data>22</data>
-        </row>
-        <row>
-            <data>command_control_m0/receive_data [33]</data>
-            <data>command_control_m0/receive_data[33]</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/_N16984</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1324_2</data>
             <data>22</data>
         </row>
         <row>
@@ -3092,29 +3119,19 @@
             <data>21</data>
         </row>
         <row>
-            <data>display_top_m0/pixel_ypos_w [1]</data>
-            <data>display_top_m0/u_video_driver/pixel_ypos[1]</data>
-            <data>21</data>
-        </row>
-        <row>
-            <data>nt_sys_rst_n</data>
-            <data>sys_rst_n_ibuf</data>
-            <data>21</data>
-        </row>
-        <row>
-            <data>command_control_m0/receive_data [41]</data>
-            <data>command_control_m0/receive_data[41]</data>
-            <data>21</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/in_wave_area</data>
-            <data>display_top_m0/osc_ui_display_m0/N135_1</data>
-            <data>21</data>
-        </row>
-        <row>
             <data>command_control_m0/uart_rx_inst/N201 [3]</data>
             <data>command_control_m0/uart_rx_inst/N158_30</data>
             <data>21</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/N967_1_inv_1</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N967_1</data>
+            <data>20</data>
+        </row>
+        <row>
+            <data>command_control_m0/N271</data>
+            <data>command_control_m0/N271_38</data>
+            <data>20</data>
         </row>
         <row>
             <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N591</data>
@@ -3122,19 +3139,29 @@
             <data>20</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/N615_inv_1_inv</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N615_inv_1_inv</data>
+            <data>display_top_m0/osc_ui_display_m0/in_wave_area</data>
+            <data>display_top_m0/osc_ui_display_m0/N135_1</data>
             <data>20</data>
         </row>
         <row>
-            <data>display_top_m0/adc_data_send_to_display_m0/_N20806</data>
-            <data>display_top_m0/adc_data_send_to_display_m0/N165_7[0]_1</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N274</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N273.lt_14</data>
             <data>20</data>
         </row>
         <row>
-            <data>command_control_m0/_N20983</data>
-            <data>command_control_m0/N264_47</data>
-            <data>20</data>
+            <data>display_top_m0/_N21591</data>
+            <data>display_top_m0/osc_ui_display_m0/N957_mux9_2</data>
+            <data>18</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/in_valid_pipe [0]</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/in_valid_pipe[0]</data>
+            <data>18</data>
+        </row>
+        <row>
+            <data>command_control_m0/N316</data>
+            <data>command_control_m0/N316_10</data>
+            <data>18</data>
         </row>
         <row>
             <data>command_control_m0/tx_cnt [1]</data>
@@ -3142,14 +3169,24 @@
             <data>18</data>
         </row>
         <row>
-            <data>display_top_m0/_N20889</data>
-            <data>display_top_m0/osc_ui_display_m0/N957_mux9_2</data>
-            <data>18</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1041</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1041_or[0]_1</data>
+            <data>17</data>
         </row>
         <row>
-            <data>command_control_m0/N309</data>
-            <data>command_control_m0/N309_9</data>
-            <data>18</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1342</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1342</data>
+            <data>16</data>
+        </row>
+        <row>
+            <data>display_top_m0/adc_data_send_to_display_m0/_N17044</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N970_7_3</data>
+            <data>16</data>
+        </row>
+        <row>
+            <data>command_control_m0/N312</data>
+            <data>command_control_m0/N315</data>
+            <data>16</data>
         </row>
         <row>
             <data>command_control_m0/uart_rx_inst/N60_inv</data>
@@ -3157,18 +3194,8 @@
             <data>16</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N933</data>
-            <data>display_top_m0/osc_ui_display_m0/N933_1</data>
-            <data>15</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/in_logo_area</data>
-            <data>display_top_m0/osc_ui_display_m0/N7348</data>
-            <data>15</data>
-        </row>
-        <row>
-            <data>command_control_m0/uart_tx_inst/N109_inv</data>
-            <data>command_control_m0/uart_tx_inst/N109_inv</data>
+            <data>command_control_m0/N315</data>
+            <data>command_control_m0/N315</data>
             <data>15</data>
         </row>
         <row>
@@ -3177,13 +3204,8 @@
             <data>15</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N9889 [9]</data>
-            <data>display_top_m0/osc_ui_display_m0/N1098_1_8</data>
-            <data>15</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/N9889 [8]</data>
-            <data>display_top_m0/osc_ui_display_m0/N1098_1_7</data>
+            <data>display_top_m0/osc_ui_display_m0/N30</data>
+            <data>display_top_m0/osc_ui_display_m0/N29.lt_4</data>
             <data>15</data>
         </row>
         <row>
@@ -3192,8 +3214,8 @@
             <data>15</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [0]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[0]</data>
+            <data>command_control_m0/uart_tx_inst/N109_inv</data>
+            <data>command_control_m0/uart_tx_inst/N109_inv</data>
             <data>15</data>
         </row>
         <row>
@@ -3202,53 +3224,48 @@
             <data>15</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N9889 [3]</data>
-            <data>display_top_m0/osc_ui_display_m0/N1098_1_2</data>
-            <data>15</data>
-        </row>
-        <row>
             <data>display_top_m0/osc_ui_display_m0/N9889 [4]</data>
             <data>display_top_m0/osc_ui_display_m0/N1098_1_3</data>
             <data>15</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N9831 [9]</data>
-            <data>display_top_m0/osc_ui_display_m0/N3196_1_8</data>
+            <data>display_top_m0/osc_ui_display_m0/N9889 [9]</data>
+            <data>display_top_m0/osc_ui_display_m0/N1098_1_8</data>
+            <data>15</data>
+        </row>
+        <row>
+            <data>display_top_m0/osc_ui_display_m0/N9889 [3]</data>
+            <data>display_top_m0/osc_ui_display_m0/N1098_1_2</data>
+            <data>15</data>
+        </row>
+        <row>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/dsu</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N316_3</data>
+            <data>15</data>
+        </row>
+        <row>
+            <data>display_top_m0/osc_ui_display_m0/N9889 [8]</data>
+            <data>display_top_m0/osc_ui_display_m0/N1098_1_7</data>
+            <data>15</data>
+        </row>
+        <row>
+            <data>display_top_m0/osc_ui_display_m0/logo_addr [0]</data>
+            <data>display_top_m0/osc_ui_display_m0/logo_addr[0]</data>
+            <data>15</data>
+        </row>
+        <row>
+            <data>display_top_m0/osc_ui_display_m0/logo_addr [1]</data>
+            <data>display_top_m0/osc_ui_display_m0/logo_addr[1]</data>
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N9831 [8]</data>
-            <data>display_top_m0/osc_ui_display_m0/N3196_1_7</data>
+            <data>display_top_m0/osc_ui_display_m0/_N17698</data>
+            <data>display_top_m0/osc_ui_display_m0/N9333_13_1</data>
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/u_hdmi_drive/N5</data>
-            <data>display_top_m0/u_hdmi_drive/N5</data>
-            <data>14</data>
-        </row>
-        <row>
-            <data>command_control_m0/N308</data>
-            <data>command_control_m0/N308</data>
-            <data>14</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/N917_inv</data>
-            <data>display_top_m0/osc_ui_display_m0/N912.lt_4</data>
-            <data>14</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/N9831 [7]</data>
-            <data>display_top_m0/osc_ui_display_m0/N3196_1_6</data>
-            <data>14</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/N9889 [10]</data>
-            <data>display_top_m0/osc_ui_display_m0/N1098_1_9</data>
-            <data>14</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/N9831 [5]</data>
-            <data>display_top_m0/osc_ui_display_m0/N3196_1_4</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1340</data>
+            <data>display_top_m0/adc_data_send_to_display_m0/N1340</data>
             <data>14</data>
         </row>
         <row>
@@ -3257,18 +3274,23 @@
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/dsu</data>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N316_5</data>
+            <data>display_top_m0/osc_ui_display_m0/N9831 [8]</data>
+            <data>display_top_m0/osc_ui_display_m0/N3196_1_7</data>
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/N9831 [3]</data>
-            <data>display_top_m0/osc_ui_display_m0/N3196_1_2</data>
+            <data>display_top_m0/osc_ui_display_m0/N9831 [7]</data>
+            <data>display_top_m0/osc_ui_display_m0/N3196_1_6</data>
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/start</data>
-            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N39</data>
+            <data>display_top_m0/u_hdmi_drive/N5</data>
+            <data>display_top_m0/u_hdmi_drive/N5</data>
+            <data>14</data>
+        </row>
+        <row>
+            <data>display_top_m0/osc_ui_display_m0/_N17699</data>
+            <data>display_top_m0/osc_ui_display_m0/N9333_14_4</data>
             <data>14</data>
         </row>
         <row>
@@ -3277,53 +3299,43 @@
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [1]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[1]</data>
+            <data>display_top_m0/osc_ui_display_m0/N9831 [9]</data>
+            <data>display_top_m0/osc_ui_display_m0/N3196_1_8</data>
             <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [10]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[10]</data>
-            <data>13</data>
+            <data>display_top_m0/osc_ui_display_m0/N9889 [10]</data>
+            <data>display_top_m0/osc_ui_display_m0/N1098_1_9</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [9]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[9]</data>
-            <data>13</data>
+            <data>dds_m0/u_da_wave_send/wave_select [0]</data>
+            <data>dds_m0/u_da_wave_send/wave_select[0]</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [8]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[8]</data>
-            <data>13</data>
+            <data>display_top_m0/osc_ui_display_m0/N928_inv</data>
+            <data>display_top_m0/osc_ui_display_m0/N928</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [7]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[7]</data>
-            <data>13</data>
+            <data>display_top_m0/osc_ui_display_m0/N9831 [5]</data>
+            <data>display_top_m0/osc_ui_display_m0/N3196_1_4</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [6]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[6]</data>
-            <data>13</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/start</data>
+            <data>display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N310_8</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [5]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[5]</data>
-            <data>13</data>
+            <data>display_top_m0/osc_ui_display_m0/N9831 [3]</data>
+            <data>display_top_m0/osc_ui_display_m0/N3196_1_2</data>
+            <data>14</data>
         </row>
         <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [4]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[4]</data>
-            <data>13</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [3]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[3]</data>
-            <data>13</data>
-        </row>
-        <row>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr [2]</data>
-            <data>display_top_m0/osc_ui_display_m0/logo_addr[2]</data>
+            <data>edge_sel</data>
+            <data>command_control_m0/edge_sel</data>
             <data>13</data>
         </row>
     </table>
@@ -3342,13 +3354,13 @@
         </row>
         <row>
             <data>FF</data>
-            <data>768</data>
+            <data>971</data>
             <data>133200</data>
             <data>1</data>
         </row>
         <row>
             <data>LUT</data>
-            <data>2083</data>
+            <data>2261</data>
             <data>66600</data>
             <data>4</data>
         </row>
@@ -3360,15 +3372,15 @@
         </row>
         <row>
             <data>DRM</data>
-            <data>8.5</data>
+            <data>11</data>
             <data>155</data>
-            <data>6</data>
+            <data>8</data>
         </row>
         <row>
             <data>IO</data>
-            <data>36</data>
+            <data>38</data>
             <data>300</data>
-            <data>12</data>
+            <data>13</data>
         </row>
         <row>
             <data>RCKB</data>
@@ -3384,9 +3396,9 @@
         </row>
         <row>
             <data>USCM</data>
-            <data>4</data>
+            <data>5</data>
             <data>32</data>
-            <data>13</data>
+            <data>16</data>
         </row>
         <row>
             <data>CCS</data>
@@ -3414,9 +3426,9 @@
         </row>
         <row>
             <data>GPLL</data>
-            <data>4</data>
+            <data>5</data>
             <data>6</data>
-            <data>67</data>
+            <data>84</data>
         </row>
         <row>
             <data>PPLL</data>
@@ -3493,7 +3505,7 @@
             <data>0h:0m:8s</data>
             <data>0h:0m:8s</data>
             <data>0h:0m:10s</data>
-            <data>365</data>
+            <data>376</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -3502,28 +3514,28 @@
     <table id="device_map_messages" title="Device Map Messages" column_number="1">
         <column_headers/>
         <row>
-            <data message="5">Adm-4019: Unable to further flatten instance 'dds_m0'. The design is empty.</data>
-        </row>
-        <row>
             <data message="4">The instance clkbufg_0(GTP_CLKBUFG) has been inserted on the net sys_clk in design, driver pin CLKOUT0(instance sys_clk_gen_m0/u_gpll) -&gt; load pin CLK(instance command_control_m0/acq_mode).</data>
         </row>
         <row>
             <data message="4">The instance clkbufg_1(GTP_CLKBUFG) has been inserted on the net adc_base_clk in design, driver pin CLKOUT0(instance adc_base_driver_m0/adc_base_pll_m0/u_gpll) -&gt; load pin CLK(instance display_top_m0/adc_data_send_to_display_m0/ack_sync0_adc).</data>
         </row>
         <row>
-            <data message="4">The instance clkbufg_2(GTP_CLKBUFG) has been inserted on the net display_top_m0/u_hdmi_drive/cfg_clk in design, driver pin CLKOUT0(instance display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll) -&gt; load pin CLKA(instance display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N325_2_concat_2).</data>
+            <data message="4">The instance clkbufg_2(GTP_CLKBUFG) has been inserted on the net nt_pixclk_out in design, driver pin CLKOUT0(instance display_top_m0/u_hdmi_pll/u_gpll) -&gt; load pin CLKA(instance display_top_m0/osc_ui_display_m0/LOGO_ROM_M0/U_ipm2l_rom_LOGO_ROM/U_ipm2l_spram/ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1).</data>
         </row>
         <row>
-            <data message="4">The instance clkbufg_3(GTP_CLKBUFG) has been inserted on the net nt_pixclk_out in design, driver pin CLKOUT0(instance display_top_m0/u_hdmi_pll/u_gpll) -&gt; load pin CLKA(instance display_top_m0/osc_ui_display_m0/LOGO_ROM_M0/U_ipm2l_rom_LOGO_ROM/U_ipm2l_spram/ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1).</data>
+            <data message="4">The instance clkbufg_3(GTP_CLKBUFG) has been inserted on the net display_top_m0/u_hdmi_drive/cfg_clk in design, driver pin CLKOUT0(instance display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll) -&gt; load pin CLKA(instance display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N325_2_concat_2).</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: N36_2_1/gateop, insts:11.</data>
+            <data message="4">The instance clkbufg_4(GTP_CLKBUFG) has been inserted on the net dds_m0/clk_100m in design, driver pin CLKOUT0(instance dds_m0/dds_clk_m0/u_gpll) -&gt; load pin CLK(instance dds_m0/u_da_wave_send/freq_adj[0]).</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: N39_2_1/gateop, insts:11.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: command_control_m0/N40_1_1/gateop, insts:31.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: command_control_m0/N190_6_0/gateop, insts:9.</data>
+            <data message="4">Infer CARRY group, base inst: command_control_m0/N191_6_0/gateop, insts:9.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: command_control_m0/uart_rx_inst/N120_1_0/gateop, insts:16.</data>
@@ -3532,43 +3544,73 @@
             <data message="4">Infer CARRY group, base inst: command_control_m0/uart_tx_inst/N114_1_1/gateop, insts:15.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N45.lt_0/gateop, insts:5.</data>
+            <data message="4">Infer CARRY group, base inst: dds_m0/u_key_freq_debounce/N10_1.fsub_1/gateop, insts:19.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N47.lt_0/gateop, insts:5.</data>
+            <data message="4">Infer CARRY group, base inst: dds_m0/u_key_wave_debounce/N10_1.fsub_1/gateop, insts:19.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N51.lt_0/gateop, insts:5.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N52.lt_0/gateop, insts:4.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N53.lt_0/gateop, insts:5.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N54.lt_0/gateop, insts:4.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N73_2_0/gateop, insts:20.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N58.lt_0/gateop, insts:4.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N104.lt_0/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N60.lt_0/gateop, insts:4.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N110.lt_0/gateop, insts:6.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N83.lt_0/gateop, insts:5.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N117_1_1/gateop, insts:31.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N85.lt_0/gateop, insts:5.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N118.lt_0/gateop, insts:11.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N89.lt_0/gateop, insts:5.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N126_2_1/gateop, insts:10.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N91.lt_0/gateop, insts:5.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N214_2_0/gateop, insts:20.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N247.lt_0/gateop, insts:5.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N253.lt_0/gateop, insts:4.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N259.lt_0/gateop, insts:6.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N265.lt_0/gateop, insts:6.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N272_1_1/gateop, insts:31.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N273.lt_0/gateop, insts:11.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/adc_data_send_to_display_m0/N285_2_1/gateop, insts:10.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N29.lt_0/gateop, insts:5.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N45.lt_0/gateop, insts:5.</data>
         </row>
         <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N126_mux6_3/gateop, insts:2.</data>
+        </row>
+        <row>
             <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N912.lt_0/gateop, insts:5.</data>
         </row>
         <row>
-            <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N915.lt_0/gateop, insts:4.</data>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N915.lt_0/gateop, insts:5.</data>
         </row>
         <row>
             <data message="4">Infer CARRY group, base inst: display_top_m0/osc_ui_display_m0/N923.lt_0/gateop, insts:5.</data>
@@ -3856,7 +3898,25 @@
             <data message="4">Infer CARRY group, base inst: display_top_m0/u_video_driver/N99_1.fsub_1/gateop, insts:9.</data>
         </row>
         <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N14_7/gateop, insts:2.</data>
+        </row>
+        <row>
             <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N98_1_1/gateop, insts:21.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/U_ms7210_ctl/N403_25/gateop, insts:3.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N50/gateop, insts:2.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N310_7/gateop, insts:2.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N313_7/gateop, insts:2.</data>
+        </row>
+        <row>
+            <data message="4">Infer CARRY group, base inst: display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/N461_8_or[0]_3/gateop, insts:2.</data>
         </row>
         <row>
             <data message="5">Public-4010: Pcf file C:/Users/lhx/Desktop/lan_osc/device_map/osc_top.pcf has been covered.</data>
@@ -3950,13 +4010,13 @@
                     <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 39.960000 79.920000} [get_pins {display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll.CLKOUT0}] -add</data>
                 </row>
                 <row>
-                    <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|display_top_m0/u_hdmi_pll/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 0.000000 0.000000} [get_pins {display_top_m0/u_hdmi_pll/u_gpll.CLKOUT0}] -add</data>
+                    <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|display_top_m0/u_hdmi_pll/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 -3.746250 -7.492500} [get_pins {display_top_m0/u_hdmi_pll/u_gpll.CLKOUT0}] -add</data>
                 </row>
                 <row>
                     <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|adc_base_driver_m0/adc_base_pll_m0/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 39.960000 79.920000} [get_pins {adc_base_driver_m0/adc_base_pll_m0/u_gpll.CLKOUT0}] -add</data>
                 </row>
                 <row>
-                    <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|dds_m0/dds_clk_m0/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 89.910000 179.820000} -add</data>
+                    <data>create_generated_clock -name {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|dds_m0/dds_clk_m0/u_gpll/CLKOUT0_Inferred} -master_clock {sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred} -source [get_pins {sys_clk_gen_m0/u_gpll.CLKOUT0}] -edges {1 2 3} -edge_shift {0.000000 89.910000 179.820000} [get_pins {dds_m0/dds_clk_m0/u_gpll.CLKOUT0}] -add</data>
                 </row>
             </table>
         </table_container>
@@ -3970,7 +4030,47 @@
                     <data>Value</data>
                 </column_headers>
                 <row>
+                    <data>i:dds_m0/u_da_wave_send/ND6[0]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>i:dds_m0/u_da_wave_send/ND6[1]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>i:dds_m0/u_da_wave_send/ND7[0]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>i:dds_m0/u_da_wave_send/ND7[1]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
                     <data>i:display_top_m0/u_hdmi_drive/ms72xx_ctl/iic_dri_inst/ND18</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>n:dds_m0/u_da_wave_send/freq_select [0]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>n:dds_m0/u_da_wave_send/freq_select [1]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>n:dds_m0/u_da_wave_send/wave_select [0]</data>
+                    <data>PAP_MARK_DEBUG</data>
+                    <data>true</data>
+                </row>
+                <row>
+                    <data>n:dds_m0/u_da_wave_send/wave_select [1]</data>
                     <data>PAP_MARK_DEBUG</data>
                     <data>true</data>
                 </row>
