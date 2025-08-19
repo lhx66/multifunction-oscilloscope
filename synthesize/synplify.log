@@ -1,0 +1,35 @@
+
+Inputs and Outputs :
++-----------------------------------------------------------------------------------------------------------+
+| Type       | File Name                                                                                   
++-----------------------------------------------------------------------------------------------------------+
+| Input      | C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v                                      
+|            | C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v                                               
+|            | C:/Users/lhx/Desktop/lan_osc/source/dds/key_debounce.v                                      
+|            | C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v                              
+|            | C:/Users/lhx/Desktop/lan_osc/source/uart/uart_rx.v                                          
+|            | C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v                                        
+|            | C:/Users/lhx/Desktop/lan_osc/source/uart/uart_tx.v                                          
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v                   
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/asyn_rst_syn.v                               
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v                                
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/dvi_encoder.v                                
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/dvi_transmitter_top.v                        
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v                             
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/serializer_10_to_1.v                         
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v                               
+|            | C:/Users/lhx/Desktop/lan_osc/source/osc_top.v                                               
+|            | C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v                         
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.idf                           
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_clk/hdmi_clk.idf                                   
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.idf     
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.idf                                   
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.idf                                     
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.idf                               
+|            | C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.idf                             
+| Output     | C:/Users/lhx/Desktop/lan_osc/synthesize/snr.db                                              
+|            | C:/Users/lhx/Desktop/lan_osc/synthesize/synplify.log                                        
++-----------------------------------------------------------------------------------------------------------+
+
+
+Flow Command: synthesize -include_path {C:/Users/lhx/Desktop/lan_osc} -selected_syn_tool_opt 1 -top_module osc_top

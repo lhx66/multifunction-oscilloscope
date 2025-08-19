@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="116" height="70" viewBox="0 0 116 70"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <!-- 外壳 -->
+  <defs>
+    <linearGradient id="caseGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2e2e2e"/>
+      <stop offset="1" stop-color="#0f0f0f"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="112" height="66" rx="4" ry="4"
+        fill="url(#caseGrad)" stroke="#555" stroke-width="1"/>
+
+  <!-- 顶部品牌条 -->
+  <rect x="2" y="2" width="112" height="10" rx="4 4 0 0" fill="#111"/>
+  <text x="58" y="9" font-size="6" text-anchor="middle"
+        font-family="Helvetica, Arial" fill="#00E7FF">LanScope</text>
+
+  <!-- 左侧旋钮 + 按键 -->
+  <circle cx="10" cy="18" r="3" fill="#333" stroke="#555" stroke-width="1"/>
+  <circle cx="10" cy="28" r="2" fill="#333" stroke="#555" stroke-width="1"/>
+
+  <!-- 屏幕 -->
+  <rect x="20" y="16" width="90" height="36" rx="2" ry="2"
+        fill="#001100"/>
+
+  <!-- 网格 -->
+  <g stroke="#003000" stroke-width="0.4" opacity="0.4">
+    <line x1="20" y1="25" x2="110" y2="25"/>
+    <line x1="20" y1="34" x2="110" y2="34"/>
+    <line x1="38" y1="16" x2="38" y2="52"/>
+    <line x1="65" y1="16" x2="65" y2="52"/>
+    <line x1="92" y1="16" x2="92" y2="52"/>
+  </g>
+
+  <!-- 触发线 -->
+  <line x1="92" y1="16" x2="92" y2="52"
+        stroke="#00FF41" stroke-width="1" stroke-dasharray="2 2"/>
+
+  <!-- 双通道波形 -->
+  <!-- CH1 正弦 -->
+  <path d="M20 29 Q30 22 40 29 T65 29 T90 29"
+        stroke="#00FF41" stroke-width="1.5" fill="none"/>
+  <!-- CH2 方波 -->
+  <path d="M20 38 L30 38 30 30 40 30 40 38 50 38 50 30
+           60 30 60 38 70 38 70 30 80 30 80 38 90 38"
+        stroke="#00E7FF" stroke-width="1.5" fill="none"/>
+
+  <!-- 下方指示灯 -->
+  <circle cx="30" cy="58" r="2" fill="#00FF41"/>
+  <text x="34" y="60" font-size="5" font-family="Arial" fill="#00FF41">CH1</text>
+  <circle cx="60" cy="58" r="2" fill="#00E7FF"/>
+  <text x="64" y="60" font-size="5" font-family="Arial" fill="#00E7FF">CH2</text>
+
+  <!-- 右下角「澜测」 -->
+  <text x="106" y="67" font-size="10" text-anchor="end"
+        font-family="楷体" font-weight="900"
+        fill="#ADD8E6">澜测</text>
+</svg>
