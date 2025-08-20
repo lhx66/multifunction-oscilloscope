@@ -8,12 +8,13 @@ module command_control(
     output reg [11:0] trigger_level_in,//触发电平选择 初始2048
     output reg acq_mode,//0 = 触发采集, 1 = 自由采集
     output reg edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
-    output reg [1:0] trig_mode// 00:ch1, 01:ch2, 10:any
+    output reg [1:0] trig_mode,// 00:ch1, 01:ch2, 10:any
+    output reg [7:0] gain_offset_change //{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
 );
 
 parameter                        CLK_FRE  = 50;//Mhz
 parameter                        UART_FRE = 115200;//Mhz
-parameter                        DATA_NUM = 16;
+parameter                        DATA_NUM = 32;
 localparam                       IDLE =  0;
 localparam                       SEND =  1;   //send 
 localparam                       WAIT =  2;   //wait 1 second and send uart received data
@@ -26,7 +27,7 @@ wire                             rx_data_ready;
 reg[7:0]                         rx_cnt;
 reg[31:0]                        wait_cnt;
 reg[3:0]                         state;
-reg [16 * 8 - 1:0]                      send_data;
+reg [DATA_NUM * 8 - 1:0]                      send_data;
 reg send_start;
 reg [6*8-1:0] receive_data;
 wire [7:0] rx_data;
@@ -165,7 +166,7 @@ always @ (posedge clk or negedge rst_n) begin
                 32'hFCFC_0D0A:begin
                 trigger_level_in <= (up_down&&(trigger_level_in<12'd4068))? (trigger_level_in+40):
                                     (up_down&&(trigger_level_in>12'd48))? (trigger_level_in-40):12'd2048;
-                send_data <= (up_down)?{"trigger up",16'h0d0a}:{"trigger down",16'h0d0a};send_start <= 1'b1; 
+                send_data <= (up_down)?{"triggerlevel up",16'h0d0a}:{"triggerlevel down",16'h0d0a};send_start <= 1'b1; 
                 receive_data <= 0; end //触发电平调整
 
                 32'hECEC_0D0A:begin
@@ -175,15 +176,22 @@ always @ (posedge clk or negedge rst_n) begin
 
                 32'hEDED_0D0A:begin
                 edge_sel <= ~edge_sel;
-                send_data <= (edge_sel)?{"up-trigger",16'h0d0a}:{"down-trigger",16'h0d0a};send_start <= 1'b1; 
+                send_data <= (edge_sel)?{"up trigger",16'h0d0a}:{"down trigger",16'h0d0a};send_start <= 1'b1; 
                 receive_data <= 0; end //0 = 上升沿触发, 1 = 下降沿触发
 
                 32'hCACA_0D0A:begin
                 trig_mode <= receive_data[17:16];
-                //send_data <= (edge_sel)?{"up-trigger",16'h0d0a}:{"down-trigger",16'h0d0a};send_start <= 1'b1; 
+                send_data <= {"trigger source set",16'h0d0a};send_start <= 1'b1;
                 receive_data <= 0; end // 00:ch1, 01:ch2, 10:any
 
-                default:send_start <= 1'b0;       
+                32'hCDCA_0D0A:begin
+                gain_offset_change <= receive_data[23:16];
+                send_data <= {"gain offset set",16'h0d0a};send_start <= 1'b1;
+                receive_data <= 0; end//{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
+
+                default:begin
+                send_start <= 1'b0;  gain_offset_change <= 8'd0;
+                end     
             endcase
     end
 end

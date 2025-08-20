@@ -15,6 +15,10 @@ module  display_top #(
     input acq_mode,//0 = 触发采集, 1 = 自由采集
     input edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
     input  [1:0]  trig_mode,       // 00:ch1, 01:ch2, 10:any
+    input [1:0]               ch1_gain_change,// 00不变,01增加,10减少
+    input [1:0]               ch2_gain_change,
+    input [1:0]               ch1_offset_change,
+    input [1:0]               ch2_offset_change,
    
 //hdmi接口 
     output rstn_out,
@@ -103,6 +107,8 @@ hdmi_drive u_hdmi_drive(
 wire [2*ADC_BASE_WIDTH-1:0]      display_data1;
 wire [2*ADC_BASE_WIDTH-1:0]      display_data2;
 wire frame_start = (pixel_xpos_w==0) && (pixel_ypos_w==0);
+localparam rd_data_latency = 11'd5;//由于屏幕上并非从第一列开始写入数据，并且其他计算模块引入了延迟
+wire [10:0] hdmi_read_x = (pixel_xpos_w>rd_data_latency)?(pixel_xpos_w - rd_data_latency):11'd0;
 
 adc_data_send_to_display #(
     .DATA_W(ADC_BASE_WIDTH),               // ADC 位宽
@@ -130,29 +136,38 @@ adc_data_send_to_display #(
 );
 
 //数据预处理
-wire [2*ADC_BASE_WIDTH-1:0] ch1_display_data;
-wire [2*ADC_BASE_WIDTH-1:0] ch2_display_data;
+wire [2*ADC_BASE_WIDTH+1:0] ch1_display_data;
+wire [2*ADC_BASE_WIDTH+1:0] ch2_display_data;
+
 wave_preprocessing #(
     .DATA_W(ADC_BASE_WIDTH)   // 9–16 任意值
 )wave_preprocessing_m0(
-    .sys_clk_50m(sys_clk),
+    .sys_clk_50m(pixel_clk),
     .sys_rst_n(sys_rst_n),
     .ch1_initial_data(display_data1),
     .ch2_initial_data(display_data2),
-    .ch1_gain_select(4'd5),
-    .ch2_gain_select(4'd5),
-    .ch1_offset_select(4'd5),
-    .ch2_offset_select(4'd5),
+    .ch1_gain_change(ch1_gain_change),
+    .ch2_gain_change(ch2_gain_change),
+    .ch1_offset_change(ch1_offset_change),
+    .ch2_offset_change(ch2_offset_change),
+    // 输出显示：每通道 {of_min, of_max, min, max}
     .ch1_display_data(ch1_display_data),
-    .ch2_display_data(ch2_display_data)
+    .ch2_display_data(ch2_display_data),
+    // 暴露当前档位/步数以便 UI 显示
+    .ch1_gain_level_out(),   // -11..+11
+    .ch2_gain_level_out(),
+    .ch1_offset_level_out(), // -64..+64 (每步 = 8)
+    .ch2_offset_level_out()
 );
 
 //绘图只取高9位
-wire [8:0] ch1_min = display_data1[23:15];
-wire [8:0] ch1_max = display_data1[11:3];
-wire [8:0] ch2_min = display_data2[23:15];
-wire [8:0] ch2_max = display_data2[11:3];
-wire [10:0]  meas_col_pos = 11'd680;
+wire [8:0] ch1_min = ch1_display_data[2*ADC_BASE_WIDTH-1:2*ADC_BASE_WIDTH-9];
+wire [8:0] ch1_max = ch1_display_data[ADC_BASE_WIDTH-1:ADC_BASE_WIDTH-9];
+wire [1:0] ch1_overflow = ch1_display_data[2*ADC_BASE_WIDTH+1:2*ADC_BASE_WIDTH];
+wire [8:0] ch2_min = ch2_display_data[2*ADC_BASE_WIDTH-1:2*ADC_BASE_WIDTH-9];
+wire [8:0] ch2_max = ch2_display_data[ADC_BASE_WIDTH-1:ADC_BASE_WIDTH-9];
+wire [1:0] ch2_overflow = ch2_display_data[2*ADC_BASE_WIDTH+1:2*ADC_BASE_WIDTH];
+wire [10:0]  meas_col_pos = 11'd1008;
 wire [10:0]  meas_row_pos = 11'd220;
 wire trigger_on = acq_mode;
 wire [31:0]  timebase_ms = 32'd100;
@@ -176,8 +191,10 @@ osc_ui_display #(
     // 每列对应的 min/max（外部按 column 把对应列的数据驱动到本模块）
     .ch1_min(ch1_min),
     .ch1_max(ch1_max),
+    .ch1_overflow(ch1_overflow),
     .ch2_min(ch2_min),    // 可选：第二通道
-    .ch2_max(ch2_max)
+    .ch2_max(ch2_max),
+    .ch2_overflow(ch2_overflow)
 );
 
 endmodule 

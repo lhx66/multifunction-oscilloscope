@@ -3,23 +3,23 @@ project name,lan_osc.pds
 
 Single Seed:
 Seed,State,Convergence,Setup(Slow),Setup(Fast),Hold(Slow),Hold(Fast),Recovery(Slow),Recovery(Fast),Removal(Slow),Removal(Fast),PBM-GP,PBM-PreGP,PBM-PostGP,LP,Total Placement Cpu Time,Detailed routing,Total Routing Cpu Time,Wire Length After Post-GP,Wire Length After LP,Wire Length After DP,Routing Arc Length,Worst Slack After GP Timing,Worst Slack After LP Timing,Worst Slack Before RP,Worst Slack Before DP,Worst Slack After DP,Worst Slack After Placement,Worst Slack After TA By Preroute,TNS After DP,TNS Before Route,Setup(Slow) Total Failing TNS,Setup(Slow) Total Failing Endpoints,Hold(Slow) Total Failing THS,Hold(Slow) Total Failing Endpoints,Power
-single,OK,Fail,-1.488,-0.071,0.177,0.126,97.757,98.579,0.621,0.441,NA,NA,NA,0.11,7.27,1.88,9.69,NA,NA,NA,29919,NA,NA,-1018,-283,613,613,NA,0,0,-56.061,84,0.000,0,NA
+single,OK,Fail,-15.093,-8.365,0.160,0.110,97.671,98.533,0.609,0.412,NA,NA,NA,0.22,13.02,3.22,16.06,NA,NA,NA,37704,NA,NA,-558,174,679,676,NA,0,0,-1184.537,217,0.000,0,NA
 Pass Rate/Convergence Rate,100.00%,0.00%
 
 Synthesize:
-control_set,56
+control_set,60
 Synthesize Performance Summary:
 slack category,Synthesize Setup WNS,Synthesize Setup TNS,Synthesize Recovery WNS,Synthesize Recovery TNS
-slack value,-0.808,-2.424,97.729,0.000
-Synthesize Process Cpu Time,0h:0m:14s
+slack value,-1.113,-3.339,97.729,0.000
+Synthesize Process Cpu Time,0h:0m:18s
 
 Device Map:
 Device Map Resource Usage Summary:
 Logic Utilization,LUT,FF,DRM,APM,Distributed RAM,HSSTHP,USCM,HCKB,RCKB
-Used,2261,971,11,0,0,NA,5,0,0
+Used,2738,1387,11,0,0,NA,5,0,0
 Available,66600,133200,155,240,19900,NA,32,96,24
-Utilization(%),4%,1%,8%,0%,0%,NA,16%,0%,0%
-Device Map Process Cpu Time,0h:0m:8s
+Utilization(%),5%,2%,8%,0%,0%,NA,16%,0%,0%
+Device Map Process Cpu Time,0h:0m:9s
 
 Project Configurations:
 top module,osc_top

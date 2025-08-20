@@ -12,8 +12,10 @@ module osc_ui_display #(
     output reg   [23:0]  vga_rgb888,
     input  wire [DATA_W-1:0]    ch1_min,
     input  wire [DATA_W-1:0]    ch1_max,
+    input  wire [1:0] ch1_overflow,
     input  wire [DATA_W-1:0]    ch2_min,
     input  wire [DATA_W-1:0]    ch2_max,
+    input  wire [1:0] ch2_overflow,
     input  wire [10:0]  meas_col_pos, // 相对于波形区: 0 .. WAVE_WIDTH-1
     input  wire [10:0]  meas_row_pos, // 相对于波形区: 0 .. WAVE_HEIGHT-1
     input  wire         trigger_on,
@@ -102,8 +104,8 @@ localparam integer WAVE_CENTER_X = WAVE_LEFT + WAVE_HALF_WIDTH;
 localparam integer WAVE_CENTER_Y = WAVE_TOP  + WAVE_HALF_HEIGHT;
 
 // -------------------- 颜色 --------------------
-localparam [23:0] COLOR_BG         = 24'h001122;
-localparam [23:0] COLOR_PANEL      = 24'h101018;
+localparam [23:0] COLOR_BG         = 24'h808080;
+localparam [23:0] COLOR_PANEL      = 24'h1C1C1C;
 localparam [23:0] COLOR_GRID       = 24'h444444;
 localparam [23:0] COLOR_GRID_AXIS  = 24'hBBBBBB;
 localparam [23:0] COLOR_GRID_MINOR = 24'h2A2A2A;
@@ -495,8 +497,14 @@ always @(posedge pixel_clk or negedge sys_rst_n) begin
         end
         else begin
             // 波形、测量线、轴线、网格
-            if ((row >= ch1_y_low_clipped) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
-            else if ((row >= ch2_y_low_clipped) && (row <= ch2_y_high_clipped)) vga_rgb888 <= COLOR_CH2;
+            if((~ch1_overflow[0]) && (~ch1_overflow[1]) && (row >= ch1_y_low_clipped) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
+            else if((~ch1_overflow[0]) && (ch1_overflow[1]) && (row >= ch1_y_low_clipped)) vga_rgb888 <= COLOR_CH1;//通道一
+            else if((ch1_overflow[0]) && (~ch1_overflow[1]) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
+
+            else if((~ch2_overflow[0]) && (~ch2_overflow[1]) && (row >= ch2_y_low_clipped) && (row <= ch2_y_high_clipped)) vga_rgb888 <= COLOR_CH2;
+            else if((~ch2_overflow[0]) && (ch2_overflow[1]) && (row >= ch2_y_low_clipped)) vga_rgb888 <= COLOR_CH2;//通道二
+            else if((ch2_overflow[0]) && (~ch2_overflow[1]) && (row <= ch2_y_high_clipped)) vga_rgb888 <= COLOR_CH2;
+
             else if (meas_vline || meas_hline) vga_rgb888 <= COLOR_MEAS_LINE;
             else if (vcenter || hcenter) vga_rgb888 <= COLOR_GRID_AXIS;
             else if (vgrid_major || hgrid_major) vga_rgb888 <= COLOR_GRID;
@@ -565,7 +573,7 @@ always @(posedge pixel_clk or negedge sys_rst_n) begin
             else if (char6_pixel_on(column, row, TRG_TEXT_X, TRG_TEXT_Y, t3, 3)) vga_rgb888 <= COLOR_TEXT;
             else if (char6_pixel_on(column, row, TRG_TEXT_X, TRG_TEXT_Y, t4, 4)) vga_rgb888 <= COLOR_TEXT;
             else begin
-                if (trigger_on) begin
+                if (~trigger_on) begin
                     if (char6_pixel_on(column, row, TRG_TEXT_X, TRG_TEXT_Y, O, 5)) vga_rgb888 <= COLOR_TEXT;
                     else if (char6_pixel_on(column, row, TRG_TEXT_X, TRG_TEXT_Y, N, 6)) vga_rgb888 <= COLOR_TEXT;
                 end else begin

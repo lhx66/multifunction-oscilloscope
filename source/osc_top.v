@@ -82,6 +82,11 @@ wire [11:0] trigger_level_in;
 wire acq_mode;
 wire edge_sel;
 wire [1:0] trig_mode;
+wire [1:0]  ch1_gain_change = gain_offset_change[7:6];// 00不变,01增加,10减少
+wire [1:0]  ch2_gain_change = gain_offset_change[5:4];
+wire [1:0]  ch1_offset_change = gain_offset_change[3:2];
+wire [1:0]  ch2_offset_change = gain_offset_change[1:0];
+wire [7:0] gain_offset_change;
 
 display_top #(
     .ADC_BASE_WIDTH(ADC_BASE_WIDTH)
@@ -100,6 +105,10 @@ display_top #(
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
     .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
+    .ch1_gain_change(ch1_gain_change),
+    .ch2_gain_change(ch2_gain_change),
+    .ch1_offset_change(ch1_offset_change),
+    .ch2_offset_change(ch2_offset_change),
 
     // HDMI
     .rstn_out(rstn_out)      ,
@@ -143,7 +152,8 @@ command_control command_control_m0 (
     .trigger_level_in(trigger_level_in),//触发电平选择 初始2048
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
-    .trig_mode(trig_mode)// 00:ch1, 01:ch2, 10:any
+    .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
+    .gain_offset_change(gain_offset_change)
 );
 
 

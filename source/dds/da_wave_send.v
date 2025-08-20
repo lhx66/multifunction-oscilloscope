@@ -102,7 +102,7 @@ end
 //切换频率选择寄存器数值
 always @(posedge clk or negedge rst_n) begin
     if(rst_n == 1'b0)
-        freq_select <= 2'd0;
+        freq_select <= 2'd3;
     //确保频率控制按键确实被有效按下
     else if(key_freq_filter_neg == 1) begin
         if(freq_select < 2'd3)

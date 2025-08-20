@@ -1662,3 +1662,1425 @@
 [Debug] [2025-8-19 20:33:14] progress bar is 100
 [Debug] [2025-8-19 20:33:14] the value in the status register is :2096288
 [Debug] [2025-8-19 20:33:14] cmd operation Program releases locker
+[Info] [2025-8-20 11:30:38] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 11:30:38] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 11:30:38] Version: 146967
+[Debug] [2025-8-20 11:30:39] Add a new user_thread, socket descriptor is 1100 user_thread id is 0000000000003A80
+[Debug] [2025-8-20 11:30:39] After adding, map size is : 1
+[Debug] [2025-8-20 11:30:39] Add a new user_thread, socket descriptor is 1132 user_thread id is 0000000000003A80
+[Debug] [2025-8-20 11:30:39] After adding, map size is : 2
+[Debug] [2025-8-20 11:30:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:30:39] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:30:39] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:30:39] _total_bytes_size : 160
+[Debug] [2025-8-20 11:30:39] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:30:39] _total_bytes_size : 96
+[Debug] [2025-8-20 11:30:39] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 11:30:40] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 11:30:40] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:30:40] _total_bytes_size : 101
+[Debug] [2025-8-20 11:30:40] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 11:30:40] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:30:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:40] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 11:30:42] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:30:42] _total_bytes_size : 23c
+[Debug] [2025-8-20 11:30:42] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 11:30:42] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:30:42] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:42] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:42] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:42] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:30:42] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 11:30:43] progress bar is 6
+[Debug] [2025-8-20 11:30:43] progress bar is 10
+[Debug] [2025-8-20 11:30:43] progress bar is 15
+[Debug] [2025-8-20 11:30:43] progress bar is 20
+[Debug] [2025-8-20 11:30:43] progress bar is 25
+[Debug] [2025-8-20 11:30:43] progress bar is 30
+[Debug] [2025-8-20 11:30:43] progress bar is 35
+[Debug] [2025-8-20 11:30:44] progress bar is 40
+[Debug] [2025-8-20 11:30:44] progress bar is 45
+[Debug] [2025-8-20 11:30:44] progress bar is 50
+[Debug] [2025-8-20 11:30:44] progress bar is 55
+[Debug] [2025-8-20 11:30:44] progress bar is 60
+[Debug] [2025-8-20 11:30:44] progress bar is 65
+[Debug] [2025-8-20 11:30:45] progress bar is 70
+[Debug] [2025-8-20 11:30:45] progress bar is 75
+[Debug] [2025-8-20 11:30:45] progress bar is 80
+[Debug] [2025-8-20 11:30:45] progress bar is 85
+[Debug] [2025-8-20 11:30:45] progress bar is 90
+[Debug] [2025-8-20 11:30:45] progress bar is 95
+[Debug] [2025-8-20 11:30:45] progress bar is 100
+[Debug] [2025-8-20 11:30:45] the value in the status register is :2096288
+[Debug] [2025-8-20 11:30:46] cmd operation Program releases locker
+[Info] [2025-8-20 11:37:26] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 11:37:26] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 11:37:26] Version: 146967
+[Debug] [2025-8-20 11:37:27] Add a new user_thread, socket descriptor is 1240 user_thread id is 0000000000000E6C
+[Debug] [2025-8-20 11:37:27] After adding, map size is : 1
+[Debug] [2025-8-20 11:37:27] Add a new user_thread, socket descriptor is 1248 user_thread id is 0000000000000E6C
+[Debug] [2025-8-20 11:37:27] After adding, map size is : 2
+[Debug] [2025-8-20 11:37:27] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:37:27] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:37:27] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:37:27] _total_bytes_size : 160
+[Debug] [2025-8-20 11:37:27] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:37:27] _total_bytes_size : 96
+[Debug] [2025-8-20 11:37:27] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 11:37:28] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 11:37:28] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:37:28] _total_bytes_size : 101
+[Debug] [2025-8-20 11:37:28] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 11:37:28] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:37:28] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:28] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:28] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:28] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:28] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 11:37:30] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:37:30] _total_bytes_size : 23c
+[Debug] [2025-8-20 11:37:30] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 11:37:30] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:37:30] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:30] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:30] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:30] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:37:30] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 11:37:30] progress bar is 6
+[Debug] [2025-8-20 11:37:30] progress bar is 10
+[Debug] [2025-8-20 11:37:30] progress bar is 15
+[Debug] [2025-8-20 11:37:31] progress bar is 20
+[Debug] [2025-8-20 11:37:31] progress bar is 25
+[Debug] [2025-8-20 11:37:31] progress bar is 30
+[Debug] [2025-8-20 11:37:31] progress bar is 35
+[Debug] [2025-8-20 11:37:31] progress bar is 40
+[Debug] [2025-8-20 11:37:31] progress bar is 45
+[Debug] [2025-8-20 11:37:31] progress bar is 50
+[Debug] [2025-8-20 11:37:32] progress bar is 55
+[Debug] [2025-8-20 11:37:32] progress bar is 60
+[Debug] [2025-8-20 11:37:32] progress bar is 65
+[Debug] [2025-8-20 11:37:32] progress bar is 70
+[Debug] [2025-8-20 11:37:32] progress bar is 75
+[Debug] [2025-8-20 11:37:32] progress bar is 80
+[Debug] [2025-8-20 11:37:33] progress bar is 85
+[Debug] [2025-8-20 11:37:33] progress bar is 90
+[Debug] [2025-8-20 11:37:33] progress bar is 95
+[Debug] [2025-8-20 11:37:33] progress bar is 100
+[Debug] [2025-8-20 11:37:33] the value in the status register is :2096288
+[Debug] [2025-8-20 11:37:33] cmd operation Program releases locker
+[Info] [2025-8-20 11:45:46] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 11:45:46] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 11:45:46] Version: 146967
+[Debug] [2025-8-20 11:45:46] Add a new user_thread, socket descriptor is 1060 user_thread id is 0000000000001CCC
+[Debug] [2025-8-20 11:45:46] After adding, map size is : 1
+[Debug] [2025-8-20 11:45:46] Add a new user_thread, socket descriptor is 1156 user_thread id is 0000000000001CCC
+[Debug] [2025-8-20 11:45:46] After adding, map size is : 2
+[Debug] [2025-8-20 11:45:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:45:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 11:45:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:45:46] _total_bytes_size : 160
+[Debug] [2025-8-20 11:45:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:45:46] _total_bytes_size : 96
+[Debug] [2025-8-20 11:45:46] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 11:45:47] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 11:45:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:45:47] _total_bytes_size : 101
+[Debug] [2025-8-20 11:45:47] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 11:45:48] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:45:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:48] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 11:45:49] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 11:45:49] _total_bytes_size : 23c
+[Debug] [2025-8-20 11:45:49] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 11:45:50] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 11:45:50] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:50] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:50] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:50] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 11:45:50] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 11:45:50] progress bar is 6
+[Debug] [2025-8-20 11:45:50] progress bar is 10
+[Debug] [2025-8-20 11:45:50] progress bar is 15
+[Debug] [2025-8-20 11:45:50] progress bar is 20
+[Debug] [2025-8-20 11:45:50] progress bar is 25
+[Debug] [2025-8-20 11:45:51] progress bar is 30
+[Debug] [2025-8-20 11:45:51] progress bar is 35
+[Debug] [2025-8-20 11:45:51] progress bar is 40
+[Debug] [2025-8-20 11:45:51] progress bar is 45
+[Debug] [2025-8-20 11:45:51] progress bar is 50
+[Debug] [2025-8-20 11:45:51] progress bar is 55
+[Debug] [2025-8-20 11:45:52] progress bar is 60
+[Debug] [2025-8-20 11:45:52] progress bar is 65
+[Debug] [2025-8-20 11:45:52] progress bar is 70
+[Debug] [2025-8-20 11:45:52] progress bar is 75
+[Debug] [2025-8-20 11:45:52] progress bar is 80
+[Debug] [2025-8-20 11:45:52] progress bar is 85
+[Debug] [2025-8-20 11:45:52] progress bar is 90
+[Debug] [2025-8-20 11:45:53] progress bar is 95
+[Debug] [2025-8-20 11:45:53] progress bar is 100
+[Debug] [2025-8-20 11:45:53] the value in the status register is :2096288
+[Debug] [2025-8-20 11:45:53] cmd operation Program releases locker
+[Info] [2025-8-20 16:13:49] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:13:49] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:13:49] Version: 146967
+[Debug] [2025-8-20 16:13:50] Add a new user_thread, socket descriptor is 1084 user_thread id is 0000000000005D48
+[Debug] [2025-8-20 16:13:50] After adding, map size is : 1
+[Debug] [2025-8-20 16:13:50] Add a new user_thread, socket descriptor is 1148 user_thread id is 0000000000005D48
+[Debug] [2025-8-20 16:13:50] After adding, map size is : 2
+[Debug] [2025-8-20 16:13:50] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:13:50] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:13:50] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:13:50] _total_bytes_size : 160
+[Debug] [2025-8-20 16:13:50] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:13:50] _total_bytes_size : 96
+[Debug] [2025-8-20 16:13:50] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:13:51] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:13:51] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:13:51] _total_bytes_size : 101
+[Debug] [2025-8-20 16:13:51] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:13:51] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:13:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:51] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:13:53] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:13:53] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:13:53] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:13:53] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:13:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:13:53] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:13:53] progress bar is 6
+[Debug] [2025-8-20 16:13:53] progress bar is 10
+[Debug] [2025-8-20 16:13:54] progress bar is 15
+[Debug] [2025-8-20 16:13:54] progress bar is 20
+[Debug] [2025-8-20 16:13:54] progress bar is 25
+[Debug] [2025-8-20 16:13:54] progress bar is 30
+[Debug] [2025-8-20 16:13:54] progress bar is 35
+[Debug] [2025-8-20 16:13:54] progress bar is 40
+[Debug] [2025-8-20 16:13:55] progress bar is 45
+[Debug] [2025-8-20 16:13:55] progress bar is 50
+[Debug] [2025-8-20 16:13:55] progress bar is 55
+[Debug] [2025-8-20 16:13:55] progress bar is 60
+[Debug] [2025-8-20 16:13:55] progress bar is 65
+[Debug] [2025-8-20 16:13:55] progress bar is 70
+[Debug] [2025-8-20 16:13:55] progress bar is 75
+[Debug] [2025-8-20 16:13:56] progress bar is 80
+[Debug] [2025-8-20 16:13:56] progress bar is 85
+[Debug] [2025-8-20 16:13:56] progress bar is 90
+[Debug] [2025-8-20 16:13:56] progress bar is 95
+[Debug] [2025-8-20 16:13:56] progress bar is 100
+[Debug] [2025-8-20 16:13:56] the value in the status register is :2096288
+[Debug] [2025-8-20 16:13:56] cmd operation Program releases locker
+[Debug] [2025-8-20 16:30:06] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:30:06] _total_bytes_size : 572
+[Debug] [2025-8-20 16:30:06] cmd id :20002cmd name : Program
+[Debug] [2025-8-20 16:30:06] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:30:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:30:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:30:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:30:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:30:06] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:30:07] progress bar is 6
+[Debug] [2025-8-20 16:30:07] progress bar is 10
+[Debug] [2025-8-20 16:30:07] progress bar is 15
+[Debug] [2025-8-20 16:30:07] progress bar is 20
+[Debug] [2025-8-20 16:30:07] progress bar is 25
+[Debug] [2025-8-20 16:30:07] progress bar is 30
+[Debug] [2025-8-20 16:30:08] progress bar is 35
+[Debug] [2025-8-20 16:30:08] progress bar is 40
+[Debug] [2025-8-20 16:30:08] progress bar is 45
+[Debug] [2025-8-20 16:30:08] progress bar is 50
+[Debug] [2025-8-20 16:30:08] progress bar is 55
+[Debug] [2025-8-20 16:30:08] progress bar is 60
+[Debug] [2025-8-20 16:30:09] progress bar is 65
+[Debug] [2025-8-20 16:30:09] progress bar is 70
+[Debug] [2025-8-20 16:30:09] progress bar is 75
+[Debug] [2025-8-20 16:30:09] progress bar is 80
+[Debug] [2025-8-20 16:30:09] progress bar is 85
+[Debug] [2025-8-20 16:30:09] progress bar is 90
+[Debug] [2025-8-20 16:30:09] progress bar is 95
+[Debug] [2025-8-20 16:30:10] progress bar is 100
+[Debug] [2025-8-20 16:30:10] the value in the status register is :2096288
+[Debug] [2025-8-20 16:30:10] cmd operation Program releases locker
+[Debug] [2025-8-20 16:39:12] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:39:12] _total_bytes_size : 101
+[Debug] [2025-8-20 16:39:12] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:39:12] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:39:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:12] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:39:15] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:39:15] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:39:15] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:39:15] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:39:15] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:15] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:15] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:15] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:39:15] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:39:15] progress bar is 6
+[Debug] [2025-8-20 16:39:15] progress bar is 10
+[Debug] [2025-8-20 16:39:15] progress bar is 15
+[Debug] [2025-8-20 16:39:15] progress bar is 20
+[Debug] [2025-8-20 16:39:16] progress bar is 25
+[Debug] [2025-8-20 16:39:16] progress bar is 30
+[Debug] [2025-8-20 16:39:16] progress bar is 35
+[Debug] [2025-8-20 16:39:16] progress bar is 40
+[Debug] [2025-8-20 16:39:16] progress bar is 45
+[Debug] [2025-8-20 16:39:16] progress bar is 50
+[Debug] [2025-8-20 16:39:16] progress bar is 55
+[Debug] [2025-8-20 16:39:17] progress bar is 60
+[Debug] [2025-8-20 16:39:17] progress bar is 65
+[Debug] [2025-8-20 16:39:17] progress bar is 70
+[Debug] [2025-8-20 16:39:17] progress bar is 75
+[Debug] [2025-8-20 16:39:17] progress bar is 80
+[Debug] [2025-8-20 16:39:17] progress bar is 85
+[Debug] [2025-8-20 16:39:18] progress bar is 90
+[Debug] [2025-8-20 16:39:18] progress bar is 95
+[Debug] [2025-8-20 16:39:18] progress bar is 100
+[Debug] [2025-8-20 16:39:18] the value in the status register is :2096288
+[Debug] [2025-8-20 16:39:18] cmd operation Program releases locker
+[Info] [2025-8-20 16:41:03] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:41:03] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:41:03] Version: 146967
+[Debug] [2025-8-20 16:41:03] Add a new user_thread, socket descriptor is 1188 user_thread id is 0000000000000DC8
+[Debug] [2025-8-20 16:41:03] After adding, map size is : 1
+[Debug] [2025-8-20 16:41:03] Add a new user_thread, socket descriptor is 1200 user_thread id is 0000000000000DC8
+[Debug] [2025-8-20 16:41:03] After adding, map size is : 2
+[Debug] [2025-8-20 16:41:03] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:41:03] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:41:03] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:41:03] _total_bytes_size : 160
+[Debug] [2025-8-20 16:41:03] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:41:03] _total_bytes_size : 96
+[Debug] [2025-8-20 16:41:03] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:41:04] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:41:04] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:41:04] _total_bytes_size : 101
+[Debug] [2025-8-20 16:41:04] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:41:04] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:41:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:05] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:41:07] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:41:07] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:41:07] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:41:07] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:41:07] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:07] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:07] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:07] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:41:07] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:41:07] progress bar is 6
+[Debug] [2025-8-20 16:41:07] progress bar is 10
+[Debug] [2025-8-20 16:41:07] progress bar is 15
+[Debug] [2025-8-20 16:41:07] progress bar is 20
+[Debug] [2025-8-20 16:41:08] progress bar is 25
+[Debug] [2025-8-20 16:41:08] progress bar is 30
+[Debug] [2025-8-20 16:41:08] progress bar is 35
+[Debug] [2025-8-20 16:41:08] progress bar is 40
+[Debug] [2025-8-20 16:41:08] progress bar is 45
+[Debug] [2025-8-20 16:41:08] progress bar is 50
+[Debug] [2025-8-20 16:41:08] progress bar is 55
+[Debug] [2025-8-20 16:41:09] progress bar is 60
+[Debug] [2025-8-20 16:41:09] progress bar is 65
+[Debug] [2025-8-20 16:41:09] progress bar is 70
+[Debug] [2025-8-20 16:41:09] progress bar is 75
+[Debug] [2025-8-20 16:41:09] progress bar is 80
+[Debug] [2025-8-20 16:41:09] progress bar is 85
+[Debug] [2025-8-20 16:41:10] progress bar is 90
+[Debug] [2025-8-20 16:41:10] progress bar is 95
+[Debug] [2025-8-20 16:41:10] progress bar is 100
+[Debug] [2025-8-20 16:41:10] the value in the status register is :2096288
+[Debug] [2025-8-20 16:41:10] cmd operation Program releases locker
+[Info] [2025-8-20 16:45:22] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:45:22] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:45:22] Version: 146967
+[Debug] [2025-8-20 16:45:23] Add a new user_thread, socket descriptor is 1116 user_thread id is 0000000000004C80
+[Debug] [2025-8-20 16:45:23] After adding, map size is : 1
+[Debug] [2025-8-20 16:45:23] Add a new user_thread, socket descriptor is 1048 user_thread id is 0000000000004C80
+[Debug] [2025-8-20 16:45:23] After adding, map size is : 2
+[Debug] [2025-8-20 16:45:23] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:45:23] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:45:23] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:45:23] _total_bytes_size : 160
+[Debug] [2025-8-20 16:45:23] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:45:23] _total_bytes_size : 96
+[Debug] [2025-8-20 16:45:23] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:45:24] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:45:24] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:45:24] _total_bytes_size : 101
+[Debug] [2025-8-20 16:45:24] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:45:24] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:45:24] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:24] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:24] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:24] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:24] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:45:26] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:45:26] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:45:26] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:45:26] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:45:26] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:26] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:26] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:26] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:45:26] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:45:26] progress bar is 6
+[Debug] [2025-8-20 16:45:26] progress bar is 10
+[Debug] [2025-8-20 16:45:26] progress bar is 15
+[Debug] [2025-8-20 16:45:26] progress bar is 20
+[Debug] [2025-8-20 16:45:27] progress bar is 25
+[Debug] [2025-8-20 16:45:27] progress bar is 30
+[Debug] [2025-8-20 16:45:27] progress bar is 35
+[Debug] [2025-8-20 16:45:27] progress bar is 40
+[Debug] [2025-8-20 16:45:27] progress bar is 45
+[Debug] [2025-8-20 16:45:27] progress bar is 50
+[Debug] [2025-8-20 16:45:28] progress bar is 55
+[Debug] [2025-8-20 16:45:28] progress bar is 60
+[Debug] [2025-8-20 16:45:28] progress bar is 65
+[Debug] [2025-8-20 16:45:28] progress bar is 70
+[Debug] [2025-8-20 16:45:28] progress bar is 75
+[Debug] [2025-8-20 16:45:28] progress bar is 80
+[Debug] [2025-8-20 16:45:29] progress bar is 85
+[Debug] [2025-8-20 16:45:29] progress bar is 90
+[Debug] [2025-8-20 16:45:29] progress bar is 95
+[Debug] [2025-8-20 16:45:29] progress bar is 100
+[Debug] [2025-8-20 16:45:29] the value in the status register is :2096288
+[Debug] [2025-8-20 16:45:29] cmd operation Program releases locker
+[Info] [2025-8-20 16:50:30] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:50:30] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:50:30] Version: 146967
+[Debug] [2025-8-20 16:50:30] Add a new user_thread, socket descriptor is 964 user_thread id is 0000000000005884
+[Debug] [2025-8-20 16:50:30] After adding, map size is : 1
+[Debug] [2025-8-20 16:50:30] Add a new user_thread, socket descriptor is 1156 user_thread id is 0000000000005884
+[Debug] [2025-8-20 16:50:30] After adding, map size is : 2
+[Debug] [2025-8-20 16:50:30] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:50:30] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:50:30] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:50:30] _total_bytes_size : 160
+[Debug] [2025-8-20 16:50:30] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:50:30] _total_bytes_size : 96
+[Debug] [2025-8-20 16:50:30] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:50:31] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:50:31] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:50:31] _total_bytes_size : 101
+[Debug] [2025-8-20 16:50:31] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:50:31] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:50:31] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:31] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:31] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:31] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:31] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:50:33] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:50:33] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:50:33] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:50:33] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:50:33] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:33] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:33] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:33] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:50:33] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:50:34] progress bar is 6
+[Debug] [2025-8-20 16:50:34] progress bar is 10
+[Debug] [2025-8-20 16:50:34] progress bar is 15
+[Debug] [2025-8-20 16:50:34] progress bar is 20
+[Debug] [2025-8-20 16:50:34] progress bar is 25
+[Debug] [2025-8-20 16:50:34] progress bar is 30
+[Debug] [2025-8-20 16:50:34] progress bar is 35
+[Debug] [2025-8-20 16:50:35] progress bar is 40
+[Debug] [2025-8-20 16:50:35] progress bar is 45
+[Debug] [2025-8-20 16:50:35] progress bar is 50
+[Debug] [2025-8-20 16:50:35] progress bar is 55
+[Debug] [2025-8-20 16:50:35] progress bar is 60
+[Debug] [2025-8-20 16:50:35] progress bar is 65
+[Debug] [2025-8-20 16:50:36] progress bar is 70
+[Debug] [2025-8-20 16:50:36] progress bar is 75
+[Debug] [2025-8-20 16:50:36] progress bar is 80
+[Debug] [2025-8-20 16:50:36] progress bar is 85
+[Debug] [2025-8-20 16:50:36] progress bar is 90
+[Debug] [2025-8-20 16:50:36] progress bar is 95
+[Debug] [2025-8-20 16:50:37] progress bar is 100
+[Debug] [2025-8-20 16:50:37] the value in the status register is :2096288
+[Debug] [2025-8-20 16:50:37] cmd operation Program releases locker
+[Info] [2025-8-20 16:54:10] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:54:10] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:54:10] Version: 146967
+[Debug] [2025-8-20 16:54:11] Add a new user_thread, socket descriptor is 1028 user_thread id is 0000000000000DB4
+[Debug] [2025-8-20 16:54:11] After adding, map size is : 1
+[Debug] [2025-8-20 16:54:11] Add a new user_thread, socket descriptor is 1156 user_thread id is 0000000000000DB4
+[Debug] [2025-8-20 16:54:11] After adding, map size is : 2
+[Debug] [2025-8-20 16:54:11] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:54:11] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:54:11] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:54:11] _total_bytes_size : 160
+[Debug] [2025-8-20 16:54:11] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:54:11] _total_bytes_size : 96
+[Debug] [2025-8-20 16:54:11] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:54:12] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:54:12] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:54:12] _total_bytes_size : 101
+[Debug] [2025-8-20 16:54:12] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:54:12] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:54:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:12] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:54:14] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:54:14] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:54:14] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:54:14] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:54:14] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:14] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:14] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:14] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:54:14] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:54:14] progress bar is 6
+[Debug] [2025-8-20 16:54:14] progress bar is 10
+[Debug] [2025-8-20 16:54:14] progress bar is 15
+[Debug] [2025-8-20 16:54:15] progress bar is 20
+[Debug] [2025-8-20 16:54:15] progress bar is 25
+[Debug] [2025-8-20 16:54:15] progress bar is 30
+[Debug] [2025-8-20 16:54:15] progress bar is 35
+[Debug] [2025-8-20 16:54:15] progress bar is 40
+[Debug] [2025-8-20 16:54:15] progress bar is 45
+[Debug] [2025-8-20 16:54:15] progress bar is 50
+[Debug] [2025-8-20 16:54:16] progress bar is 55
+[Debug] [2025-8-20 16:54:16] progress bar is 60
+[Debug] [2025-8-20 16:54:16] progress bar is 65
+[Debug] [2025-8-20 16:54:16] progress bar is 70
+[Debug] [2025-8-20 16:54:16] progress bar is 75
+[Debug] [2025-8-20 16:54:16] progress bar is 80
+[Debug] [2025-8-20 16:54:17] progress bar is 85
+[Debug] [2025-8-20 16:54:17] progress bar is 90
+[Debug] [2025-8-20 16:54:17] progress bar is 95
+[Debug] [2025-8-20 16:54:17] progress bar is 100
+[Debug] [2025-8-20 16:54:17] the value in the status register is :2096288
+[Debug] [2025-8-20 16:54:17] cmd operation Program releases locker
+[Info] [2025-8-20 16:57:04] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:57:04] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:57:04] Version: 146967
+[Debug] [2025-8-20 16:57:04] Add a new user_thread, socket descriptor is 1192 user_thread id is 0000000000001E78
+[Debug] [2025-8-20 16:57:04] After adding, map size is : 1
+[Debug] [2025-8-20 16:57:04] Add a new user_thread, socket descriptor is 1140 user_thread id is 0000000000001E78
+[Debug] [2025-8-20 16:57:04] After adding, map size is : 2
+[Debug] [2025-8-20 16:57:04] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:57:04] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:57:04] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:57:04] _total_bytes_size : 160
+[Debug] [2025-8-20 16:57:04] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:57:04] _total_bytes_size : 96
+[Debug] [2025-8-20 16:57:04] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:57:05] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:57:05] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:57:05] _total_bytes_size : 101
+[Debug] [2025-8-20 16:57:05] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:57:05] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:57:05] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:05] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:05] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:05] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:05] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:57:07] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:57:07] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:57:07] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:57:08] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:57:08] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:08] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:08] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:08] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:57:08] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:57:08] progress bar is 6
+[Debug] [2025-8-20 16:57:08] progress bar is 10
+[Debug] [2025-8-20 16:57:08] progress bar is 15
+[Debug] [2025-8-20 16:57:08] progress bar is 20
+[Debug] [2025-8-20 16:57:08] progress bar is 25
+[Debug] [2025-8-20 16:57:09] progress bar is 30
+[Debug] [2025-8-20 16:57:09] progress bar is 35
+[Debug] [2025-8-20 16:57:09] progress bar is 40
+[Debug] [2025-8-20 16:57:09] progress bar is 45
+[Debug] [2025-8-20 16:57:09] progress bar is 50
+[Debug] [2025-8-20 16:57:09] progress bar is 55
+[Debug] [2025-8-20 16:57:09] progress bar is 60
+[Debug] [2025-8-20 16:57:10] progress bar is 65
+[Debug] [2025-8-20 16:57:10] progress bar is 70
+[Debug] [2025-8-20 16:57:10] progress bar is 75
+[Debug] [2025-8-20 16:57:10] progress bar is 80
+[Debug] [2025-8-20 16:57:10] progress bar is 85
+[Debug] [2025-8-20 16:57:10] progress bar is 90
+[Debug] [2025-8-20 16:57:11] progress bar is 95
+[Debug] [2025-8-20 16:57:11] progress bar is 100
+[Debug] [2025-8-20 16:57:11] the value in the status register is :2096288
+[Debug] [2025-8-20 16:57:11] cmd operation Program releases locker
+[Info] [2025-8-20 16:59:43] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 16:59:43] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 16:59:43] Version: 146967
+[Debug] [2025-8-20 16:59:44] Add a new user_thread, socket descriptor is 1148 user_thread id is 0000000000002948
+[Debug] [2025-8-20 16:59:44] After adding, map size is : 1
+[Debug] [2025-8-20 16:59:44] Add a new user_thread, socket descriptor is 1180 user_thread id is 0000000000002948
+[Debug] [2025-8-20 16:59:44] After adding, map size is : 2
+[Debug] [2025-8-20 16:59:44] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:59:44] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 16:59:44] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:59:44] _total_bytes_size : 160
+[Debug] [2025-8-20 16:59:44] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:59:44] _total_bytes_size : 96
+[Debug] [2025-8-20 16:59:44] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 16:59:45] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 16:59:45] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:59:45] _total_bytes_size : 101
+[Debug] [2025-8-20 16:59:45] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 16:59:45] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:59:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:45] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 16:59:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 16:59:47] _total_bytes_size : 23c
+[Debug] [2025-8-20 16:59:47] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 16:59:47] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 16:59:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 16:59:47] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 16:59:47] progress bar is 6
+[Debug] [2025-8-20 16:59:47] progress bar is 10
+[Debug] [2025-8-20 16:59:48] progress bar is 15
+[Debug] [2025-8-20 16:59:48] progress bar is 20
+[Debug] [2025-8-20 16:59:48] progress bar is 25
+[Debug] [2025-8-20 16:59:48] progress bar is 30
+[Debug] [2025-8-20 16:59:48] progress bar is 35
+[Debug] [2025-8-20 16:59:48] progress bar is 40
+[Debug] [2025-8-20 16:59:49] progress bar is 45
+[Debug] [2025-8-20 16:59:49] progress bar is 50
+[Debug] [2025-8-20 16:59:49] progress bar is 55
+[Debug] [2025-8-20 16:59:49] progress bar is 60
+[Debug] [2025-8-20 16:59:49] progress bar is 65
+[Debug] [2025-8-20 16:59:49] progress bar is 70
+[Debug] [2025-8-20 16:59:50] progress bar is 75
+[Debug] [2025-8-20 16:59:50] progress bar is 80
+[Debug] [2025-8-20 16:59:50] progress bar is 85
+[Debug] [2025-8-20 16:59:50] progress bar is 90
+[Debug] [2025-8-20 16:59:50] progress bar is 95
+[Debug] [2025-8-20 16:59:50] progress bar is 100
+[Debug] [2025-8-20 16:59:50] the value in the status register is :2096288
+[Debug] [2025-8-20 16:59:50] cmd operation Program releases locker
+[Info] [2025-8-20 17:06:52] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 17:06:52] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 17:06:52] Version: 146967
+[Debug] [2025-8-20 17:06:53] Add a new user_thread, socket descriptor is 1192 user_thread id is 0000000000001FFC
+[Debug] [2025-8-20 17:06:53] After adding, map size is : 1
+[Debug] [2025-8-20 17:06:53] Add a new user_thread, socket descriptor is 1200 user_thread id is 0000000000001FFC
+[Debug] [2025-8-20 17:06:53] After adding, map size is : 2
+[Debug] [2025-8-20 17:06:53] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:06:53] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:06:53] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:06:53] _total_bytes_size : 160
+[Debug] [2025-8-20 17:06:53] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:06:53] _total_bytes_size : 96
+[Debug] [2025-8-20 17:06:53] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 17:06:54] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 17:06:54] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:06:54] _total_bytes_size : 101
+[Debug] [2025-8-20 17:06:54] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 17:06:54] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:06:54] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:54] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:54] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:54] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:54] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 17:06:57] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:06:57] _total_bytes_size : 23c
+[Debug] [2025-8-20 17:06:57] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 17:06:57] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:06:57] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:57] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:57] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:57] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:06:57] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 17:06:57] progress bar is 6
+[Debug] [2025-8-20 17:06:57] progress bar is 10
+[Debug] [2025-8-20 17:06:57] progress bar is 15
+[Debug] [2025-8-20 17:06:58] progress bar is 20
+[Debug] [2025-8-20 17:06:58] progress bar is 25
+[Debug] [2025-8-20 17:06:58] progress bar is 30
+[Debug] [2025-8-20 17:06:58] progress bar is 35
+[Debug] [2025-8-20 17:06:58] progress bar is 40
+[Debug] [2025-8-20 17:06:58] progress bar is 45
+[Debug] [2025-8-20 17:06:58] progress bar is 50
+[Debug] [2025-8-20 17:06:59] progress bar is 55
+[Debug] [2025-8-20 17:06:59] progress bar is 60
+[Debug] [2025-8-20 17:06:59] progress bar is 65
+[Debug] [2025-8-20 17:06:59] progress bar is 70
+[Debug] [2025-8-20 17:06:59] progress bar is 75
+[Debug] [2025-8-20 17:06:59] progress bar is 80
+[Debug] [2025-8-20 17:07:00] progress bar is 85
+[Debug] [2025-8-20 17:07:00] progress bar is 90
+[Debug] [2025-8-20 17:07:00] progress bar is 95
+[Debug] [2025-8-20 17:07:00] progress bar is 100
+[Debug] [2025-8-20 17:07:00] the value in the status register is :2096288
+[Debug] [2025-8-20 17:07:00] cmd operation Program releases locker
+[Info] [2025-8-20 17:11:45] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 17:11:45] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 17:11:45] Version: 146967
+[Debug] [2025-8-20 17:11:46] Add a new user_thread, socket descriptor is 1016 user_thread id is 0000000000002E48
+[Debug] [2025-8-20 17:11:46] After adding, map size is : 1
+[Debug] [2025-8-20 17:11:46] Add a new user_thread, socket descriptor is 956 user_thread id is 0000000000002E48
+[Debug] [2025-8-20 17:11:46] After adding, map size is : 2
+[Debug] [2025-8-20 17:11:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:11:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:11:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:11:46] _total_bytes_size : 160
+[Debug] [2025-8-20 17:11:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:11:46] _total_bytes_size : 96
+[Debug] [2025-8-20 17:11:46] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 17:11:47] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 17:11:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:11:47] _total_bytes_size : 101
+[Debug] [2025-8-20 17:11:47] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 17:11:47] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:11:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:47] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 17:11:49] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:11:49] _total_bytes_size : 23c
+[Debug] [2025-8-20 17:11:49] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 17:11:49] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:11:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:11:49] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 17:11:50] progress bar is 6
+[Debug] [2025-8-20 17:11:50] progress bar is 10
+[Debug] [2025-8-20 17:11:50] progress bar is 15
+[Debug] [2025-8-20 17:11:50] progress bar is 20
+[Debug] [2025-8-20 17:11:50] progress bar is 25
+[Debug] [2025-8-20 17:11:50] progress bar is 30
+[Debug] [2025-8-20 17:11:50] progress bar is 35
+[Debug] [2025-8-20 17:11:51] progress bar is 40
+[Debug] [2025-8-20 17:11:51] progress bar is 45
+[Debug] [2025-8-20 17:11:51] progress bar is 50
+[Debug] [2025-8-20 17:11:51] progress bar is 55
+[Debug] [2025-8-20 17:11:51] progress bar is 60
+[Debug] [2025-8-20 17:11:51] progress bar is 65
+[Debug] [2025-8-20 17:11:52] progress bar is 70
+[Debug] [2025-8-20 17:11:52] progress bar is 75
+[Debug] [2025-8-20 17:11:52] progress bar is 80
+[Debug] [2025-8-20 17:11:52] progress bar is 85
+[Debug] [2025-8-20 17:11:52] progress bar is 90
+[Debug] [2025-8-20 17:11:52] progress bar is 95
+[Debug] [2025-8-20 17:11:53] progress bar is 100
+[Debug] [2025-8-20 17:11:53] the value in the status register is :2096288
+[Debug] [2025-8-20 17:11:53] cmd operation Program releases locker
+[Info] [2025-8-20 17:15:47] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 17:15:47] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 17:15:47] Version: 146967
+[Debug] [2025-8-20 17:15:47] Add a new user_thread, socket descriptor is 1028 user_thread id is 0000000000003044
+[Debug] [2025-8-20 17:15:47] After adding, map size is : 1
+[Debug] [2025-8-20 17:15:47] Add a new user_thread, socket descriptor is 972 user_thread id is 0000000000003044
+[Debug] [2025-8-20 17:15:47] After adding, map size is : 2
+[Debug] [2025-8-20 17:15:47] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:15:47] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:15:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:15:47] _total_bytes_size : 160
+[Debug] [2025-8-20 17:15:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:15:47] _total_bytes_size : 96
+[Debug] [2025-8-20 17:15:47] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 17:15:48] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 17:15:48] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:15:48] _total_bytes_size : 101
+[Debug] [2025-8-20 17:15:48] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 17:15:49] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:15:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:49] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:49] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 17:15:51] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:15:51] _total_bytes_size : 23c
+[Debug] [2025-8-20 17:15:51] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 17:15:51] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:15:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:51] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:15:51] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 17:15:51] progress bar is 6
+[Debug] [2025-8-20 17:15:51] progress bar is 10
+[Debug] [2025-8-20 17:15:51] progress bar is 15
+[Debug] [2025-8-20 17:15:52] progress bar is 20
+[Debug] [2025-8-20 17:15:52] progress bar is 25
+[Debug] [2025-8-20 17:15:52] progress bar is 30
+[Debug] [2025-8-20 17:15:52] progress bar is 35
+[Debug] [2025-8-20 17:15:52] progress bar is 40
+[Debug] [2025-8-20 17:15:52] progress bar is 45
+[Debug] [2025-8-20 17:15:53] progress bar is 50
+[Debug] [2025-8-20 17:15:53] progress bar is 55
+[Debug] [2025-8-20 17:15:53] progress bar is 60
+[Debug] [2025-8-20 17:15:53] progress bar is 65
+[Debug] [2025-8-20 17:15:53] progress bar is 70
+[Debug] [2025-8-20 17:15:53] progress bar is 75
+[Debug] [2025-8-20 17:15:53] progress bar is 80
+[Debug] [2025-8-20 17:15:54] progress bar is 85
+[Debug] [2025-8-20 17:15:54] progress bar is 90
+[Debug] [2025-8-20 17:15:54] progress bar is 95
+[Debug] [2025-8-20 17:15:54] progress bar is 100
+[Debug] [2025-8-20 17:15:54] the value in the status register is :2096288
+[Debug] [2025-8-20 17:15:54] cmd operation Program releases locker
+[Info] [2025-8-20 17:32:33] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 17:32:33] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 17:32:33] Version: 146967
+[Debug] [2025-8-20 17:32:34] Add a new user_thread, socket descriptor is 1012 user_thread id is 0000000000000B88
+[Debug] [2025-8-20 17:32:34] After adding, map size is : 1
+[Debug] [2025-8-20 17:32:34] Add a new user_thread, socket descriptor is 1056 user_thread id is 0000000000000B88
+[Debug] [2025-8-20 17:32:34] After adding, map size is : 2
+[Debug] [2025-8-20 17:32:34] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:32:34] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:32:34] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:32:34] _total_bytes_size : 160
+[Debug] [2025-8-20 17:32:34] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:32:34] _total_bytes_size : 96
+[Debug] [2025-8-20 17:32:34] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 17:32:35] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 17:32:35] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:32:35] _total_bytes_size : 101
+[Debug] [2025-8-20 17:32:35] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 17:32:35] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:32:35] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:35] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:35] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:35] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:35] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 17:32:37] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:32:37] _total_bytes_size : 23c
+[Debug] [2025-8-20 17:32:37] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 17:32:37] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:32:37] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:37] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:37] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:37] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:32:37] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 17:32:37] progress bar is 6
+[Debug] [2025-8-20 17:32:37] progress bar is 10
+[Debug] [2025-8-20 17:32:38] progress bar is 15
+[Debug] [2025-8-20 17:32:38] progress bar is 20
+[Debug] [2025-8-20 17:32:38] progress bar is 25
+[Debug] [2025-8-20 17:32:38] progress bar is 30
+[Debug] [2025-8-20 17:32:38] progress bar is 35
+[Debug] [2025-8-20 17:32:38] progress bar is 40
+[Debug] [2025-8-20 17:32:39] progress bar is 45
+[Debug] [2025-8-20 17:32:39] progress bar is 50
+[Debug] [2025-8-20 17:32:39] progress bar is 55
+[Debug] [2025-8-20 17:32:39] progress bar is 60
+[Debug] [2025-8-20 17:32:39] progress bar is 65
+[Debug] [2025-8-20 17:32:39] progress bar is 70
+[Debug] [2025-8-20 17:32:40] progress bar is 75
+[Debug] [2025-8-20 17:32:40] progress bar is 80
+[Debug] [2025-8-20 17:32:40] progress bar is 85
+[Debug] [2025-8-20 17:32:40] progress bar is 90
+[Debug] [2025-8-20 17:32:40] progress bar is 95
+[Debug] [2025-8-20 17:32:40] progress bar is 100
+[Debug] [2025-8-20 17:32:40] the value in the status register is :2096288
+[Debug] [2025-8-20 17:32:40] cmd operation Program releases locker
+[Info] [2025-8-20 17:37:08] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 17:37:08] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 17:37:08] Version: 146967
+[Debug] [2025-8-20 17:37:08] Add a new user_thread, socket descriptor is 1148 user_thread id is 0000000000003860
+[Debug] [2025-8-20 17:37:08] After adding, map size is : 1
+[Debug] [2025-8-20 17:37:08] Add a new user_thread, socket descriptor is 1180 user_thread id is 0000000000003860
+[Debug] [2025-8-20 17:37:08] After adding, map size is : 2
+[Debug] [2025-8-20 17:37:08] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:37:08] IP address of connecting client is : ::ffff:127.0.0.1IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 17:37:08] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:37:08] _total_bytes_size : 160
+[Debug] [2025-8-20 17:37:08] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:37:08] _total_bytes_size : 96
+[Debug] [2025-8-20 17:37:08] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 17:37:09] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 17:37:09] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:37:09] _total_bytes_size : 101
+[Debug] [2025-8-20 17:37:09] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 17:37:09] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:37:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:09] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 17:37:11] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 17:37:11] _total_bytes_size : 23c
+[Debug] [2025-8-20 17:37:11] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 17:37:11] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 17:37:11] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:11] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:11] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:11] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 17:37:11] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 17:37:11] progress bar is 6
+[Debug] [2025-8-20 17:37:11] progress bar is 10
+[Debug] [2025-8-20 17:37:12] progress bar is 15
+[Debug] [2025-8-20 17:37:12] progress bar is 20
+[Debug] [2025-8-20 17:37:12] progress bar is 25
+[Debug] [2025-8-20 17:37:12] progress bar is 30
+[Debug] [2025-8-20 17:37:12] progress bar is 35
+[Debug] [2025-8-20 17:37:12] progress bar is 40
+[Debug] [2025-8-20 17:37:13] progress bar is 45
+[Debug] [2025-8-20 17:37:13] progress bar is 50
+[Debug] [2025-8-20 17:37:13] progress bar is 55
+[Debug] [2025-8-20 17:37:13] progress bar is 60
+[Debug] [2025-8-20 17:37:13] progress bar is 65
+[Debug] [2025-8-20 17:37:13] progress bar is 70
+[Debug] [2025-8-20 17:37:13] progress bar is 75
+[Debug] [2025-8-20 17:37:14] progress bar is 80
+[Debug] [2025-8-20 17:37:14] progress bar is 85
+[Debug] [2025-8-20 17:37:14] progress bar is 90
+[Debug] [2025-8-20 17:37:14] progress bar is 95
+[Debug] [2025-8-20 17:37:14] progress bar is 100
+[Debug] [2025-8-20 17:37:14] the value in the status register is :2096288
+[Debug] [2025-8-20 17:37:14] cmd operation Program releases locker
+[Info] [2025-8-20 18:54:43] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 18:54:43] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 18:54:43] Version: 146967
+[Debug] [2025-8-20 18:54:44] Add a new user_thread, socket descriptor is 1040 user_thread id is 0000000000004314
+[Debug] [2025-8-20 18:54:44] After adding, map size is : 1
+[Debug] [2025-8-20 18:54:44] Add a new user_thread, socket descriptor is 1148 user_thread id is 0000000000004314
+[Debug] [2025-8-20 18:54:44] After adding, map size is : 2
+[Debug] [2025-8-20 18:54:44] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 18:54:44] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 18:54:44] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 18:54:44] _total_bytes_size : 160
+[Debug] [2025-8-20 18:54:44] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 18:54:44] _total_bytes_size : 96
+[Debug] [2025-8-20 18:54:44] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 18:54:45] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 18:54:45] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 18:54:45] _total_bytes_size : 101
+[Debug] [2025-8-20 18:54:45] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 18:54:45] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 18:54:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:45] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:45] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 18:54:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 18:54:47] _total_bytes_size : 23c
+[Debug] [2025-8-20 18:54:47] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 18:54:48] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 18:54:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:48] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 18:54:48] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 18:54:48] progress bar is 6
+[Debug] [2025-8-20 18:54:48] progress bar is 10
+[Debug] [2025-8-20 18:54:48] progress bar is 15
+[Debug] [2025-8-20 18:54:48] progress bar is 20
+[Debug] [2025-8-20 18:54:48] progress bar is 25
+[Debug] [2025-8-20 18:54:49] progress bar is 30
+[Debug] [2025-8-20 18:54:49] progress bar is 35
+[Debug] [2025-8-20 18:54:49] progress bar is 40
+[Debug] [2025-8-20 18:54:49] progress bar is 45
+[Debug] [2025-8-20 18:54:49] progress bar is 50
+[Debug] [2025-8-20 18:54:49] progress bar is 55
+[Debug] [2025-8-20 18:54:50] progress bar is 60
+[Debug] [2025-8-20 18:54:50] progress bar is 65
+[Debug] [2025-8-20 18:54:50] progress bar is 70
+[Debug] [2025-8-20 18:54:50] progress bar is 75
+[Debug] [2025-8-20 18:54:50] progress bar is 80
+[Debug] [2025-8-20 18:54:50] progress bar is 85
+[Debug] [2025-8-20 18:54:50] progress bar is 90
+[Debug] [2025-8-20 18:54:51] progress bar is 95
+[Debug] [2025-8-20 18:54:51] progress bar is 100
+[Debug] [2025-8-20 18:54:51] the value in the status register is :2096288
+[Debug] [2025-8-20 18:54:51] cmd operation Program releases locker
+[Info] [2025-8-20 19:16:07] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:16:07] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:16:07] Version: 146967
+[Debug] [2025-8-20 19:16:08] Add a new user_thread, socket descriptor is 1108 user_thread id is 0000000000005CF4
+[Debug] [2025-8-20 19:16:08] After adding, map size is : 1
+[Debug] [2025-8-20 19:16:08] Add a new user_thread, socket descriptor is 1180 user_thread id is 0000000000005CF4
+[Debug] [2025-8-20 19:16:08] After adding, map size is : 2
+[Debug] [2025-8-20 19:16:08] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:16:08] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:16:08] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:16:08] _total_bytes_size : 160
+[Debug] [2025-8-20 19:16:08] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:16:08] _total_bytes_size : 96
+[Debug] [2025-8-20 19:16:08] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:16:09] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:16:09] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:16:09] _total_bytes_size : 101
+[Debug] [2025-8-20 19:16:09] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:16:09] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:16:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:09] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:09] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:16:12] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:16:12] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:16:12] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:16:12] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:16:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:12] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:16:12] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:16:13] progress bar is 6
+[Debug] [2025-8-20 19:16:13] progress bar is 10
+[Debug] [2025-8-20 19:16:13] progress bar is 15
+[Debug] [2025-8-20 19:16:13] progress bar is 20
+[Debug] [2025-8-20 19:16:13] progress bar is 25
+[Debug] [2025-8-20 19:16:13] progress bar is 30
+[Debug] [2025-8-20 19:16:14] progress bar is 35
+[Debug] [2025-8-20 19:16:14] progress bar is 40
+[Debug] [2025-8-20 19:16:14] progress bar is 45
+[Debug] [2025-8-20 19:16:14] progress bar is 50
+[Debug] [2025-8-20 19:16:14] progress bar is 55
+[Debug] [2025-8-20 19:16:14] progress bar is 60
+[Debug] [2025-8-20 19:16:15] progress bar is 65
+[Debug] [2025-8-20 19:16:15] progress bar is 70
+[Debug] [2025-8-20 19:16:15] progress bar is 75
+[Debug] [2025-8-20 19:16:15] progress bar is 80
+[Debug] [2025-8-20 19:16:15] progress bar is 85
+[Debug] [2025-8-20 19:16:15] progress bar is 90
+[Debug] [2025-8-20 19:16:15] progress bar is 95
+[Debug] [2025-8-20 19:16:16] progress bar is 100
+[Debug] [2025-8-20 19:16:16] the value in the status register is :2096288
+[Debug] [2025-8-20 19:16:16] cmd operation Program releases locker
+[Debug] [2025-8-20 19:19:19] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:19:19] _total_bytes_size : 572
+[Debug] [2025-8-20 19:19:19] cmd id :20002cmd name : Program
+[Debug] [2025-8-20 19:19:19] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:19:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:19:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:19:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:19:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:19:19] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:19:19] progress bar is 6
+[Debug] [2025-8-20 19:19:19] progress bar is 10
+[Debug] [2025-8-20 19:19:19] progress bar is 15
+[Debug] [2025-8-20 19:19:19] progress bar is 20
+[Debug] [2025-8-20 19:19:20] progress bar is 25
+[Debug] [2025-8-20 19:19:20] progress bar is 30
+[Debug] [2025-8-20 19:19:20] progress bar is 35
+[Debug] [2025-8-20 19:19:20] progress bar is 40
+[Debug] [2025-8-20 19:19:20] progress bar is 45
+[Debug] [2025-8-20 19:19:20] progress bar is 50
+[Debug] [2025-8-20 19:19:21] progress bar is 55
+[Debug] [2025-8-20 19:19:21] progress bar is 60
+[Debug] [2025-8-20 19:19:21] progress bar is 65
+[Debug] [2025-8-20 19:19:21] progress bar is 70
+[Debug] [2025-8-20 19:19:21] progress bar is 75
+[Debug] [2025-8-20 19:19:21] progress bar is 80
+[Debug] [2025-8-20 19:19:22] progress bar is 85
+[Debug] [2025-8-20 19:19:22] progress bar is 90
+[Debug] [2025-8-20 19:19:22] progress bar is 95
+[Debug] [2025-8-20 19:19:22] progress bar is 100
+[Debug] [2025-8-20 19:19:22] the value in the status register is :2096288
+[Debug] [2025-8-20 19:19:22] cmd operation Program releases locker
+[Info] [2025-8-20 19:32:15] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:32:15] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:32:15] Version: 146967
+[Debug] [2025-8-20 19:32:16] Add a new user_thread, socket descriptor is 1152 user_thread id is 000000000000648C
+[Debug] [2025-8-20 19:32:16] After adding, map size is : 1
+[Debug] [2025-8-20 19:32:16] Add a new user_thread, socket descriptor is 416 user_thread id is 000000000000648C
+[Debug] [2025-8-20 19:32:16] After adding, map size is : 2
+[Debug] [2025-8-20 19:32:16] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:32:16] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:32:16] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:32:16] _total_bytes_size : 160
+[Debug] [2025-8-20 19:32:16] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:32:16] _total_bytes_size : 96
+[Debug] [2025-8-20 19:32:16] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:32:17] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:32:17] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:32:17] _total_bytes_size : 101
+[Debug] [2025-8-20 19:32:17] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:32:17] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:32:17] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:17] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:17] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:17] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:17] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:32:19] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:32:19] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:32:19] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:32:19] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:32:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:32:19] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:32:20] progress bar is 6
+[Debug] [2025-8-20 19:32:20] progress bar is 10
+[Debug] [2025-8-20 19:32:20] progress bar is 15
+[Debug] [2025-8-20 19:32:20] progress bar is 20
+[Debug] [2025-8-20 19:32:20] progress bar is 25
+[Debug] [2025-8-20 19:32:20] progress bar is 30
+[Debug] [2025-8-20 19:32:21] progress bar is 35
+[Debug] [2025-8-20 19:32:21] progress bar is 40
+[Debug] [2025-8-20 19:32:21] progress bar is 45
+[Debug] [2025-8-20 19:32:21] progress bar is 50
+[Debug] [2025-8-20 19:32:21] progress bar is 55
+[Debug] [2025-8-20 19:32:21] progress bar is 60
+[Debug] [2025-8-20 19:32:21] progress bar is 65
+[Debug] [2025-8-20 19:32:22] progress bar is 70
+[Debug] [2025-8-20 19:32:22] progress bar is 75
+[Debug] [2025-8-20 19:32:22] progress bar is 80
+[Debug] [2025-8-20 19:32:22] progress bar is 85
+[Debug] [2025-8-20 19:32:22] progress bar is 90
+[Debug] [2025-8-20 19:32:22] progress bar is 95
+[Debug] [2025-8-20 19:32:23] progress bar is 100
+[Debug] [2025-8-20 19:32:23] the value in the status register is :2096288
+[Debug] [2025-8-20 19:32:23] cmd operation Program releases locker
+[Info] [2025-8-20 19:34:36] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:34:36] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:34:36] Version: 146967
+[Debug] [2025-8-20 19:34:37] Add a new user_thread, socket descriptor is 1104 user_thread id is 0000000000005C8C
+[Debug] [2025-8-20 19:34:37] After adding, map size is : 1
+[Debug] [2025-8-20 19:34:37] Add a new user_thread, socket descriptor is 1116 user_thread id is 0000000000005C8C
+[Debug] [2025-8-20 19:34:37] After adding, map size is : 2
+[Debug] [2025-8-20 19:34:37] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:34:37] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:34:37] _total_bytes_size : 160
+[Debug] [2025-8-20 19:34:37] 
+[Debug] [2025-8-20 19:34:37] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:34:37] _total_bytes_size : 96
+[Debug] [2025-8-20 19:34:37] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:34:38] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:34:38] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:34:38] _total_bytes_size : 101
+[Debug] [2025-8-20 19:34:38] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:34:38] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:34:38] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:38] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:38] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:38] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:38] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:34:40] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:34:40] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:34:40] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:34:40] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:34:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:40] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:34:40] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:34:40] progress bar is 6
+[Debug] [2025-8-20 19:34:40] progress bar is 10
+[Debug] [2025-8-20 19:34:40] progress bar is 15
+[Debug] [2025-8-20 19:34:41] progress bar is 20
+[Debug] [2025-8-20 19:34:41] progress bar is 25
+[Debug] [2025-8-20 19:34:41] progress bar is 30
+[Debug] [2025-8-20 19:34:41] progress bar is 35
+[Debug] [2025-8-20 19:34:41] progress bar is 40
+[Debug] [2025-8-20 19:34:41] progress bar is 45
+[Debug] [2025-8-20 19:34:42] progress bar is 50
+[Debug] [2025-8-20 19:34:42] progress bar is 55
+[Debug] [2025-8-20 19:34:42] progress bar is 60
+[Debug] [2025-8-20 19:34:42] progress bar is 65
+[Debug] [2025-8-20 19:34:42] progress bar is 70
+[Debug] [2025-8-20 19:34:42] progress bar is 75
+[Debug] [2025-8-20 19:34:43] progress bar is 80
+[Debug] [2025-8-20 19:34:43] progress bar is 85
+[Debug] [2025-8-20 19:34:43] progress bar is 90
+[Debug] [2025-8-20 19:34:43] progress bar is 95
+[Debug] [2025-8-20 19:34:43] progress bar is 100
+[Debug] [2025-8-20 19:34:43] the value in the status register is :2096288
+[Debug] [2025-8-20 19:34:43] cmd operation Program releases locker
+[Info] [2025-8-20 19:36:46] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:36:46] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:36:46] Version: 146967
+[Debug] [2025-8-20 19:36:46] Add a new user_thread, socket descriptor is 1208 user_thread id is 0000000000006040
+[Debug] [2025-8-20 19:36:46] After adding, map size is : 1
+[Debug] [2025-8-20 19:36:46] Add a new user_thread, socket descriptor is 1216 user_thread id is 0000000000006040
+[Debug] [2025-8-20 19:36:46] After adding, map size is : 2
+[Debug] [2025-8-20 19:36:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:36:46] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:36:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:36:46] _total_bytes_size : 160
+[Debug] [2025-8-20 19:36:46] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:36:46] _total_bytes_size : 96
+[Debug] [2025-8-20 19:36:46] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:36:47] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:36:47] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:36:47] _total_bytes_size : 101
+[Debug] [2025-8-20 19:36:47] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:36:47] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:36:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:47] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:48] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:36:53] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:36:53] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:36:53] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:36:53] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:36:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:53] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:36:53] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:36:53] progress bar is 6
+[Debug] [2025-8-20 19:36:53] progress bar is 10
+[Debug] [2025-8-20 19:36:53] progress bar is 15
+[Debug] [2025-8-20 19:36:54] progress bar is 20
+[Debug] [2025-8-20 19:36:54] progress bar is 25
+[Debug] [2025-8-20 19:36:54] progress bar is 30
+[Debug] [2025-8-20 19:36:54] progress bar is 35
+[Debug] [2025-8-20 19:36:54] progress bar is 40
+[Debug] [2025-8-20 19:36:54] progress bar is 45
+[Debug] [2025-8-20 19:36:54] progress bar is 50
+[Debug] [2025-8-20 19:36:55] progress bar is 55
+[Debug] [2025-8-20 19:36:55] progress bar is 60
+[Debug] [2025-8-20 19:36:55] progress bar is 65
+[Debug] [2025-8-20 19:36:55] progress bar is 70
+[Debug] [2025-8-20 19:36:55] progress bar is 75
+[Debug] [2025-8-20 19:36:55] progress bar is 80
+[Debug] [2025-8-20 19:36:56] progress bar is 85
+[Debug] [2025-8-20 19:36:56] progress bar is 90
+[Debug] [2025-8-20 19:36:56] progress bar is 95
+[Debug] [2025-8-20 19:36:56] progress bar is 100
+[Debug] [2025-8-20 19:36:56] the value in the status register is :2096288
+[Debug] [2025-8-20 19:36:56] cmd operation Program releases locker
+[Info] [2025-8-20 19:40:00] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:40:00] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:40:00] Version: 146967
+[Debug] [2025-8-20 19:40:00] Add a new user_thread, socket descriptor is 1216 user_thread id is 00000000000066B0
+[Debug] [2025-8-20 19:40:00] After adding, map size is : 1
+[Debug] [2025-8-20 19:40:00] Add a new user_thread, socket descriptor is 1248 user_thread id is 00000000000066B0
+[Debug] [2025-8-20 19:40:00] After adding, map size is : 2
+[Debug] [2025-8-20 19:40:00] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:40:00] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:40:00] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:40:00] _total_bytes_size : 160
+[Debug] [2025-8-20 19:40:00] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:40:00] _total_bytes_size : 96
+[Debug] [2025-8-20 19:40:00] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:40:01] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:40:01] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:40:01] _total_bytes_size : 101
+[Debug] [2025-8-20 19:40:01] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:40:02] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:40:02] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:02] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:02] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:02] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:02] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:40:03] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:40:03] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:40:03] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:40:04] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:40:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:04] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:40:04] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:40:04] progress bar is 6
+[Debug] [2025-8-20 19:40:04] progress bar is 10
+[Debug] [2025-8-20 19:40:04] progress bar is 15
+[Debug] [2025-8-20 19:40:04] progress bar is 20
+[Debug] [2025-8-20 19:40:04] progress bar is 25
+[Debug] [2025-8-20 19:40:05] progress bar is 30
+[Debug] [2025-8-20 19:40:05] progress bar is 35
+[Debug] [2025-8-20 19:40:05] progress bar is 40
+[Debug] [2025-8-20 19:40:05] progress bar is 45
+[Debug] [2025-8-20 19:40:05] progress bar is 50
+[Debug] [2025-8-20 19:40:05] progress bar is 55
+[Debug] [2025-8-20 19:40:06] progress bar is 60
+[Debug] [2025-8-20 19:40:06] progress bar is 65
+[Debug] [2025-8-20 19:40:06] progress bar is 70
+[Debug] [2025-8-20 19:40:06] progress bar is 75
+[Debug] [2025-8-20 19:40:06] progress bar is 80
+[Debug] [2025-8-20 19:40:06] progress bar is 85
+[Debug] [2025-8-20 19:40:06] progress bar is 90
+[Debug] [2025-8-20 19:40:07] progress bar is 95
+[Debug] [2025-8-20 19:40:07] progress bar is 100
+[Debug] [2025-8-20 19:40:07] the value in the status register is :2096288
+[Debug] [2025-8-20 19:40:07] cmd operation Program releases locker
+[Info] [2025-8-20 19:42:18] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:42:18] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:42:18] Version: 146967
+[Debug] [2025-8-20 19:42:18] Add a new user_thread, socket descriptor is 1152 user_thread id is 0000000000006190
+[Debug] [2025-8-20 19:42:18] After adding, map size is : 1
+[Debug] [2025-8-20 19:42:18] Add a new user_thread, socket descriptor is 1184 user_thread id is 0000000000006190
+[Debug] [2025-8-20 19:42:18] After adding, map size is : 2
+[Debug] [2025-8-20 19:42:18] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:42:18] IP address of connecting client is : ::ffff:127.0.0.1IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:42:18] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:42:18] _total_bytes_size : 160
+[Debug] [2025-8-20 19:42:18] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:42:18] _total_bytes_size : 96
+[Debug] [2025-8-20 19:42:18] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:42:19] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:42:19] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:42:19] _total_bytes_size : 101
+[Debug] [2025-8-20 19:42:19] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:42:19] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:42:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:19] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:20] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:42:21] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:42:21] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:42:21] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:42:22] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:42:22] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:22] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:22] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:22] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:42:22] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:42:22] progress bar is 6
+[Debug] [2025-8-20 19:42:22] progress bar is 10
+[Debug] [2025-8-20 19:42:22] progress bar is 15
+[Debug] [2025-8-20 19:42:22] progress bar is 20
+[Debug] [2025-8-20 19:42:22] progress bar is 25
+[Debug] [2025-8-20 19:42:23] progress bar is 30
+[Debug] [2025-8-20 19:42:23] progress bar is 35
+[Debug] [2025-8-20 19:42:23] progress bar is 40
+[Debug] [2025-8-20 19:42:23] progress bar is 45
+[Debug] [2025-8-20 19:42:23] progress bar is 50
+[Debug] [2025-8-20 19:42:23] progress bar is 55
+[Debug] [2025-8-20 19:42:23] progress bar is 60
+[Debug] [2025-8-20 19:42:24] progress bar is 65
+[Debug] [2025-8-20 19:42:24] progress bar is 70
+[Debug] [2025-8-20 19:42:24] progress bar is 75
+[Debug] [2025-8-20 19:42:24] progress bar is 80
+[Debug] [2025-8-20 19:42:24] progress bar is 85
+[Debug] [2025-8-20 19:42:24] progress bar is 90
+[Debug] [2025-8-20 19:42:25] progress bar is 95
+[Debug] [2025-8-20 19:42:25] progress bar is 100
+[Debug] [2025-8-20 19:42:25] the value in the status register is :2096288
+[Debug] [2025-8-20 19:42:25] cmd operation Program releases locker
+[Info] [2025-8-20 19:54:01] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:54:01] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:54:01] Version: 146967
+[Debug] [2025-8-20 19:54:02] Add a new user_thread, socket descriptor is 1052 user_thread id is 00000000000005D4
+[Debug] [2025-8-20 19:54:02] After adding, map size is : 1
+[Debug] [2025-8-20 19:54:02] Add a new user_thread, socket descriptor is 1080 user_thread id is 00000000000005D4
+[Debug] [2025-8-20 19:54:02] After adding, map size is : 2
+[Debug] [2025-8-20 19:54:02] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:54:02] IP address of connecting client is : ::ffff:127.0.0.1IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:54:02] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:54:02] _total_bytes_size : 160
+[Debug] [2025-8-20 19:54:02] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:54:02] _total_bytes_size : 96
+[Debug] [2025-8-20 19:54:02] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:54:03] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:54:03] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:54:03] _total_bytes_size : 101
+[Debug] [2025-8-20 19:54:03] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:54:03] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:54:03] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:03] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:03] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:03] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:03] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:54:06] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:54:06] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:54:06] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:54:06] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:54:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:06] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:54:06] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:54:06] progress bar is 6
+[Debug] [2025-8-20 19:54:06] progress bar is 10
+[Debug] [2025-8-20 19:54:06] progress bar is 15
+[Debug] [2025-8-20 19:54:07] progress bar is 20
+[Debug] [2025-8-20 19:54:07] progress bar is 25
+[Debug] [2025-8-20 19:54:07] progress bar is 30
+[Debug] [2025-8-20 19:54:07] progress bar is 35
+[Debug] [2025-8-20 19:54:07] progress bar is 40
+[Debug] [2025-8-20 19:54:07] progress bar is 45
+[Debug] [2025-8-20 19:54:08] progress bar is 50
+[Debug] [2025-8-20 19:54:08] progress bar is 55
+[Debug] [2025-8-20 19:54:08] progress bar is 60
+[Debug] [2025-8-20 19:54:08] progress bar is 65
+[Debug] [2025-8-20 19:54:08] progress bar is 70
+[Debug] [2025-8-20 19:54:08] progress bar is 75
+[Debug] [2025-8-20 19:54:08] progress bar is 80
+[Debug] [2025-8-20 19:54:09] progress bar is 85
+[Debug] [2025-8-20 19:54:09] progress bar is 90
+[Debug] [2025-8-20 19:54:09] progress bar is 95
+[Debug] [2025-8-20 19:54:09] progress bar is 100
+[Debug] [2025-8-20 19:54:09] the value in the status register is :2096288
+[Debug] [2025-8-20 19:54:09] cmd operation Program releases locker
+[Info] [2025-8-20 19:57:55] /***************************Start jtagserver***************************/
+[Info] [2025-8-20 19:57:55] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-20 19:57:55] Version: 146967
+[Debug] [2025-8-20 19:57:55] Add a new user_thread, socket descriptor is 1188 user_thread id is 0000000000000398
+[Debug] [2025-8-20 19:57:55] After adding, map size is : 1
+[Debug] [2025-8-20 19:57:55] Add a new user_thread, socket descriptor is 1216 user_thread id is 0000000000000398
+[Debug] [2025-8-20 19:57:55] After adding, map size is : 2
+[Debug] [2025-8-20 19:57:55] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:57:55] IP address of connecting client is : ::ffff:127.0.0.1
+[Debug] [2025-8-20 19:57:55] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:57:55] _total_bytes_size : 160
+[Debug] [2025-8-20 19:57:55] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:57:55] _total_bytes_size : 96
+[Debug] [2025-8-20 19:57:55] cmd id :40010cmd name : get_cable_paras
+[Debug] [2025-8-20 19:57:56] cmd operation get_cable_paras releases locker
+[Debug] [2025-8-20 19:57:56] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:57:56] _total_bytes_size : 101
+[Debug] [2025-8-20 19:57:56] cmd id :20001cmd name : Open config cable
+[Debug] [2025-8-20 19:57:56] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:57:56] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:56] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:56] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:56] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:57] cmd operation Open config cable releases locker
+[Debug] [2025-8-20 19:57:59] Remove the header data from the client, index : 0
+[Debug] [2025-8-20 19:57:59] _total_bytes_size : 23c
+[Debug] [2025-8-20 19:57:59] cmd id :4e22cmd name : Program
+[Debug] [2025-8-20 19:57:59] the idcode from the scanning is: 0x50602899
+[Debug] [2025-8-20 19:57:59] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:59] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:59] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:59] the idcode from the scanning is: 0x0
+[Debug] [2025-8-20 19:57:59] begin to read back config registerregAddr is 4
+[Debug] [2025-8-20 19:57:59] progress bar is 6
+[Debug] [2025-8-20 19:57:59] progress bar is 10
+[Debug] [2025-8-20 19:58:00] progress bar is 15
+[Debug] [2025-8-20 19:58:00] progress bar is 20
+[Debug] [2025-8-20 19:58:00] progress bar is 25
+[Debug] [2025-8-20 19:58:00] progress bar is 30
+[Debug] [2025-8-20 19:58:00] progress bar is 35
+[Debug] [2025-8-20 19:58:00] progress bar is 40
+[Debug] [2025-8-20 19:58:00] progress bar is 45
+[Debug] [2025-8-20 19:58:01] progress bar is 50
+[Debug] [2025-8-20 19:58:01] progress bar is 55
+[Debug] [2025-8-20 19:58:01] progress bar is 60
+[Debug] [2025-8-20 19:58:01] progress bar is 65
+[Debug] [2025-8-20 19:58:01] progress bar is 70
+[Debug] [2025-8-20 19:58:01] progress bar is 75
+[Debug] [2025-8-20 19:58:02] progress bar is 80
+[Debug] [2025-8-20 19:58:02] progress bar is 85
+[Debug] [2025-8-20 19:58:02] progress bar is 90
+[Debug] [2025-8-20 19:58:02] progress bar is 95
+[Debug] [2025-8-20 19:58:02] progress bar is 100
+[Debug] [2025-8-20 19:58:02] the value in the status register is :2096288
+[Debug] [2025-8-20 19:58:02] cmd operation Program releases locker

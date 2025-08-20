@@ -111,13 +111,22 @@ assign rx_rst_n = rstn_out;
 //HDMI_OUT  =  HDMI_IN 
     assign pixclk_out   =  pixclk_in    ;
 
-    always  @(posedge pixclk_out)begin
+    always  @(posedge pixclk_out) begin
+        if(!init_over) begin
+            vs_out       <=  0        ;
+            hs_out       <=  0        ;
+            de_out       <=  0        ;
+            r_out        <=  0         ;
+            g_out        <=  0         ;
+            b_out        <=  0         ;
+        end  else begin
             vs_out       <=  vs_in        ;
             hs_out       <=  hs_in        ;
             de_out       <=  de_in        ;
             r_out        <=  r_in         ;
             g_out        <=  g_in         ;
             b_out        <=  b_in         ;
+        end
     end
 
 
