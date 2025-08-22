@@ -63,7 +63,7 @@ localparam  ROUND_MODE        = ("Convergent Rounding" == "Convergent Rounding")
 
 localparam  INPUT_WIDTH       = 12;
 localparam  TWIDDLE_WIDTH     = 12;
-localparam  USE_DRM_NUM       = 0; 
+localparam  USE_DRM_NUM       = 4; 
 
 localparam  OUTPUT_RAM_TYPE   = ("DRM" == "DRM") ? 1 : 0; 
 

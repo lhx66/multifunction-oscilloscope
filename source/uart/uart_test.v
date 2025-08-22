@@ -9,7 +9,8 @@ module command_control(
     output reg acq_mode,//0 = 触发采集, 1 = 自由采集
     output reg edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
     output reg [1:0] trig_mode,// 00:ch1, 01:ch2, 10:any
-    output reg [7:0] gain_offset_change //{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
+    output reg [7:0] gain_offset_change, //{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
+    output reg fftspring_on
 );
 
 parameter                        CLK_FRE  = 50;//Mhz
@@ -144,6 +145,7 @@ always @ (posedge clk or negedge rst_n) begin
         acq_mode <= 0;
         edge_sel <= 0;
         trig_mode <= 2'b00;
+        fftspring_on <= 1'b1;
         send_data <= {"高速示波器",16'h0d0a};
         send_start <= 1'b1;
     end  else  begin
@@ -188,6 +190,11 @@ always @ (posedge clk or negedge rst_n) begin
                 gain_offset_change <= receive_data[23:16];
                 send_data <= {"gain offset set",16'h0d0a};send_start <= 1'b1;
                 receive_data <= 0; end//{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
+
+                32'hCBCA_0D0A:begin
+                fftspring_on <= ~fftspring_on;
+                send_data <= (fftspring_on)?{"fftspring off",16'h0d0a}:{"fftspring on",16'h0d0a};send_start <= 1'b1;
+                receive_data <= 0; end//fft瀑布图开关
 
                 default:begin
                 send_start <= 1'b0;  gain_offset_change <= 8'd0;

@@ -47,7 +47,7 @@ input [5:0] index;
             6'd6     : cmd_data = {16'h0006,8'h11};//
             6'd7     : cmd_data = {16'h0531,8'h84};//
             6'd8     : cmd_data = {16'h0900,8'h20};//
-            6'd9     : cmd_data = {16'h0901,8'h47};//
+            6'd9     : cmd_data = {16'h0901,8'h46};//8'h47
             6'd10    : cmd_data = {16'h0904,8'h09};
             6'd11    : cmd_data = {16'h0923,8'h07};//
             6'd12    : cmd_data = {16'h0924,8'h44};//

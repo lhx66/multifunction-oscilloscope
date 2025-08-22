@@ -105,10 +105,12 @@ display_top #(
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
     .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
+    .fftspring_on(fftspring_on),
     .ch1_gain_change(ch1_gain_change),
     .ch2_gain_change(ch2_gain_change),
     .ch1_offset_change(ch1_offset_change),
     .ch2_offset_change(ch2_offset_change),
+    
 
     // HDMI
     .rstn_out(rstn_out)      ,
@@ -141,6 +143,7 @@ dds dds_m0(
 // ------------------------------------------------------
 // command_control 实例：负责串口接收命令、返回数据
 // ------------------------------------------------------
+wire fftspring_on;
 command_control command_control_m0 (
     .clk            (sys_clk),
     .rst_n          (sys_rst_n),
@@ -153,7 +156,8 @@ command_control command_control_m0 (
     .acq_mode(acq_mode),//0 = 触发采集, 1 = 自由采集
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
     .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
-    .gain_offset_change(gain_offset_change)
+    .gain_offset_change(gain_offset_change),
+    .fftspring_on(fftspring_on)
 );
 
 

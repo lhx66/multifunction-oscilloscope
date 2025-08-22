@@ -34,7 +34,7 @@ module hdmi_pll (
     
     localparam integer STATIC_RATIOM    = 1; //@IPC int 1,128 
     
-    localparam real    STATIC_RATIO0    = 15.0; //@IPC int 1.0000,128.0000 
+    localparam real    STATIC_RATIO0    = 24.0; //@IPC int 1.0000,128.0000 
         
     localparam integer STATIC_RATIO1    = 24; //@IPC int 1,128 
     
@@ -52,7 +52,7 @@ module hdmi_pll (
         
     localparam integer STATIC_RATIOPHY  = 1; //@IPC int 1,128 
     
-    localparam integer STATIC_DUTY0     = 15; //@IPC int 2,255
+    localparam integer STATIC_DUTY0     = 24; //@IPC int 2,255
     
     localparam integer STATIC_DUTY1     = 24; //@IPC int 2,255
     

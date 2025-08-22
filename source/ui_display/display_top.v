@@ -5,7 +5,7 @@ module  display_top #(
     input        sys_rst_n,
 
 //ADC底层驱动接口
-    input [ADC_BASE_WIDTH-1:0]  adc_base_data1,
+    input [ADC_BASE_WIDTH-1:0]  adc_base_data1,//必须是无符号数，或者全部添加偏置后非负
     input [ADC_BASE_WIDTH-1:0]  adc_base_data2,
     input adc_base_clk,
 
@@ -15,6 +15,7 @@ module  display_top #(
     input acq_mode,//0 = 触发采集, 1 = 自由采集
     input edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
     input  [1:0]  trig_mode,       // 00:ch1, 01:ch2, 10:any
+    input  fftspring_on,
     input [1:0]               ch1_gain_change,// 00不变,01增加,10减少
     input [1:0]               ch2_gain_change,
     input [1:0]               ch1_offset_change,
@@ -142,7 +143,7 @@ wire [2*ADC_BASE_WIDTH+1:0] ch2_display_data;
 wave_preprocessing #(
     .DATA_W(ADC_BASE_WIDTH)   // 9–16 任意值
 )wave_preprocessing_m0(
-    .sys_clk_50m(pixel_clk),
+    .sys_clk_50m(sys_clk),
     .sys_rst_n(sys_rst_n),
     .ch1_initial_data(display_data1),
     .ch2_initial_data(display_data2),
@@ -159,6 +160,47 @@ wave_preprocessing #(
     .ch1_offset_level_out(), // -64..+64 (每步 = 8)
     .ch2_offset_level_out()
 );
+
+
+//FFT瀑布图数据产生
+wire [31:0] i_fft_data_tdata = {20'd0, display_data1[ADC_BASE_WIDTH-1:0]};
+reg valid_a;
+always @(posedge sys_clk or negedge sys_rst_n) begin
+    if(!sys_rst_n)
+        valid_a <= 1'b0;
+    else if(frame_start)
+        valid_a <= 1'b1;
+    else if(pixel_xpos_w>=1023)
+        valid_a <= 1'b0;
+end
+wire i_fft_data_tvalid = (valid_a && (pixel_xpos_w>=512) && (pixel_xpos_w<1024))?1'b1:1'b0;
+wire i_fft_data_tlast = (valid_a && (pixel_xpos_w==1023))?1'b1:1'b0;
+wire [14:0] FS_rdaddr_in;
+wire [23:0] FS_rgb;
+
+FS_datatodisplay #(
+    .MAG_SHIFT(8)                   // 控制幅值到 8-bit 的缩放
+)FS_datatodisplay_m0(
+    .sys_clk(sys_clk),
+    .sys_rst_n(sys_rst_n),
+
+    // FFT 输入流（外部产生并送入本模块给内部 FFT IP）
+    .i_fft_data_tdata(i_fft_data_tdata),   // 高16位虚部(填充+12位)，低16位实部(填充+12位)
+    .i_fft_data_tvalid(i_fft_data_tvalid),
+    .i_fft_data_tlast(i_fft_data_tlast),
+    .i_aclk(sys_clk),
+
+    // 外部读取接口（线性地址 0..FFT_SIZE*FRAME_COUNT-1）
+    .rd_addr_in(FS_rdaddr_in),
+    .rd_clk(pixel_clk),             // 外部显示读取时钟
+    .rd_data_out(FS_rgb),        // 从 RAM 读出的 RGB888 数据（按最旧帧映射）
+
+    // 输出：当 FFT 输出一个 bin 时，给出对应颜色（可选用于调试/即时显示）
+    .out_rgb_data(),
+    .out_rgb_valid(),
+    .o_fft_input_ready()// FFT 输入 ready（保持 1）
+);
+
 
 //绘图只取高9位
 wire [8:0] ch1_min = ch1_display_data[2*ADC_BASE_WIDTH-1:2*ADC_BASE_WIDTH-9];
@@ -187,6 +229,7 @@ osc_ui_display #(
     .meas_row_pos(meas_row_pos),
     .trigger_on(trigger_on),
     .timebase_ms(timebase_ms),
+    .fftspring_on(fftspring_on),
 
     // 每列对应的 min/max（外部按 column 把对应列的数据驱动到本模块）
     .ch1_min(ch1_min),
@@ -194,7 +237,9 @@ osc_ui_display #(
     .ch1_overflow(ch1_overflow),
     .ch2_min(ch2_min),    // 可选：第二通道
     .ch2_max(ch2_max),
-    .ch2_overflow(ch2_overflow)
+    .ch2_overflow(ch2_overflow),
+    .FS_rgb(FS_rgb),
+    .FS_rdaddr_in(FS_rdaddr_in)
 );
 
 endmodule 

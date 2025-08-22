@@ -16,10 +16,17 @@ module osc_ui_display #(
     input  wire [DATA_W-1:0]    ch2_min,
     input  wire [DATA_W-1:0]    ch2_max,
     input  wire [1:0] ch2_overflow,
+    input [23:0] FS_rgb,
+    output reg [14:0] FS_rdaddr_in,
+
+//测量线
     input  wire [10:0]  meas_col_pos, // 相对于波形区: 0 .. WAVE_WIDTH-1
     input  wire [10:0]  meas_row_pos, // 相对于波形区: 0 .. WAVE_HEIGHT-1
+
+//参数
     input  wire         trigger_on,
-    input  wire [31:0]  timebase_ms
+    input  wire [31:0]  timebase_ms,
+    input  wire fftspring_on
 );
 
 // -------------------- 基本参数 --------------------
@@ -37,6 +44,8 @@ localparam integer WAVE_WIDTH  = WAVE_WIDTH_DESIRED;
 localparam integer WAVE_HEIGHT = WAVE_HEIGHT_DESIRED;
 localparam integer WAVE_RIGHT  = WAVE_LEFT + WAVE_WIDTH - 1;
 localparam integer WAVE_BOTTOM = WAVE_TOP  + WAVE_HEIGHT - 1;
+localparam integer WAVE_LINE_MIDDLE = WAVE_LEFT + WAVE_WIDTH/2 - 1;
+localparam integer WAVE_ROW_MIDDLE = WAVE_TOP + WAVE_HEIGHT/2 - 1;
 
 // -------------------- 网格（重新设计：8 等分主格） --------------------
 localparam integer GRID_SPAN_X_CONST = WAVE_WIDTH / 8; // 修改：水平主格 = 128
@@ -496,8 +505,9 @@ always @(posedge pixel_clk or negedge sys_rst_n) begin
                 vga_rgb888 <= COLOR_BG;
         end
         else begin
-            // 波形、测量线、轴线、网格
-            if((~ch1_overflow[0]) && (~ch1_overflow[1]) && (row >= ch1_y_low_clipped) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
+            // FFT瀑布图、波形、测量线、轴线、网格
+            if(in_fs_area && fftspring_on)      vga_rgb888 <= FS_rgb;
+            else if((~ch1_overflow[0]) && (~ch1_overflow[1]) && (row >= ch1_y_low_clipped) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
             else if((~ch1_overflow[0]) && (ch1_overflow[1]) && (row >= ch1_y_low_clipped)) vga_rgb888 <= COLOR_CH1;//通道一
             else if((ch1_overflow[0]) && (~ch1_overflow[1]) && (row <= ch1_y_high_clipped)) vga_rgb888 <= COLOR_CH1;
 
@@ -516,6 +526,9 @@ always @(posedge pixel_clk or negedge sys_rst_n) begin
         if(in_logo_area) begin
             vga_rgb888 <= COLOR_LOGO;
         end
+        else if(in_colormap_area && fftspring_on) begin
+            vga_rgb888 <= colormap_pic_data;
+        end    
 
         // CUR box 背景与 2px 边框
         if ((column >= BOX_LEFT) && (column <= CUR_RIGHT) && (row >= CUR_TOP) && (row <= CUR_BOTTOM)) begin
@@ -632,5 +645,52 @@ LOGO_ROM LOGO_ROM_M0 (
   .clk(pixel_clk),            // input
   .rd_data(COLOR_LOGO)     // output [23:0]
 );
+
+// -------------------- 取色表图片 --------------------
+localparam integer COLORMAP_W  = 256; // 12 slots 文本（含边距）
+localparam integer COLORMAP_H  = 30;
+localparam integer COLORMAP_LEFT  = WAVE_LINE_MIDDLE+128;
+localparam integer COLORMAP_RIGHT = COLORMAP_LEFT + COLORMAP_W - 1;
+localparam integer COLORMAP_TOP = WAVE_BOTTOM+14;//40
+localparam integer COLORMAP_BOTTOM = COLORMAP_TOP + COLORMAP_H - 1;
+
+wire in_colormap_area = (column >= COLORMAP_LEFT) && (column <= COLORMAP_RIGHT) && (row >= COLORMAP_TOP) && (row <= COLORMAP_BOTTOM);
+reg [12:0] colormap_addr;
+always @(posedge pixel_clk or negedge sys_rst_n) begin
+    if (!sys_rst_n) begin
+        colormap_addr <= 13'd0;
+    end else if(column==COLORMAP_RIGHT && row==COLORMAP_BOTTOM) begin
+        colormap_addr <= 13'd0;
+    end else if(in_colormap_area) begin
+        colormap_addr <= colormap_addr + 1'b1;
+    end else
+        colormap_addr <= colormap_addr;
+end
+
+wire [23:0] colormap_pic_data;
+COLORMAP_PIC_ROM COLORMAP_PIC_ROM_M0 (
+  .addr(colormap_addr),          // input [12:0]
+  .clk(pixel_clk),            // input
+  .rd_data(colormap_pic_data)     // output [23:0]
+);
+
+//取FFT瀑布图
+localparam integer FS_W  = 512; // 12 slots 文本（含边距）
+localparam integer FS_H  = 64;
+localparam integer FS_LEFT  = WAVE_LINE_MIDDLE;
+localparam integer FS_RIGHT = FS_LEFT + FS_W - 1;
+localparam integer FS_TOP = WAVE_ROW_MIDDLE;//40
+localparam integer FS_BOTTOM = FS_TOP + FS_H - 1;
+wire in_fs_area = (column >= FS_LEFT) && (column <= FS_RIGHT) && (row >= FS_TOP) && (row <= FS_BOTTOM);
+always @(posedge pixel_clk or negedge sys_rst_n) begin
+    if (!sys_rst_n) begin
+        FS_rdaddr_in <= 15'd0;
+    end else if(column==FS_RIGHT && row==FS_BOTTOM) begin
+        FS_rdaddr_in <= 15'd0;
+    end else if(in_fs_area) begin
+        FS_rdaddr_in <= FS_rdaddr_in + 1'b1;
+    end else
+        FS_rdaddr_in <= FS_rdaddr_in;
+end
 
 endmodule
