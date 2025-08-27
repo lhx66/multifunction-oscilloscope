@@ -8,9 +8,14 @@ module osc_top #(
     input                            sys_rst_n,
 
     // ADC 底层接口（来自 ADC 或模数转换前端）
-    //input  [ADC_BASE_WIDTH-1:0]      adc_base_db,
-    //output [ADC_BASE_WIDTH-1:0]      adc_base_data,
-    //output                           adc_base_clk,
+    input [ADC_BASE_WIDTH-1:0]      adc_base_db1,
+    input [ADC_BASE_WIDTH-1:0]      adc_base_db2,
+    output adc_base_clk1,
+    output adc_base_clk2,
+
+    // DAC 接口
+    output da_clk,
+    output [11:0] da_data,
 
     //hdmi接口 
     output rstn_out,
@@ -42,35 +47,27 @@ sys_clk_gen sys_clk_gen_m0 (
 );
 
 //ADC底层驱动
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db1;
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db2;
 wire [ADC_BASE_WIDTH-1:0]      adc_base_data1;
 wire [ADC_BASE_WIDTH-1:0]      adc_base_data2;
-wire adc_base_clk;
-adc_base_drive#(
-    .ADC_BASE_WIDTH(ADC_BASE_WIDTH),
-    .AC_CAPABLE(0),            // 1=ADC支持AC耦合, 0=仅DC
-    .ADC_SAMPLERATE(10) //MHz
-)adc_base_driver_m0(
-    .sys_clk_50M(sys_clk),
-    .rst_n(sys_rst_n), 
-    .adc_base_start(1), 
-    .adc_base_db(adc_base_db1),	
-    .adc_base_data(adc_base_data1),   		
-    .adc_base_clk(adc_base_clk)
-);
+wire adc_base_clk = (adc_interleave_on)?adc_interleave_clk:adc_base_clk1;
+wire adc_interleave_on = 1'b0;
+wire [ADC_BASE_WIDTH-1:0] adc_interleave_data;
+wire adc_interleave_clk;
 
 adc_base_drive#(
-    .ADC_BASE_WIDTH(ADC_BASE_WIDTH),
-    .AC_CAPABLE(0),            // 1=ADC支持AC耦合, 0=仅DC
-    .ADC_SAMPLERATE(10) //MHz
-)adc_base_driver_m1(
+    .ADC_BASE_WIDTH(ADC_BASE_WIDTH)
+)adc_base_drive_m0(
     .sys_clk_50M(sys_clk),
     .rst_n(sys_rst_n), 
-    .adc_base_start(1), 
-    .adc_base_db(adc_base_db2),	
-    .adc_base_data(adc_base_data2),   		
-    .adc_base_clk( )
+    .adc_mode_select(adc_interleave_on),//0:普通模式 1:交叉采样 
+    .adc_base_db1(adc_base_db1),
+    .adc_base_db2(adc_base_db2),		
+    .adc_base_data1(adc_base_data1),//-5V:000000000000 0V:100000000000 5V:111111111111
+    .adc_base_data2(adc_base_data2),
+    .adc_interleave_data(adc_interleave_data),//交叉采样信号，130M采样率
+    .adc_base_clk1(adc_base_clk1),
+    .adc_base_clk2(adc_base_clk2),
+    .adc_interleave_clk(adc_interleave_clk)
 );
 
 // ------------------------------------------------------
@@ -87,6 +84,8 @@ wire [1:0]  ch2_gain_change = gain_offset_change[5:4];
 wire [1:0]  ch1_offset_change = gain_offset_change[3:2];
 wire [1:0]  ch2_offset_change = gain_offset_change[1:0];
 wire [7:0] gain_offset_change;
+wire [ADC_BASE_WIDTH-1:0] adc_base_data1_in = (adc_interleave_on)?adc_interleave_data:adc_base_data1;
+wire [ADC_BASE_WIDTH-1:0] adc_base_data2_in = (adc_interleave_on) ? {1'b0,{(ADC_BASE_WIDTH-1){1'b1}}}  : adc_base_data2;
 
 display_top #(
     .ADC_BASE_WIDTH(ADC_BASE_WIDTH)
@@ -95,8 +94,8 @@ display_top #(
     .sys_rst_n     (sys_rst_n),
 
     // ADC 底层驱动接口（顶层输入直接连入）
-    .adc_base_data1 (adc_base_data1),
-    .adc_base_data2 (adc_base_data2),
+    .adc_base_data1 (adc_base_data1_in),
+    .adc_base_data2 (adc_base_data2_in),
     .adc_base_clk  (adc_base_clk),
 
     //采集参数设置
@@ -128,8 +127,6 @@ display_top #(
 
 
 //控制dds
-wire da_clk;
-wire [11:0] da_data;
 dds dds_m0(
     .sys_clk(sys_clk)     ,  //系统时钟
     .sys_rst_n(sys_rst_n)   ,  //系统复位，低电平有效
@@ -177,7 +174,5 @@ always @(posedge sys_clk or negedge sys_rst_n) begin
     end
 end
 
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db1 = da_data;
-wire [ADC_BASE_WIDTH-1:0]      adc_base_db2 = test_wave;
 
 endmodule

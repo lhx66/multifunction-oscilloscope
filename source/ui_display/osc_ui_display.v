@@ -36,7 +36,7 @@ localparam integer V_PIX = 720;
 localparam integer WAVE_WIDTH_DESIRED  = 1024; 
 localparam integer WAVE_HEIGHT_DESIRED = 512;
 
-localparam integer LEFT_MARGIN    = 7;
+localparam integer LEFT_MARGIN    = 10;
 localparam integer TOP_MARGIN     = 40;
 localparam integer WAVE_LEFT   = LEFT_MARGIN;
 localparam integer WAVE_TOP    = TOP_MARGIN;

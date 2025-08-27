@@ -52,7 +52,7 @@ assign oldest_frame_idx = write_frame_idx;
 // magnitude / colormap
 wire [24:0] abs_real;
 wire [24:0] abs_imag;
-wire [25:0] mag;
+wire [8:0] mag;
 wire [7:0]  col_idx;
 wire [23:0] rom_color;
 
@@ -77,13 +77,20 @@ reg  [BIN_IDX_W-1:0] bin_index_reg;
 //////////////////////////////////////////////////////////////////////////
 // Instantiate FFT IP (adjust instance name / port names as required)
 //////////////////////////////////////////////////////////////////////////
+reg i_axi4s_cfg_tvalid;
+always @(posedge sys_clk or negedge sys_rst_n) begin
+    if (!sys_rst_n) 
+        i_axi4s_cfg_tvalid <= 1'b1;
+    else 
+        i_axi4s_cfg_tvalid <= 1'b0;
+end
 FFT_512 u_fft_512 (
   .i_axi4s_data_tdata(i_fft_data_tdata),      // input [31:0]
   .i_axi4s_data_tvalid(i_fft_data_tvalid),    // input
   .i_axi4s_data_tlast(i_fft_data_tlast),      // input
   .o_axi4s_data_tready(),                      // output (unused)
   .i_axi4s_cfg_tdata(1'b1),                    // input: FFT mode
-  .i_axi4s_cfg_tvalid(1'b1),                   // input: config valid
+  .i_axi4s_cfg_tvalid(i_axi4s_cfg_tvalid),     // input: config valid
   .i_aclk(i_aclk),                            // input
   .o_axi4s_data_tdata(fft_o_data),             // output [47:0]
   .o_axi4s_data_tvalid(fft_o_valid),           // output
@@ -121,15 +128,15 @@ assign rd_data_out = ram_rd_data;
 //////////////////////////////////////////////////////////////////////////
 // Magnitude computation (|Re| + |Im|)
 //////////////////////////////////////////////////////////////////////////
-wire signed [23:0] real_s = fft_o_data[23:0];
-wire signed [23:0] imag_s = fft_o_data[47:24];
+wire signed [7:0] real_s = fft_o_data[17:10];
+wire signed [7:0] imag_s = fft_o_data[41:34];
 
-assign abs_real = (real_s[23]) ? (~real_s + 1'b1) : real_s;
-assign abs_imag = (imag_s[23]) ? (~imag_s + 1'b1) : imag_s;
+assign abs_real = (real_s[7]) ? (~real_s + 1'b1) : real_s;
+assign abs_imag = (imag_s[7]) ? (~imag_s + 1'b1) : imag_s;
 assign mag = abs_real + abs_imag;
 
-wire [31:0] mag_shifted_full = mag >> MAG_SHIFT;
-assign col_idx = (mag_shifted_full[31:8] != 0) ? 8'hFF : mag_shifted_full[7:0];
+//wire [7:0] mag_shifted_full = mag;
+assign col_idx = mag[7:0];
 
 //////////////////////////////////////////////////////////////////////////
 // RAM write signals

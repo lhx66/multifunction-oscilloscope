@@ -163,7 +163,9 @@ wave_preprocessing #(
 
 
 //FFT瀑布图数据产生
-wire [31:0] i_fft_data_tdata = {20'd0, display_data1[ADC_BASE_WIDTH-1:0]};
+wire [ADC_BASE_WIDTH-1:0] fs_data_in = (display_data1[ADC_BASE_WIDTH-1])?{~display_data1[ADC_BASE_WIDTH-1], display_data1[ADC_BASE_WIDTH-2:0]}:
+                                                                         ({~display_data1[ADC_BASE_WIDTH-1], display_data1[ADC_BASE_WIDTH-2:0]}+1);
+wire [31:0] i_fft_data_tdata = {20'd0, fs_data_in};
 reg valid_a;
 always @(posedge sys_clk or negedge sys_rst_n) begin
     if(!sys_rst_n)
@@ -178,6 +180,7 @@ wire i_fft_data_tlast = (valid_a && (pixel_xpos_w==1023))?1'b1:1'b0;
 wire [14:0] FS_rdaddr_in;
 wire [23:0] FS_rgb;
 
+/*
 FS_datatodisplay #(
     .MAG_SHIFT(8)                   // 控制幅值到 8-bit 的缩放
 )FS_datatodisplay_m0(
@@ -199,7 +202,7 @@ FS_datatodisplay #(
     .out_rgb_data(),
     .out_rgb_valid(),
     .o_fft_input_ready()// FFT 输入 ready（保持 1）
-);
+);*/
 
 
 //绘图只取高9位

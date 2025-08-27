@@ -11,10 +11,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:20s</data>
-            <data>0h:0m:20s</data>
-            <data>0h:0m:21s</data>
-            <data>1,227</data>
+            <data>0h:0m:23s</data>
+            <data>0h:0m:23s</data>
+            <data>0h:0m:25s</data>
+            <data>2,317</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -29,7 +29,7 @@
                 </column_headers>
                 <row>
                     <data>Part</data>
-                    <data>PG2L100H-6FBG676</data>
+                    <data>PG2L200H-6FBB676</data>
                 </row>
                 <row>
                     <data>Top Module</data>

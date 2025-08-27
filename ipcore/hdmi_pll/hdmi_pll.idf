@@ -8,8 +8,8 @@
         <version>1.5</version>
         <instance>hdmi_pll</instance>
         <family>Logos2</family>
-        <device>PG2L100H</device>
-        <package>FBG676</package>
+        <device>PG2L200H</device>
+        <package>FBB676</package>
         <speedgrade>-6</speedgrade>
         <generator version="2022.2-SP6.4" build="146967">IP Compiler</generator>
     </header>

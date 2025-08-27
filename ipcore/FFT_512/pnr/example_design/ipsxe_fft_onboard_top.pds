@@ -9,9 +9,9 @@
             (_input                                                                                                 
                 (_part                                                                                              
                     (_family Logos2)                                                                           
-                    (_device PG2L100H)                                                                           
+                    (_device PG2L200H)                                                                           
                     (_speedgrade -6)                                                                        
-                    (_package FBG676)                                                                         
+                    (_package FBB676)                                                                         
                 )                                                                                                   
             )                                                                                                       
         )                                                                                                           

@@ -140,9 +140,9 @@ wire up_down = (receive_data[23:16]==8'd1)?1'b1:1'b0;//1´ú±íµµÎ»Ôö¼Ó£¬0´ú±íµµÎ»½
 always @ (posedge clk or negedge rst_n) begin
     if (~rst_n) begin
         receive_data <= 0;
-        sample_div_in <= 32'd10;
+        sample_div_in <= 32'd50;
         trigger_level_in <= 12'd2048;
-        acq_mode <= 0;
+        acq_mode <= 1'b1;
         edge_sel <= 0;
         trig_mode <= 2'b00;
         fftspring_on <= 1'b1;
@@ -154,20 +154,26 @@ always @ (posedge clk or negedge rst_n) begin
         else 
             case({receive_data[6*8-1:6*8-16], receive_data[15:0]}) //Ã¿´Î·¢ÃüÁî¶¼ÊÇ6×Ö½Ú£¬°üº¬Á½×Ö½ÚÖ¡Í·ºÍÁ½×Ö½ÚÖ¡Î²
                 32'hFEFE_0D0A:begin 
-                sample_div_in <= (up_down&&sample_div_in==1)? 10:
-                                 (up_down&&sample_div_in==10)? 100:
-                                 (up_down&&sample_div_in==100)? 1000:
-                                 (up_down&&sample_div_in>=1000)? 10000:
-                                 ((~up_down)&&sample_div_in<=10)? 1:
-                                 ((~up_down)&&sample_div_in==100)? 10:
-                                 ((~up_down)&&sample_div_in==1000)? 100:
-                                 ((~up_down)&&sample_div_in==10000)? 1000:10;
+                sample_div_in <= (up_down&&sample_div_in==1)? 5:(up_down&&sample_div_in==5)? 10:
+                                 (up_down&&sample_div_in==10)? 50:(up_down&&sample_div_in==50)? 100:
+                                 (up_down&&sample_div_in==100)? 500:(up_down&&sample_div_in==500)? 1000:
+                                 (up_down&&sample_div_in==1000)? 5000:(up_down&&sample_div_in==5000)? 10000:
+                                 (up_down&&sample_div_in==10_000)? 50_000:(up_down&&sample_div_in==50_000)? 100_000:
+                                 (up_down&&sample_div_in==100_000)? 500_000:(up_down&&sample_div_in==500_000)? 1000_000:
+                                 (up_down&&sample_div_in==1000_000)? 5_000_000:(up_down&&sample_div_in>=5000_000)? 10_000_000:
+                                 ((~up_down)&&sample_div_in<=5)? 1:((~up_down)&&sample_div_in==10)? 5:
+                                 ((~up_down)&&sample_div_in==50)? 10:((~up_down)&&sample_div_in==100)? 50:
+                                 ((~up_down)&&sample_div_in==500)? 100:((~up_down)&&sample_div_in==1000)? 500:
+                                 ((~up_down)&&sample_div_in==5000)? 1000:((~up_down)&&sample_div_in==10000)? 5000:
+                                 ((~up_down)&&sample_div_in==50_000)? 10000:((~up_down)&&sample_div_in==100_000)? 50000:
+                                 ((~up_down)&&sample_div_in==500_000)? 100_000:((~up_down)&&sample_div_in==1000_000)? 500_000:
+                                 ((~up_down)&&sample_div_in==5_000_000)? 100_000:((~up_down)&&sample_div_in==10_000_000)? 5_000_000:5_000_000;
                 send_data <= (up_down)?{"timebase up",16'h0d0a}:{"timebase down",16'h0d0a};send_start <= 1'b1;                
                 receive_data <= 0; end //Ê±»ùµ÷ÕûÆ÷
 
                 32'hFCFC_0D0A:begin
                 trigger_level_in <= (up_down&&(trigger_level_in<12'd4068))? (trigger_level_in+40):
-                                    (up_down&&(trigger_level_in>12'd48))? (trigger_level_in-40):12'd2048;
+                                    ((~up_down)&&(trigger_level_in>12'd48))? (trigger_level_in-40):12'd2048;
                 send_data <= (up_down)?{"triggerlevel up",16'h0d0a}:{"triggerlevel down",16'h0d0a};send_start <= 1'b1; 
                 receive_data <= 0; end //´¥·¢µçÆ½µ÷Õû
 

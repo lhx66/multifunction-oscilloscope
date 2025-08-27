@@ -5625,3 +5625,2372 @@ Cable index 0:USB Cable II/fffffffffffffffe
 [Debug] [2025-8-21 16:33:22] end to send jtag flash program cmd.
 [Debug] [2025-8-21 16:33:22] Log::Print : COMMAND[Verify Outer Flash] execute successfully, takes 4.1 secs.
 [Info] [2025-8-21 16:33:24] /***************************End Configration***************************/
+[Info] [2025-8-23 16:17:52] /***************************Start Configuration***************************/
+[Info] [2025-8-23 16:17:52] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 16:17:52] Version: 146967
+[Info] [2025-8-23 16:17:53] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 16:17:53] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 16:17:54] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 16:17:54] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 16:17:54] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 16:17:54] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 16:17:54] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 16:17:54] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 16:17:54] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 16:17:56] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 16:17:56] Finish.
+[Info] [2025-8-23 16:17:56] Connect server succeeded
+[Debug] [2025-8-23 16:17:56] Send RPC:1
+[Debug] [2025-8-23 16:17:56] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 16:17:56] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 16:17:56] Send RPC:2
+[Debug] [2025-8-23 16:17:56] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 16:17:56] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 16:17:56] Send RPC:3
+[Debug] [2025-8-23 16:17:56] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 16:17:56] End to send initialize chain cmd.
+[Debug] [2025-8-23 16:17:56] COMMAND[check version information] execute successfully, takes 0.5 secs.
+[Debug] [2025-8-23 16:17:56] Log::Print : COMMAND[check version information] execute successfully, takes 0.5 secs.
+[Debug] [2025-8-23 16:17:57] COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2025-8-23 16:17:57] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 16:17:57] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.1 secs.
+[Debug] [2025-8-23 16:17:58] begin the exec of open cable cmd...
+[Debug] [2025-8-23 16:17:58] Begin to deal with chain from server...
+[Debug] [2025-8-23 16:17:58] Begin to set user chain...
+[Debug] [2025-8-23 16:17:58] End to set user chain.
+[Debug] [2025-8-23 16:17:58] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:58] End to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:58] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 16:17:58] Log::Print : PG2L200H
+[Debug] [2025-8-23 16:17:58] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-23 16:17:59] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 16:17:59] begin to get device info from CFG file...
+[Debug] [2025-8-23 16:17:59] end to get device info from CFG file...
+[Debug] [2025-8-23 16:17:59] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:59] End to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:59] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:59] End to update graphic item and tree item ...
+[Debug] [2025-8-23 16:17:59] End to deal wiht chain from server.
+[Debug] [2025-8-23 16:17:59] end the exec of open cable cmd.
+[Debug] [2025-8-23 16:17:59] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-23 16:17:59] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-23 16:17:59] Begin to send programming cmd...
+[Debug] [2025-8-23 16:17:59] Send RPC:4
+[Debug] [2025-8-23 16:17:59] Begin to send program data.
+[Debug] [2025-8-23 16:17:59] End to send program data.
+[Debug] [2025-8-23 16:17:59] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 16:18:00] The value of Progress is 6
+[Debug] [2025-8-23 16:18:00] The value of Progress is 10
+[Debug] [2025-8-23 16:18:01] The value of Progress is 15
+[Debug] [2025-8-23 16:18:01] The value of Progress is 20
+[Debug] [2025-8-23 16:18:02] The value of Progress is 25
+[Debug] [2025-8-23 16:18:02] The value of Progress is 30
+[Debug] [2025-8-23 16:18:02] The value of Progress is 35
+[Debug] [2025-8-23 16:18:03] The value of Progress is 40
+[Debug] [2025-8-23 16:18:03] The value of Progress is 45
+[Debug] [2025-8-23 16:18:03] The value of Progress is 50
+[Debug] [2025-8-23 16:18:04] The value of Progress is 55
+[Debug] [2025-8-23 16:18:04] The value of Progress is 60
+[Debug] [2025-8-23 16:18:05] The value of Progress is 65
+[Debug] [2025-8-23 16:18:05] The value of Progress is 70
+[Debug] [2025-8-23 16:18:05] The value of Progress is 75
+[Debug] [2025-8-23 16:18:06] The value of Progress is 80
+[Debug] [2025-8-23 16:18:06] The value of Progress is 85
+[Debug] [2025-8-23 16:18:06] The value of Progress is 90
+[Debug] [2025-8-23 16:18:07] The value of Progress is 95
+[Debug] [2025-8-23 16:18:07] The value of Progress is 100
+[Debug] [2025-8-23 16:18:07] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-23 16:18:07] End to send programming cmd.
+[Debug] [2025-8-23 16:18:07] Log::Print : The done bit is 1
+[Debug] [2025-8-23 16:18:07] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-23 16:18:08] /***************************End Configration***************************/
+[Info] [2025-8-23 21:28:02] /***************************Start Configuration***************************/
+[Info] [2025-8-23 21:28:02] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 21:28:02] Version: 146967
+[Info] [2025-8-23 21:28:03] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:28:03] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:28:34] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 21:28:34] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 21:28:34] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 21:28:34] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 21:28:34] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 21:28:34] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 21:28:34] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 21:28:35] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 21:28:35] Finish.
+[Info] [2025-8-23 21:28:35] Connect server succeeded
+[Debug] [2025-8-23 21:28:35] Send RPC:1
+[Debug] [2025-8-23 21:28:35] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 21:28:35] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 21:28:35] Send RPC:2
+[Debug] [2025-8-23 21:28:35] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 21:28:35] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 21:28:35] Send RPC:3
+[Debug] [2025-8-23 21:28:35] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 21:28:35] End to send initialize chain cmd.
+[Debug] [2025-8-23 21:28:35] COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-23 21:28:35] Log::Print : COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-23 21:28:36] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-23 21:28:36] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 21:28:36] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-23 21:28:37] begin the exec of open cable cmd...
+[Debug] [2025-8-23 21:28:37] Begin to deal with chain from server...
+[Debug] [2025-8-23 21:28:37] Begin to set user chain...
+[Debug] [2025-8-23 21:28:37] End to set user chain.
+[Debug] [2025-8-23 21:28:37] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:37] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:37] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 21:28:37] Log::Print : PG2L200H
+[Debug] [2025-8-23 21:28:37] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-23 21:28:38] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 21:28:38] begin to get device info from CFG file...
+[Debug] [2025-8-23 21:28:38] end to get device info from CFG file...
+[Debug] [2025-8-23 21:28:38] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:38] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:38] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:38] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:28:38] End to deal wiht chain from server.
+[Debug] [2025-8-23 21:28:38] end the exec of open cable cmd.
+[Debug] [2025-8-23 21:28:38] COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-23 21:28:38] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-23 21:28:40] Begin to send programming cmd...
+[Debug] [2025-8-23 21:28:40] Send RPC:4
+[Debug] [2025-8-23 21:28:40] Begin to send program data.
+[Debug] [2025-8-23 21:28:40] End to send program data.
+[Debug] [2025-8-23 21:28:40] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 21:28:41] The value of Progress is 6
+[Debug] [2025-8-23 21:28:41] The value of Progress is 10
+[Debug] [2025-8-23 21:28:41] The value of Progress is 15
+[Debug] [2025-8-23 21:28:42] The value of Progress is 20
+[Debug] [2025-8-23 21:28:42] The value of Progress is 25
+[Debug] [2025-8-23 21:28:43] The value of Progress is 30
+[Debug] [2025-8-23 21:28:43] The value of Progress is 35
+[Debug] [2025-8-23 21:28:43] The value of Progress is 40
+[Debug] [2025-8-23 21:28:44] The value of Progress is 45
+[Debug] [2025-8-23 21:28:44] The value of Progress is 50
+[Debug] [2025-8-23 21:28:45] The value of Progress is 55
+[Debug] [2025-8-23 21:28:45] The value of Progress is 60
+[Debug] [2025-8-23 21:28:45] The value of Progress is 65
+[Debug] [2025-8-23 21:28:46] The value of Progress is 70
+[Debug] [2025-8-23 21:28:46] The value of Progress is 75
+[Debug] [2025-8-23 21:28:46] The value of Progress is 80
+[Debug] [2025-8-23 21:28:47] The value of Progress is 85
+[Debug] [2025-8-23 21:28:47] The value of Progress is 90
+[Debug] [2025-8-23 21:28:48] The value of Progress is 95
+[Debug] [2025-8-23 21:28:48] The value of Progress is 100
+[Debug] [2025-8-23 21:28:48] COMMAND[Program] execute successfully, takes 8.0 secs.
+[Debug] [2025-8-23 21:28:48] End to send programming cmd.
+[Debug] [2025-8-23 21:28:48] Log::Print : The done bit is 1
+[Debug] [2025-8-23 21:28:48] Log::Print : COMMAND[Program] execute successfully, takes 8.0 secs.
+[Info] [2025-8-23 21:28:48] /***************************End Configration***************************/
+[Info] [2025-8-23 21:41:47] /***************************Start Configuration***************************/
+[Info] [2025-8-23 21:41:47] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 21:41:47] Version: 146967
+[Info] [2025-8-23 21:41:48] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:41:48] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:41:49] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 21:41:49] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 21:41:49] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 21:41:49] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 21:41:49] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 21:41:49] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 21:41:49] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 21:41:49] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 21:41:49] Finish.
+[Info] [2025-8-23 21:41:49] Connect server succeeded
+[Debug] [2025-8-23 21:41:49] Send RPC:1
+[Debug] [2025-8-23 21:41:49] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 21:41:49] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 21:41:49] Send RPC:2
+[Debug] [2025-8-23 21:41:49] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 21:41:49] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 21:41:49] Send RPC:3
+[Debug] [2025-8-23 21:41:49] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 21:41:49] End to send initialize chain cmd.
+[Debug] [2025-8-23 21:41:49] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-23 21:41:49] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-23 21:41:50] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 21:41:50] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 21:41:50] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 21:41:51] begin the exec of open cable cmd...
+[Debug] [2025-8-23 21:41:51] Begin to deal with chain from server...
+[Debug] [2025-8-23 21:41:51] Begin to set user chain...
+[Debug] [2025-8-23 21:41:51] End to set user chain.
+[Debug] [2025-8-23 21:41:51] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:51] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:51] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 21:41:51] Log::Print : PG2L200H
+[Debug] [2025-8-23 21:41:51] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-23 21:41:52] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 21:41:52] begin to get device info from CFG file...
+[Debug] [2025-8-23 21:41:52] end to get device info from CFG file...
+[Debug] [2025-8-23 21:41:52] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:52] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:52] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:52] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:41:52] End to deal wiht chain from server.
+[Debug] [2025-8-23 21:41:52] end the exec of open cable cmd.
+[Debug] [2025-8-23 21:41:52] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-23 21:41:52] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-23 21:41:53] Begin to send programming cmd...
+[Debug] [2025-8-23 21:41:53] Send RPC:4
+[Debug] [2025-8-23 21:41:53] Begin to send program data.
+[Debug] [2025-8-23 21:41:53] End to send program data.
+[Debug] [2025-8-23 21:41:53] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 21:41:53] The value of Progress is 6
+[Debug] [2025-8-23 21:41:54] The value of Progress is 10
+[Debug] [2025-8-23 21:41:54] The value of Progress is 15
+[Debug] [2025-8-23 21:41:54] The value of Progress is 20
+[Debug] [2025-8-23 21:41:55] The value of Progress is 25
+[Debug] [2025-8-23 21:41:55] The value of Progress is 30
+[Debug] [2025-8-23 21:41:55] The value of Progress is 35
+[Debug] [2025-8-23 21:41:56] The value of Progress is 40
+[Debug] [2025-8-23 21:41:56] The value of Progress is 45
+[Debug] [2025-8-23 21:41:57] The value of Progress is 50
+[Debug] [2025-8-23 21:41:57] The value of Progress is 55
+[Debug] [2025-8-23 21:41:57] The value of Progress is 60
+[Debug] [2025-8-23 21:41:58] The value of Progress is 65
+[Debug] [2025-8-23 21:41:58] The value of Progress is 70
+[Debug] [2025-8-23 21:41:59] The value of Progress is 75
+[Debug] [2025-8-23 21:41:59] The value of Progress is 80
+[Debug] [2025-8-23 21:41:59] The value of Progress is 85
+[Debug] [2025-8-23 21:42:00] The value of Progress is 90
+[Debug] [2025-8-23 21:42:00] The value of Progress is 95
+[Debug] [2025-8-23 21:42:00] The value of Progress is 100
+[Debug] [2025-8-23 21:42:01] COMMAND[Program] execute successfully, takes 8.2 secs.
+[Debug] [2025-8-23 21:42:01] End to send programming cmd.
+[Debug] [2025-8-23 21:42:01] Log::Print : The done bit is 1
+[Debug] [2025-8-23 21:42:01] Log::Print : COMMAND[Program] execute successfully, takes 8.2 secs.
+[Info] [2025-8-23 21:42:01] /***************************End Configration***************************/
+[Info] [2025-8-23 21:56:15] /***************************Start Configuration***************************/
+[Info] [2025-8-23 21:56:15] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 21:56:15] Version: 146967
+[Info] [2025-8-23 21:56:16] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:56:16] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 21:56:17] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 21:56:17] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 21:56:17] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 21:56:17] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 21:56:17] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 21:56:17] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 21:56:17] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 21:56:18] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 21:56:18] Finish.
+[Info] [2025-8-23 21:56:18] Connect server succeeded
+[Debug] [2025-8-23 21:56:18] Send RPC:1
+[Debug] [2025-8-23 21:56:18] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 21:56:18] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 21:56:18] Send RPC:2
+[Debug] [2025-8-23 21:56:18] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 21:56:18] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 21:56:18] Send RPC:3
+[Debug] [2025-8-23 21:56:18] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 21:56:18] End to send initialize chain cmd.
+[Debug] [2025-8-23 21:56:18] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 21:56:18] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 21:56:19] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 21:56:19] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 21:56:19] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 21:56:19] begin the exec of open cable cmd...
+[Debug] [2025-8-23 21:56:19] Begin to deal with chain from server...
+[Debug] [2025-8-23 21:56:19] Begin to set user chain...
+[Debug] [2025-8-23 21:56:19] End to set user chain.
+[Debug] [2025-8-23 21:56:19] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:19] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:19] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 21:56:19] Log::Print : PG2L200H
+[Debug] [2025-8-23 21:56:19] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-23 21:56:20] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 21:56:20] begin to get device info from CFG file...
+[Debug] [2025-8-23 21:56:20] end to get device info from CFG file...
+[Debug] [2025-8-23 21:56:20] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:20] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:20] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:20] End to update graphic item and tree item ...
+[Debug] [2025-8-23 21:56:20] End to deal wiht chain from server.
+[Debug] [2025-8-23 21:56:20] end the exec of open cable cmd.
+[Debug] [2025-8-23 21:56:20] COMMAND[Open config cable] execute successfully, takes 2.1 secs.
+[Debug] [2025-8-23 21:56:20] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.1 secs.
+[Debug] [2025-8-23 21:56:21] Begin to send programming cmd...
+[Debug] [2025-8-23 21:56:21] Send RPC:4
+[Debug] [2025-8-23 21:56:21] Begin to send program data.
+[Debug] [2025-8-23 21:56:21] End to send program data.
+[Debug] [2025-8-23 21:56:21] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 21:56:21] The value of Progress is 6
+[Debug] [2025-8-23 21:56:22] The value of Progress is 10
+[Debug] [2025-8-23 21:56:22] The value of Progress is 15
+[Debug] [2025-8-23 21:56:23] The value of Progress is 20
+[Debug] [2025-8-23 21:56:23] The value of Progress is 25
+[Debug] [2025-8-23 21:56:23] The value of Progress is 30
+[Debug] [2025-8-23 21:56:24] The value of Progress is 35
+[Debug] [2025-8-23 21:56:24] The value of Progress is 40
+[Debug] [2025-8-23 21:56:24] The value of Progress is 45
+[Debug] [2025-8-23 21:56:25] The value of Progress is 50
+[Debug] [2025-8-23 21:56:25] The value of Progress is 55
+[Debug] [2025-8-23 21:56:26] The value of Progress is 60
+[Debug] [2025-8-23 21:56:26] The value of Progress is 65
+[Debug] [2025-8-23 21:56:26] The value of Progress is 70
+[Debug] [2025-8-23 21:56:27] The value of Progress is 75
+[Debug] [2025-8-23 21:56:27] The value of Progress is 80
+[Debug] [2025-8-23 21:56:28] The value of Progress is 85
+[Debug] [2025-8-23 21:56:28] The value of Progress is 90
+[Debug] [2025-8-23 21:56:28] The value of Progress is 95
+[Debug] [2025-8-23 21:56:29] The value of Progress is 100
+[Debug] [2025-8-23 21:56:29] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-23 21:56:29] End to send programming cmd.
+[Debug] [2025-8-23 21:56:29] Log::Print : The done bit is 1
+[Debug] [2025-8-23 21:56:29] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-23 21:56:29] /***************************End Configration***************************/
+[Info] [2025-8-23 22:16:18] /***************************Start Configuration***************************/
+[Info] [2025-8-23 22:16:18] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 22:16:18] Version: 146967
+[Info] [2025-8-23 22:16:19] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:16:19] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:16:20] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 22:16:20] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 22:16:20] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 22:16:20] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 22:16:20] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 22:16:20] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 22:16:20] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 22:16:21] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 22:16:21] Finish.
+[Info] [2025-8-23 22:16:21] Connect server succeeded
+[Debug] [2025-8-23 22:16:21] Send RPC:1
+[Debug] [2025-8-23 22:16:21] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 22:16:21] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 22:16:21] Send RPC:2
+[Debug] [2025-8-23 22:16:21] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 22:16:21] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 22:16:21] Send RPC:3
+[Debug] [2025-8-23 22:16:21] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 22:16:21] End to send initialize chain cmd.
+[Debug] [2025-8-23 22:16:21] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:16:21] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:16:22] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:16:22] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 22:16:22] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:16:22] begin the exec of open cable cmd...
+[Debug] [2025-8-23 22:16:22] Begin to deal with chain from server...
+[Debug] [2025-8-23 22:16:22] Begin to set user chain...
+[Debug] [2025-8-23 22:16:22] End to set user chain.
+[Debug] [2025-8-23 22:16:22] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:22] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:22] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 22:16:22] Log::Print : PG2L200H
+[Debug] [2025-8-23 22:16:22] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-23 22:16:23] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 22:16:23] begin to get device info from CFG file...
+[Debug] [2025-8-23 22:16:23] end to get device info from CFG file...
+[Debug] [2025-8-23 22:16:23] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:23] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:23] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:23] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:16:23] End to deal wiht chain from server.
+[Debug] [2025-8-23 22:16:23] end the exec of open cable cmd.
+[Debug] [2025-8-23 22:16:23] COMMAND[Open config cable] execute successfully, takes 2.0 secs.
+[Debug] [2025-8-23 22:16:23] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.0 secs.
+[Debug] [2025-8-23 22:16:24] Begin to send programming cmd...
+[Debug] [2025-8-23 22:16:24] Send RPC:4
+[Debug] [2025-8-23 22:16:24] Begin to send program data.
+[Debug] [2025-8-23 22:16:24] End to send program data.
+[Debug] [2025-8-23 22:16:24] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 22:16:25] The value of Progress is 6
+[Debug] [2025-8-23 22:16:25] The value of Progress is 10
+[Debug] [2025-8-23 22:16:25] The value of Progress is 15
+[Debug] [2025-8-23 22:16:26] The value of Progress is 20
+[Debug] [2025-8-23 22:16:26] The value of Progress is 25
+[Debug] [2025-8-23 22:16:26] The value of Progress is 30
+[Debug] [2025-8-23 22:16:27] The value of Progress is 35
+[Debug] [2025-8-23 22:16:27] The value of Progress is 40
+[Debug] [2025-8-23 22:16:28] The value of Progress is 45
+[Debug] [2025-8-23 22:16:28] The value of Progress is 50
+[Debug] [2025-8-23 22:16:28] The value of Progress is 55
+[Debug] [2025-8-23 22:16:29] The value of Progress is 60
+[Debug] [2025-8-23 22:16:29] The value of Progress is 65
+[Debug] [2025-8-23 22:16:29] The value of Progress is 70
+[Debug] [2025-8-23 22:16:30] The value of Progress is 75
+[Debug] [2025-8-23 22:16:30] The value of Progress is 80
+[Debug] [2025-8-23 22:16:31] The value of Progress is 85
+[Debug] [2025-8-23 22:16:31] The value of Progress is 90
+[Debug] [2025-8-23 22:16:31] The value of Progress is 95
+[Debug] [2025-8-23 22:16:32] The value of Progress is 100
+[Debug] [2025-8-23 22:16:32] COMMAND[Program] execute successfully, takes 8.2 secs.
+[Debug] [2025-8-23 22:16:32] End to send programming cmd.
+[Debug] [2025-8-23 22:16:32] Log::Print : The done bit is 1
+[Debug] [2025-8-23 22:16:32] Log::Print : COMMAND[Program] execute successfully, takes 8.2 secs.
+[Info] [2025-8-23 22:16:59] /***************************End Configration***************************/
+[Info] [2025-8-23 22:18:37] /***************************Start Configuration***************************/
+[Info] [2025-8-23 22:18:37] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 22:18:37] Version: 146967
+[Info] [2025-8-23 22:18:38] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:18:38] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:18:39] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 22:18:39] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 22:18:39] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 22:18:39] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 22:18:39] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 22:18:39] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 22:18:39] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 22:18:40] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 22:18:40] Finish.
+[Info] [2025-8-23 22:18:40] Connect server succeeded
+[Debug] [2025-8-23 22:18:40] Send RPC:1
+[Debug] [2025-8-23 22:18:40] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 22:18:40] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 22:18:40] Send RPC:2
+[Debug] [2025-8-23 22:18:40] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 22:18:40] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 22:18:40] Send RPC:3
+[Debug] [2025-8-23 22:18:40] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 22:18:40] End to send initialize chain cmd.
+[Debug] [2025-8-23 22:18:40] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:18:40] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:18:41] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:18:41] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 22:18:41] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:18:41] begin the exec of open cable cmd...
+[Debug] [2025-8-23 22:18:41] Begin to deal with chain from server...
+[Debug] [2025-8-23 22:18:41] Begin to set user chain...
+[Debug] [2025-8-23 22:18:41] End to set user chain.
+[Debug] [2025-8-23 22:18:41] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:41] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:41] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 22:18:41] Log::Print : PG2L200H
+[Debug] [2025-8-23 22:18:41] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-23 22:18:42] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 22:18:42] begin to get device info from CFG file...
+[Debug] [2025-8-23 22:18:42] end to get device info from CFG file...
+[Debug] [2025-8-23 22:18:42] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:42] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:42] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:42] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:18:42] End to deal wiht chain from server.
+[Debug] [2025-8-23 22:18:42] end the exec of open cable cmd.
+[Debug] [2025-8-23 22:18:42] COMMAND[Open config cable] execute successfully, takes 2.1 secs.
+[Debug] [2025-8-23 22:18:42] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.1 secs.
+[Debug] [2025-8-23 22:18:43] Begin to send programming cmd...
+[Debug] [2025-8-23 22:18:43] Send RPC:4
+[Debug] [2025-8-23 22:18:43] Begin to send program data.
+[Debug] [2025-8-23 22:18:43] End to send program data.
+[Debug] [2025-8-23 22:18:43] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 22:18:43] The value of Progress is 6
+[Debug] [2025-8-23 22:18:44] The value of Progress is 10
+[Debug] [2025-8-23 22:18:44] The value of Progress is 15
+[Debug] [2025-8-23 22:18:44] The value of Progress is 20
+[Debug] [2025-8-23 22:18:45] The value of Progress is 25
+[Debug] [2025-8-23 22:18:45] The value of Progress is 30
+[Debug] [2025-8-23 22:18:45] The value of Progress is 35
+[Debug] [2025-8-23 22:18:46] The value of Progress is 40
+[Debug] [2025-8-23 22:18:46] The value of Progress is 45
+[Debug] [2025-8-23 22:18:47] The value of Progress is 50
+[Debug] [2025-8-23 22:18:47] The value of Progress is 55
+[Debug] [2025-8-23 22:18:47] The value of Progress is 60
+[Debug] [2025-8-23 22:18:48] The value of Progress is 65
+[Debug] [2025-8-23 22:18:48] The value of Progress is 70
+[Debug] [2025-8-23 22:18:48] The value of Progress is 75
+[Debug] [2025-8-23 22:18:49] The value of Progress is 80
+[Debug] [2025-8-23 22:18:49] The value of Progress is 85
+[Debug] [2025-8-23 22:18:50] The value of Progress is 90
+[Debug] [2025-8-23 22:18:50] The value of Progress is 95
+[Debug] [2025-8-23 22:18:50] The value of Progress is 100
+[Debug] [2025-8-23 22:18:51] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-23 22:18:51] End to send programming cmd.
+[Debug] [2025-8-23 22:18:51] Log::Print : The done bit is 1
+[Debug] [2025-8-23 22:18:51] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-23 22:18:51] /***************************End Configration***************************/
+[Info] [2025-8-23 22:33:54] /***************************Start Configuration***************************/
+[Info] [2025-8-23 22:33:54] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 22:33:54] Version: 146967
+[Info] [2025-8-23 22:33:55] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:33:55] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:33:56] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 22:33:56] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 22:33:56] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 22:33:56] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 22:33:56] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 22:33:56] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 22:33:56] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 22:33:57] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 22:33:57] Finish.
+[Info] [2025-8-23 22:33:57] Connect server succeeded
+[Debug] [2025-8-23 22:33:57] Send RPC:1
+[Debug] [2025-8-23 22:33:57] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 22:33:57] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 22:33:57] Send RPC:2
+[Debug] [2025-8-23 22:33:57] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 22:33:57] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 22:33:57] Send RPC:3
+[Debug] [2025-8-23 22:33:57] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 22:33:57] End to send initialize chain cmd.
+[Debug] [2025-8-23 22:33:57] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:33:57] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:33:58] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:33:58] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 22:33:58] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-23 22:33:58] begin the exec of open cable cmd...
+[Debug] [2025-8-23 22:33:58] Begin to deal with chain from server...
+[Debug] [2025-8-23 22:33:58] Begin to set user chain...
+[Debug] [2025-8-23 22:33:58] End to set user chain.
+[Debug] [2025-8-23 22:33:58] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:58] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:58] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 22:33:58] Log::Print : PG2L200H
+[Debug] [2025-8-23 22:33:58] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-23 22:33:59] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 22:33:59] begin to get device info from CFG file...
+[Debug] [2025-8-23 22:33:59] end to get device info from CFG file...
+[Debug] [2025-8-23 22:33:59] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:59] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:59] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:59] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:33:59] End to deal wiht chain from server.
+[Debug] [2025-8-23 22:33:59] end the exec of open cable cmd.
+[Debug] [2025-8-23 22:33:59] COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-23 22:33:59] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-23 22:34:00] Begin to send programming cmd...
+[Debug] [2025-8-23 22:34:00] Send RPC:4
+[Debug] [2025-8-23 22:34:00] Begin to send program data.
+[Debug] [2025-8-23 22:34:00] End to send program data.
+[Debug] [2025-8-23 22:34:00] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 22:34:01] The value of Progress is 6
+[Debug] [2025-8-23 22:34:01] The value of Progress is 10
+[Debug] [2025-8-23 22:34:01] The value of Progress is 15
+[Debug] [2025-8-23 22:34:02] The value of Progress is 20
+[Debug] [2025-8-23 22:34:02] The value of Progress is 25
+[Debug] [2025-8-23 22:34:03] The value of Progress is 30
+[Debug] [2025-8-23 22:34:03] The value of Progress is 35
+[Debug] [2025-8-23 22:34:03] The value of Progress is 40
+[Debug] [2025-8-23 22:34:04] The value of Progress is 45
+[Debug] [2025-8-23 22:34:04] The value of Progress is 50
+[Debug] [2025-8-23 22:34:04] The value of Progress is 55
+[Debug] [2025-8-23 22:34:05] The value of Progress is 60
+[Debug] [2025-8-23 22:34:05] The value of Progress is 65
+[Debug] [2025-8-23 22:34:06] The value of Progress is 70
+[Debug] [2025-8-23 22:34:06] The value of Progress is 75
+[Debug] [2025-8-23 22:34:06] The value of Progress is 80
+[Debug] [2025-8-23 22:34:07] The value of Progress is 85
+[Debug] [2025-8-23 22:34:07] The value of Progress is 90
+[Debug] [2025-8-23 22:34:08] The value of Progress is 95
+[Debug] [2025-8-23 22:34:08] The value of Progress is 100
+[Debug] [2025-8-23 22:34:08] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-23 22:34:08] End to send programming cmd.
+[Debug] [2025-8-23 22:34:08] Log::Print : The done bit is 1
+[Debug] [2025-8-23 22:34:08] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-23 22:34:09] /***************************End Configration***************************/
+[Info] [2025-8-23 22:42:52] /***************************Start Configuration***************************/
+[Info] [2025-8-23 22:42:52] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-23 22:42:52] Version: 146967
+[Info] [2025-8-23 22:42:53] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:42:53] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-23 22:42:54] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-23 22:42:54] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-23 22:42:54] Client Local Address:192.168.59.1
+[Debug] [2025-8-23 22:42:54] Client Local Address:192.168.11.1
+[Debug] [2025-8-23 22:42:54] Client Local Address:113.54.213.56
+[Debug] [2025-8-23 22:42:54] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-23 22:42:54] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-23 22:42:55] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-23 22:42:55] Finish.
+[Info] [2025-8-23 22:42:55] Connect server succeeded
+[Debug] [2025-8-23 22:42:55] Send RPC:1
+[Debug] [2025-8-23 22:42:55] Send cmd [check version information:40004] OK
+[Debug] [2025-8-23 22:42:55] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-23 22:42:55] Send RPC:2
+[Debug] [2025-8-23 22:42:55] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-23 22:42:55] Begin to send initialize chain cmd...
+[Debug] [2025-8-23 22:42:55] Send RPC:3
+[Debug] [2025-8-23 22:42:55] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-23 22:42:55] End to send initialize chain cmd.
+[Debug] [2025-8-23 22:42:55] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:42:55] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-23 22:42:56] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-23 22:42:56] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-23 22:42:56] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-23 22:42:56] begin the exec of open cable cmd...
+[Debug] [2025-8-23 22:42:56] Begin to deal with chain from server...
+[Debug] [2025-8-23 22:42:56] Begin to set user chain...
+[Debug] [2025-8-23 22:42:56] End to set user chain.
+[Debug] [2025-8-23 22:42:56] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:42:56] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:42:56] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-23 22:42:56] Log::Print : PG2L200H
+[Debug] [2025-8-23 22:42:56] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-23 22:43:01] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-23 22:43:01] begin to get device info from CFG file...
+[Debug] [2025-8-23 22:43:01] end to get device info from CFG file...
+[Debug] [2025-8-23 22:43:01] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:43:01] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:43:01] Begin to update graphic item and tree item ...
+[Debug] [2025-8-23 22:43:01] End to update graphic item and tree item ...
+[Debug] [2025-8-23 22:43:01] End to deal wiht chain from server.
+[Debug] [2025-8-23 22:43:01] end the exec of open cable cmd.
+[Debug] [2025-8-23 22:43:01] COMMAND[Open config cable] execute successfully, takes 5.7 secs.
+[Debug] [2025-8-23 22:43:01] Log::Print : COMMAND[Open config cable] execute successfully, takes 5.7 secs.
+[Debug] [2025-8-23 22:43:02] Begin to send programming cmd...
+[Debug] [2025-8-23 22:43:02] Send RPC:4
+[Debug] [2025-8-23 22:43:02] Begin to send program data.
+[Debug] [2025-8-23 22:43:02] End to send program data.
+[Debug] [2025-8-23 22:43:02] Send cmd [Program:20002] OK
+[Debug] [2025-8-23 22:43:03] The value of Progress is 6
+[Debug] [2025-8-23 22:43:03] The value of Progress is 10
+[Debug] [2025-8-23 22:43:03] The value of Progress is 15
+[Debug] [2025-8-23 22:43:04] The value of Progress is 20
+[Debug] [2025-8-23 22:43:04] The value of Progress is 25
+[Debug] [2025-8-23 22:43:04] The value of Progress is 30
+[Debug] [2025-8-23 22:43:05] The value of Progress is 35
+[Debug] [2025-8-23 22:43:05] The value of Progress is 40
+[Debug] [2025-8-23 22:43:06] The value of Progress is 45
+[Debug] [2025-8-23 22:43:06] The value of Progress is 50
+[Debug] [2025-8-23 22:43:06] The value of Progress is 55
+[Debug] [2025-8-23 22:43:07] The value of Progress is 60
+[Debug] [2025-8-23 22:43:07] The value of Progress is 65
+[Debug] [2025-8-23 22:43:07] The value of Progress is 70
+[Debug] [2025-8-23 22:43:08] The value of Progress is 75
+[Debug] [2025-8-23 22:43:08] The value of Progress is 80
+[Debug] [2025-8-23 22:43:09] The value of Progress is 85
+[Debug] [2025-8-23 22:43:09] The value of Progress is 90
+[Debug] [2025-8-23 22:43:09] The value of Progress is 95
+[Debug] [2025-8-23 22:43:10] The value of Progress is 100
+[Debug] [2025-8-23 22:43:10] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-23 22:43:10] End to send programming cmd.
+[Debug] [2025-8-23 22:43:10] Log::Print : The done bit is 1
+[Debug] [2025-8-23 22:43:10] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-23 22:43:11] /***************************End Configration***************************/
+[Info] [2025-8-25 15:53:31] /***************************Start Configuration***************************/
+[Info] [2025-8-25 15:53:31] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 15:53:31] Version: 146967
+[Info] [2025-8-25 15:53:32] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 15:53:32] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 15:53:34] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 15:53:34] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 15:53:34] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 15:53:34] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 15:53:34] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 15:53:34] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 15:53:34] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 15:53:35] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 15:53:35] Finish.
+[Info] [2025-8-25 15:53:35] Connect server succeeded
+[Debug] [2025-8-25 15:53:35] Send RPC:1
+[Debug] [2025-8-25 15:53:35] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 15:53:35] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 15:53:36] Send RPC:2
+[Debug] [2025-8-25 15:53:36] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 15:53:36] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 15:53:36] Send RPC:3
+[Debug] [2025-8-25 15:53:36] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 15:53:36] End to send initialize chain cmd.
+[Debug] [2025-8-25 15:53:36] COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-25 15:53:36] Log::Print : COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-25 15:53:37] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 15:53:37] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 15:53:37] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 15:53:37] begin the exec of open cable cmd...
+[Debug] [2025-8-25 15:53:37] Begin to deal with chain from server...
+[Debug] [2025-8-25 15:53:37] Begin to set user chain...
+[Debug] [2025-8-25 15:53:37] End to set user chain.
+[Debug] [2025-8-25 15:53:37] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:37] End to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:37] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 15:53:37] Log::Print : PG2L200H
+[Debug] [2025-8-25 15:53:37] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-25 15:53:38] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 15:53:38] begin to get device info from CFG file...
+[Debug] [2025-8-25 15:53:38] end to get device info from CFG file...
+[Debug] [2025-8-25 15:53:38] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:38] End to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:38] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:38] End to update graphic item and tree item ...
+[Debug] [2025-8-25 15:53:38] End to deal wiht chain from server.
+[Debug] [2025-8-25 15:53:38] end the exec of open cable cmd.
+[Debug] [2025-8-25 15:53:38] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 15:53:38] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 15:53:39] Begin to send programming cmd...
+[Debug] [2025-8-25 15:53:39] Send RPC:4
+[Debug] [2025-8-25 15:53:39] Begin to send program data.
+[Debug] [2025-8-25 15:53:39] End to send program data.
+[Debug] [2025-8-25 15:53:39] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 15:53:39] The value of Progress is 6
+[Debug] [2025-8-25 15:53:40] The value of Progress is 10
+[Debug] [2025-8-25 15:53:40] The value of Progress is 15
+[Debug] [2025-8-25 15:53:41] The value of Progress is 20
+[Debug] [2025-8-25 15:53:41] The value of Progress is 25
+[Debug] [2025-8-25 15:53:41] The value of Progress is 30
+[Debug] [2025-8-25 15:53:42] The value of Progress is 35
+[Debug] [2025-8-25 15:53:42] The value of Progress is 40
+[Debug] [2025-8-25 15:53:42] The value of Progress is 45
+[Debug] [2025-8-25 15:53:43] The value of Progress is 50
+[Debug] [2025-8-25 15:53:43] The value of Progress is 55
+[Debug] [2025-8-25 15:53:44] The value of Progress is 60
+[Debug] [2025-8-25 15:53:44] The value of Progress is 65
+[Debug] [2025-8-25 15:53:44] The value of Progress is 70
+[Debug] [2025-8-25 15:53:45] The value of Progress is 75
+[Debug] [2025-8-25 15:53:45] The value of Progress is 80
+[Debug] [2025-8-25 15:53:45] The value of Progress is 85
+[Debug] [2025-8-25 15:53:46] The value of Progress is 90
+[Debug] [2025-8-25 15:53:46] The value of Progress is 95
+[Debug] [2025-8-25 15:53:47] The value of Progress is 100
+[Debug] [2025-8-25 15:53:47] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 15:53:47] End to send programming cmd.
+[Debug] [2025-8-25 15:53:47] Log::Print : The done bit is 1
+[Debug] [2025-8-25 15:53:47] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 15:53:47] /***************************End Configration***************************/
+[Info] [2025-8-25 16:05:01] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:05:01] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:05:01] Version: 146967
+[Info] [2025-8-25 16:05:02] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:05:02] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:05:04] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:05:04] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:05:04] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:05:04] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:05:04] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:05:04] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:05:04] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:05:04] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:05:04] Finish.
+[Info] [2025-8-25 16:05:04] Connect server succeeded
+[Debug] [2025-8-25 16:05:04] Send RPC:1
+[Debug] [2025-8-25 16:05:04] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:05:04] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:05:05] Send RPC:2
+[Debug] [2025-8-25 16:05:05] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:05:05] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:05:05] Send RPC:3
+[Debug] [2025-8-25 16:05:05] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:05:05] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:05:05] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:05:05] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:05:05] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:05:05] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:05:05] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:05:06] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:05:06] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:05:06] Begin to set user chain...
+[Debug] [2025-8-25 16:05:06] End to set user chain.
+[Debug] [2025-8-25 16:05:06] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:06] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:06] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:05:06] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:05:06] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 16:05:07] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:05:07] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:05:07] end to get device info from CFG file...
+[Debug] [2025-8-25 16:05:07] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:07] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:07] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:07] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:05:07] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:05:07] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:05:07] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:05:07] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:05:08] Begin to send programming cmd...
+[Debug] [2025-8-25 16:05:08] Send RPC:4
+[Debug] [2025-8-25 16:05:08] Begin to send program data.
+[Debug] [2025-8-25 16:05:08] End to send program data.
+[Debug] [2025-8-25 16:05:08] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:05:08] The value of Progress is 6
+[Debug] [2025-8-25 16:05:09] The value of Progress is 10
+[Debug] [2025-8-25 16:05:09] The value of Progress is 15
+[Debug] [2025-8-25 16:05:09] The value of Progress is 20
+[Debug] [2025-8-25 16:05:10] The value of Progress is 25
+[Debug] [2025-8-25 16:05:10] The value of Progress is 30
+[Debug] [2025-8-25 16:05:11] The value of Progress is 35
+[Debug] [2025-8-25 16:05:11] The value of Progress is 40
+[Debug] [2025-8-25 16:05:11] The value of Progress is 45
+[Debug] [2025-8-25 16:05:12] The value of Progress is 50
+[Debug] [2025-8-25 16:05:12] The value of Progress is 55
+[Debug] [2025-8-25 16:05:12] The value of Progress is 60
+[Debug] [2025-8-25 16:05:13] The value of Progress is 65
+[Debug] [2025-8-25 16:05:13] The value of Progress is 70
+[Debug] [2025-8-25 16:05:14] The value of Progress is 75
+[Debug] [2025-8-25 16:05:14] The value of Progress is 80
+[Debug] [2025-8-25 16:05:14] The value of Progress is 85
+[Debug] [2025-8-25 16:05:15] The value of Progress is 90
+[Debug] [2025-8-25 16:05:15] The value of Progress is 95
+[Debug] [2025-8-25 16:05:16] The value of Progress is 100
+[Debug] [2025-8-25 16:05:16] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:05:16] End to send programming cmd.
+[Debug] [2025-8-25 16:05:16] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:05:16] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:05:16] /***************************End Configration***************************/
+[Info] [2025-8-25 16:21:00] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:21:00] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:21:00] Version: 146967
+[Info] [2025-8-25 16:21:01] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:21:01] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:21:02] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:21:02] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:21:02] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:21:02] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:21:02] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:21:02] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:21:03] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:21:03] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:21:03] Finish.
+[Info] [2025-8-25 16:21:03] Connect server succeeded
+[Debug] [2025-8-25 16:21:03] Send RPC:1
+[Debug] [2025-8-25 16:21:03] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:21:03] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:21:03] Send RPC:2
+[Debug] [2025-8-25 16:21:03] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:21:03] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:21:03] Send RPC:3
+[Debug] [2025-8-25 16:21:03] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:21:03] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:21:03] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:21:03] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:21:04] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:21:04] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:21:04] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:21:04] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:21:04] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:21:04] Begin to set user chain...
+[Debug] [2025-8-25 16:21:04] End to set user chain.
+[Debug] [2025-8-25 16:21:04] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:04] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:04] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:21:04] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:21:04] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-25 16:21:05] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:21:05] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:21:05] end to get device info from CFG file...
+[Debug] [2025-8-25 16:21:06] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:06] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:06] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:06] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:21:06] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:21:06] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:21:06] COMMAND[Open config cable] execute successfully, takes 2.5 secs.
+[Debug] [2025-8-25 16:21:06] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.5 secs.
+[Debug] [2025-8-25 16:21:06] Begin to send programming cmd...
+[Debug] [2025-8-25 16:21:06] Send RPC:4
+[Debug] [2025-8-25 16:21:06] Begin to send program data.
+[Debug] [2025-8-25 16:21:06] End to send program data.
+[Debug] [2025-8-25 16:21:06] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:21:07] The value of Progress is 6
+[Debug] [2025-8-25 16:21:07] The value of Progress is 10
+[Debug] [2025-8-25 16:21:08] The value of Progress is 15
+[Debug] [2025-8-25 16:21:08] The value of Progress is 20
+[Debug] [2025-8-25 16:21:08] The value of Progress is 25
+[Debug] [2025-8-25 16:21:09] The value of Progress is 30
+[Debug] [2025-8-25 16:21:09] The value of Progress is 35
+[Debug] [2025-8-25 16:21:10] The value of Progress is 40
+[Debug] [2025-8-25 16:21:10] The value of Progress is 45
+[Debug] [2025-8-25 16:21:10] The value of Progress is 50
+[Debug] [2025-8-25 16:21:11] The value of Progress is 55
+[Debug] [2025-8-25 16:21:11] The value of Progress is 60
+[Debug] [2025-8-25 16:21:11] The value of Progress is 65
+[Debug] [2025-8-25 16:21:12] The value of Progress is 70
+[Debug] [2025-8-25 16:21:12] The value of Progress is 75
+[Debug] [2025-8-25 16:21:13] The value of Progress is 80
+[Debug] [2025-8-25 16:21:13] The value of Progress is 85
+[Debug] [2025-8-25 16:21:13] The value of Progress is 90
+[Debug] [2025-8-25 16:21:14] The value of Progress is 95
+[Debug] [2025-8-25 16:21:14] The value of Progress is 100
+[Debug] [2025-8-25 16:21:14] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:21:14] End to send programming cmd.
+[Debug] [2025-8-25 16:21:14] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:21:14] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:21:15] /***************************End Configration***************************/
+[Info] [2025-8-25 16:38:35] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:38:35] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:38:35] Version: 146967
+[Info] [2025-8-25 16:38:36] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:38:36] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:38:38] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:38:38] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:38:38] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:38:38] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:38:38] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:38:38] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:38:38] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:38:38] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:38:38] Finish.
+[Info] [2025-8-25 16:38:38] Connect server succeeded
+[Debug] [2025-8-25 16:38:38] Send RPC:1
+[Debug] [2025-8-25 16:38:38] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:38:38] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:38:38] Send RPC:2
+[Debug] [2025-8-25 16:38:38] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:38:38] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:38:38] Send RPC:3
+[Debug] [2025-8-25 16:38:38] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:38:38] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:38:38] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 16:38:38] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 16:38:39] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:38:39] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:38:39] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:38:40] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:38:40] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:38:40] Begin to set user chain...
+[Debug] [2025-8-25 16:38:40] End to set user chain.
+[Debug] [2025-8-25 16:38:40] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:40] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:40] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:38:40] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:38:40] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 16:38:41] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:38:41] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:38:41] end to get device info from CFG file...
+[Debug] [2025-8-25 16:38:41] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:41] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:41] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:41] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:38:41] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:38:41] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:38:41] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:38:41] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:38:41] Begin to send programming cmd...
+[Debug] [2025-8-25 16:38:41] Send RPC:4
+[Debug] [2025-8-25 16:38:41] Begin to send program data.
+[Debug] [2025-8-25 16:38:41] End to send program data.
+[Debug] [2025-8-25 16:38:41] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:38:42] The value of Progress is 6
+[Debug] [2025-8-25 16:38:42] The value of Progress is 10
+[Debug] [2025-8-25 16:38:43] The value of Progress is 15
+[Debug] [2025-8-25 16:38:43] The value of Progress is 20
+[Debug] [2025-8-25 16:38:44] The value of Progress is 25
+[Debug] [2025-8-25 16:38:44] The value of Progress is 30
+[Debug] [2025-8-25 16:38:44] The value of Progress is 35
+[Debug] [2025-8-25 16:38:45] The value of Progress is 40
+[Debug] [2025-8-25 16:38:45] The value of Progress is 45
+[Debug] [2025-8-25 16:38:45] The value of Progress is 50
+[Debug] [2025-8-25 16:38:46] The value of Progress is 55
+[Debug] [2025-8-25 16:38:46] The value of Progress is 60
+[Debug] [2025-8-25 16:38:47] The value of Progress is 65
+[Debug] [2025-8-25 16:38:47] The value of Progress is 70
+[Debug] [2025-8-25 16:38:47] The value of Progress is 75
+[Debug] [2025-8-25 16:38:48] The value of Progress is 80
+[Debug] [2025-8-25 16:38:48] The value of Progress is 85
+[Debug] [2025-8-25 16:38:49] The value of Progress is 90
+[Debug] [2025-8-25 16:38:49] The value of Progress is 95
+[Debug] [2025-8-25 16:38:49] The value of Progress is 100
+[Debug] [2025-8-25 16:38:50] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:38:50] End to send programming cmd.
+[Debug] [2025-8-25 16:38:50] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:38:50] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:38:50] /***************************End Configration***************************/
+[Info] [2025-8-25 16:45:24] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:45:24] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:45:24] Version: 146967
+[Info] [2025-8-25 16:45:25] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:45:25] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:45:26] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:45:26] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:45:26] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:45:26] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:45:26] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:45:26] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:45:26] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:45:27] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:45:27] Finish.
+[Info] [2025-8-25 16:45:27] Connect server succeeded
+[Debug] [2025-8-25 16:45:27] Send RPC:1
+[Debug] [2025-8-25 16:45:27] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:45:27] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:45:27] Send RPC:2
+[Debug] [2025-8-25 16:45:27] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:45:27] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:45:27] Send RPC:3
+[Debug] [2025-8-25 16:45:27] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:45:27] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:45:27] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:45:27] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:45:28] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 16:45:28] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:45:28] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 16:45:28] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:45:28] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:45:28] Begin to set user chain...
+[Debug] [2025-8-25 16:45:28] End to set user chain.
+[Debug] [2025-8-25 16:45:28] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:28] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:28] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:45:28] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:45:28] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 16:45:29] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:45:29] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:45:29] end to get device info from CFG file...
+[Debug] [2025-8-25 16:45:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:29] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:29] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:45:29] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:45:29] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:45:29] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:45:29] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 16:45:30] Begin to send programming cmd...
+[Debug] [2025-8-25 16:45:30] Send RPC:4
+[Debug] [2025-8-25 16:45:30] Begin to send program data.
+[Debug] [2025-8-25 16:45:30] End to send program data.
+[Debug] [2025-8-25 16:45:30] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:45:31] The value of Progress is 6
+[Debug] [2025-8-25 16:45:31] The value of Progress is 10
+[Debug] [2025-8-25 16:45:32] The value of Progress is 15
+[Debug] [2025-8-25 16:45:32] The value of Progress is 20
+[Debug] [2025-8-25 16:45:32] The value of Progress is 25
+[Debug] [2025-8-25 16:45:33] The value of Progress is 30
+[Debug] [2025-8-25 16:45:33] The value of Progress is 35
+[Debug] [2025-8-25 16:45:34] The value of Progress is 40
+[Debug] [2025-8-25 16:45:34] The value of Progress is 45
+[Debug] [2025-8-25 16:45:34] The value of Progress is 50
+[Debug] [2025-8-25 16:45:35] The value of Progress is 55
+[Debug] [2025-8-25 16:45:35] The value of Progress is 60
+[Debug] [2025-8-25 16:45:35] The value of Progress is 65
+[Debug] [2025-8-25 16:45:36] The value of Progress is 70
+[Debug] [2025-8-25 16:45:36] The value of Progress is 75
+[Debug] [2025-8-25 16:45:37] The value of Progress is 80
+[Debug] [2025-8-25 16:45:37] The value of Progress is 85
+[Debug] [2025-8-25 16:45:37] The value of Progress is 90
+[Debug] [2025-8-25 16:45:38] The value of Progress is 95
+[Debug] [2025-8-25 16:45:38] The value of Progress is 100
+[Debug] [2025-8-25 16:45:38] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:45:38] End to send programming cmd.
+[Debug] [2025-8-25 16:45:38] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:45:38] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:46:03] /***************************End Configration***************************/
+[Info] [2025-8-25 16:50:28] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:50:28] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:50:28] Version: 146967
+[Info] [2025-8-25 16:50:29] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:50:29] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:50:31] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:50:31] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:50:31] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:50:31] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:50:31] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:50:31] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:50:31] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:50:32] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:50:32] Finish.
+[Info] [2025-8-25 16:50:32] Connect server succeeded
+[Debug] [2025-8-25 16:50:32] Send RPC:1
+[Debug] [2025-8-25 16:50:32] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:50:32] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:50:32] Send RPC:2
+[Debug] [2025-8-25 16:50:32] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:50:32] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:50:32] Send RPC:3
+[Debug] [2025-8-25 16:50:32] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:50:32] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:50:32] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2025-8-25 16:50:32] Log::Print : COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2025-8-25 16:50:33] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:50:33] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:50:33] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:50:33] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:50:33] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:50:33] Begin to set user chain...
+[Debug] [2025-8-25 16:50:33] End to set user chain.
+[Debug] [2025-8-25 16:50:33] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:33] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:33] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:50:33] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:50:33] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 16:50:34] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:50:34] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:50:34] end to get device info from CFG file...
+[Debug] [2025-8-25 16:50:34] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:34] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:34] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:34] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:50:34] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:50:34] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:50:34] COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-25 16:50:34] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-25 16:50:35] Begin to send programming cmd...
+[Debug] [2025-8-25 16:50:35] Send RPC:4
+[Debug] [2025-8-25 16:50:35] Begin to send program data.
+[Debug] [2025-8-25 16:50:35] End to send program data.
+[Debug] [2025-8-25 16:50:35] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:50:36] The value of Progress is 6
+[Debug] [2025-8-25 16:50:36] The value of Progress is 10
+[Debug] [2025-8-25 16:50:36] The value of Progress is 15
+[Debug] [2025-8-25 16:50:37] The value of Progress is 20
+[Debug] [2025-8-25 16:50:37] The value of Progress is 25
+[Debug] [2025-8-25 16:50:37] The value of Progress is 30
+[Debug] [2025-8-25 16:50:38] The value of Progress is 35
+[Debug] [2025-8-25 16:50:38] The value of Progress is 40
+[Debug] [2025-8-25 16:50:39] The value of Progress is 45
+[Debug] [2025-8-25 16:50:39] The value of Progress is 50
+[Debug] [2025-8-25 16:50:39] The value of Progress is 55
+[Debug] [2025-8-25 16:50:40] The value of Progress is 60
+[Debug] [2025-8-25 16:50:40] The value of Progress is 65
+[Debug] [2025-8-25 16:50:40] The value of Progress is 70
+[Debug] [2025-8-25 16:50:41] The value of Progress is 75
+[Debug] [2025-8-25 16:50:41] The value of Progress is 80
+[Debug] [2025-8-25 16:50:42] The value of Progress is 85
+[Debug] [2025-8-25 16:50:42] The value of Progress is 90
+[Debug] [2025-8-25 16:50:42] The value of Progress is 95
+[Debug] [2025-8-25 16:50:43] The value of Progress is 100
+[Debug] [2025-8-25 16:50:43] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:50:43] End to send programming cmd.
+[Debug] [2025-8-25 16:50:43] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:50:43] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:51:14] /***************************End Configration***************************/
+[Info] [2025-8-25 16:56:22] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:56:22] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:56:22] Version: 146967
+[Info] [2025-8-25 16:56:23] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:56:23] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:56:24] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:56:24] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:56:24] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:56:24] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:56:24] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:56:24] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:56:24] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:56:25] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:56:25] Finish.
+[Info] [2025-8-25 16:56:25] Connect server succeeded
+[Debug] [2025-8-25 16:56:25] Send RPC:1
+[Debug] [2025-8-25 16:56:25] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:56:25] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:56:25] Send RPC:2
+[Debug] [2025-8-25 16:56:25] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:56:25] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:56:25] Send RPC:3
+[Debug] [2025-8-25 16:56:25] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:56:25] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:56:25] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:56:25] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:56:26] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 16:56:26] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:56:26] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 16:56:26] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:56:26] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:56:26] Begin to set user chain...
+[Debug] [2025-8-25 16:56:26] End to set user chain.
+[Debug] [2025-8-25 16:56:26] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:26] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:26] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:56:26] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:56:26] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 16:56:27] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:56:27] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:56:27] end to get device info from CFG file...
+[Debug] [2025-8-25 16:56:27] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:27] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:27] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:27] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:56:27] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:56:27] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:56:27] COMMAND[Open config cable] execute successfully, takes 2.0 secs.
+[Debug] [2025-8-25 16:56:27] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.0 secs.
+[Debug] [2025-8-25 16:56:28] Begin to send programming cmd...
+[Debug] [2025-8-25 16:56:28] Send RPC:4
+[Debug] [2025-8-25 16:56:28] Begin to send program data.
+[Debug] [2025-8-25 16:56:28] End to send program data.
+[Debug] [2025-8-25 16:56:28] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:56:28] The value of Progress is 6
+[Debug] [2025-8-25 16:56:29] The value of Progress is 10
+[Debug] [2025-8-25 16:56:29] The value of Progress is 15
+[Debug] [2025-8-25 16:56:29] The value of Progress is 20
+[Debug] [2025-8-25 16:56:30] The value of Progress is 25
+[Debug] [2025-8-25 16:56:30] The value of Progress is 30
+[Debug] [2025-8-25 16:56:31] The value of Progress is 35
+[Debug] [2025-8-25 16:56:31] The value of Progress is 40
+[Debug] [2025-8-25 16:56:31] The value of Progress is 45
+[Debug] [2025-8-25 16:56:32] The value of Progress is 50
+[Debug] [2025-8-25 16:56:32] The value of Progress is 55
+[Debug] [2025-8-25 16:56:33] The value of Progress is 60
+[Debug] [2025-8-25 16:56:33] The value of Progress is 65
+[Debug] [2025-8-25 16:56:33] The value of Progress is 70
+[Debug] [2025-8-25 16:56:34] The value of Progress is 75
+[Debug] [2025-8-25 16:56:34] The value of Progress is 80
+[Debug] [2025-8-25 16:56:34] The value of Progress is 85
+[Debug] [2025-8-25 16:56:35] The value of Progress is 90
+[Debug] [2025-8-25 16:56:35] The value of Progress is 95
+[Debug] [2025-8-25 16:56:36] The value of Progress is 100
+[Debug] [2025-8-25 16:56:36] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:56:36] End to send programming cmd.
+[Debug] [2025-8-25 16:56:36] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:56:36] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:56:36] /***************************End Configration***************************/
+[Info] [2025-8-25 16:59:28] /***************************Start Configuration***************************/
+[Info] [2025-8-25 16:59:28] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 16:59:28] Version: 146967
+[Info] [2025-8-25 16:59:29] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:59:29] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 16:59:31] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 16:59:31] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 16:59:31] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 16:59:31] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 16:59:31] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 16:59:31] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 16:59:31] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 16:59:32] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 16:59:32] Finish.
+[Info] [2025-8-25 16:59:32] Connect server succeeded
+[Debug] [2025-8-25 16:59:32] Send RPC:1
+[Debug] [2025-8-25 16:59:32] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 16:59:32] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 16:59:32] Send RPC:2
+[Debug] [2025-8-25 16:59:32] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 16:59:32] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 16:59:32] Send RPC:3
+[Debug] [2025-8-25 16:59:32] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 16:59:32] End to send initialize chain cmd.
+[Debug] [2025-8-25 16:59:32] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:59:32] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 16:59:33] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:59:33] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 16:59:33] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 16:59:33] begin the exec of open cable cmd...
+[Debug] [2025-8-25 16:59:33] Begin to deal with chain from server...
+[Debug] [2025-8-25 16:59:33] Begin to set user chain...
+[Debug] [2025-8-25 16:59:33] End to set user chain.
+[Debug] [2025-8-25 16:59:33] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:33] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:33] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 16:59:33] Log::Print : PG2L200H
+[Debug] [2025-8-25 16:59:33] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-25 16:59:35] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 16:59:35] begin to get device info from CFG file...
+[Debug] [2025-8-25 16:59:35] end to get device info from CFG file...
+[Debug] [2025-8-25 16:59:35] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:35] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:35] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:35] End to update graphic item and tree item ...
+[Debug] [2025-8-25 16:59:35] End to deal wiht chain from server.
+[Debug] [2025-8-25 16:59:35] end the exec of open cable cmd.
+[Debug] [2025-8-25 16:59:35] COMMAND[Open config cable] execute successfully, takes 3.3 secs.
+[Debug] [2025-8-25 16:59:35] Log::Print : COMMAND[Open config cable] execute successfully, takes 3.3 secs.
+[Debug] [2025-8-25 16:59:36] Begin to send programming cmd...
+[Debug] [2025-8-25 16:59:36] Send RPC:4
+[Debug] [2025-8-25 16:59:36] Begin to send program data.
+[Debug] [2025-8-25 16:59:36] End to send program data.
+[Debug] [2025-8-25 16:59:36] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 16:59:37] The value of Progress is 6
+[Debug] [2025-8-25 16:59:37] The value of Progress is 10
+[Debug] [2025-8-25 16:59:38] The value of Progress is 15
+[Debug] [2025-8-25 16:59:38] The value of Progress is 20
+[Debug] [2025-8-25 16:59:38] The value of Progress is 25
+[Debug] [2025-8-25 16:59:39] The value of Progress is 30
+[Debug] [2025-8-25 16:59:39] The value of Progress is 35
+[Debug] [2025-8-25 16:59:40] The value of Progress is 40
+[Debug] [2025-8-25 16:59:40] The value of Progress is 45
+[Debug] [2025-8-25 16:59:40] The value of Progress is 50
+[Debug] [2025-8-25 16:59:41] The value of Progress is 55
+[Debug] [2025-8-25 16:59:41] The value of Progress is 60
+[Debug] [2025-8-25 16:59:41] The value of Progress is 65
+[Debug] [2025-8-25 16:59:42] The value of Progress is 70
+[Debug] [2025-8-25 16:59:42] The value of Progress is 75
+[Debug] [2025-8-25 16:59:43] The value of Progress is 80
+[Debug] [2025-8-25 16:59:43] The value of Progress is 85
+[Debug] [2025-8-25 16:59:43] The value of Progress is 90
+[Debug] [2025-8-25 16:59:44] The value of Progress is 95
+[Debug] [2025-8-25 16:59:44] The value of Progress is 100
+[Debug] [2025-8-25 16:59:44] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 16:59:44] End to send programming cmd.
+[Debug] [2025-8-25 16:59:44] Log::Print : The done bit is 1
+[Debug] [2025-8-25 16:59:44] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 16:59:45] /***************************End Configration***************************/
+[Info] [2025-8-25 17:09:54] /***************************Start Configuration***************************/
+[Info] [2025-8-25 17:09:54] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 17:09:54] Version: 146967
+[Info] [2025-8-25 17:09:55] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:09:55] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:10:00] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 17:10:00] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 17:10:00] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 17:10:00] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 17:10:00] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 17:10:00] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 17:10:00] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 17:10:01] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 17:10:01] Finish.
+[Info] [2025-8-25 17:10:01] Connect server succeeded
+[Debug] [2025-8-25 17:10:01] Send RPC:1
+[Debug] [2025-8-25 17:10:01] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 17:10:01] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 17:10:01] Send RPC:2
+[Debug] [2025-8-25 17:10:01] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 17:10:01] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 17:10:01] Send RPC:3
+[Debug] [2025-8-25 17:10:01] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 17:10:01] End to send initialize chain cmd.
+[Debug] [2025-8-25 17:10:01] COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2025-8-25 17:10:01] Log::Print : COMMAND[check version information] execute successfully, takes 0.2 secs.
+[Debug] [2025-8-25 17:10:02] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 17:10:02] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 17:10:02] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-25 17:10:02] begin the exec of open cable cmd...
+[Debug] [2025-8-25 17:10:02] Begin to deal with chain from server...
+[Debug] [2025-8-25 17:10:02] Begin to set user chain...
+[Debug] [2025-8-25 17:10:02] End to set user chain.
+[Debug] [2025-8-25 17:10:02] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:02] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:02] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 17:10:02] Log::Print : PG2L200H
+[Debug] [2025-8-25 17:10:02] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-25 17:10:03] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 17:10:03] begin to get device info from CFG file...
+[Debug] [2025-8-25 17:10:03] end to get device info from CFG file...
+[Debug] [2025-8-25 17:10:03] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:03] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:03] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:03] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:10:03] End to deal wiht chain from server.
+[Debug] [2025-8-25 17:10:03] end the exec of open cable cmd.
+[Debug] [2025-8-25 17:10:03] COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-25 17:10:03] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.3 secs.
+[Debug] [2025-8-25 17:10:04] Begin to send programming cmd...
+[Debug] [2025-8-25 17:10:04] Send RPC:4
+[Debug] [2025-8-25 17:10:04] Begin to send program data.
+[Debug] [2025-8-25 17:10:04] End to send program data.
+[Debug] [2025-8-25 17:10:04] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:10:05] The value of Progress is 6
+[Debug] [2025-8-25 17:10:05] The value of Progress is 10
+[Debug] [2025-8-25 17:10:05] The value of Progress is 15
+[Debug] [2025-8-25 17:10:06] The value of Progress is 20
+[Debug] [2025-8-25 17:10:06] The value of Progress is 25
+[Debug] [2025-8-25 17:10:06] The value of Progress is 30
+[Debug] [2025-8-25 17:10:07] The value of Progress is 35
+[Debug] [2025-8-25 17:10:07] The value of Progress is 40
+[Debug] [2025-8-25 17:10:08] The value of Progress is 45
+[Debug] [2025-8-25 17:10:08] The value of Progress is 50
+[Debug] [2025-8-25 17:10:08] The value of Progress is 55
+[Debug] [2025-8-25 17:10:09] The value of Progress is 60
+[Debug] [2025-8-25 17:10:09] The value of Progress is 65
+[Debug] [2025-8-25 17:10:10] The value of Progress is 70
+[Debug] [2025-8-25 17:10:10] The value of Progress is 75
+[Debug] [2025-8-25 17:10:10] The value of Progress is 80
+[Debug] [2025-8-25 17:10:11] The value of Progress is 85
+[Debug] [2025-8-25 17:10:11] The value of Progress is 90
+[Debug] [2025-8-25 17:10:11] The value of Progress is 95
+[Debug] [2025-8-25 17:10:12] The value of Progress is 100
+[Debug] [2025-8-25 17:10:12] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:10:12] End to send programming cmd.
+[Debug] [2025-8-25 17:10:12] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:10:12] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 17:10:13] /***************************End Configration***************************/
+[Info] [2025-8-25 17:15:49] /***************************Start Configuration***************************/
+[Info] [2025-8-25 17:15:49] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 17:15:49] Version: 146967
+[Info] [2025-8-25 17:15:50] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:15:50] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:15:51] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 17:15:51] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 17:15:51] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 17:15:51] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 17:15:51] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 17:15:51] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 17:15:51] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 17:15:52] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 17:15:52] Finish.
+[Info] [2025-8-25 17:15:52] Connect server succeeded
+[Debug] [2025-8-25 17:15:52] Send RPC:1
+[Debug] [2025-8-25 17:15:52] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 17:15:52] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 17:15:52] Send RPC:2
+[Debug] [2025-8-25 17:15:52] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 17:15:52] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 17:15:52] Send RPC:3
+[Debug] [2025-8-25 17:15:52] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 17:15:52] End to send initialize chain cmd.
+[Debug] [2025-8-25 17:15:52] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:15:52] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:15:53] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:15:53] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 17:15:53] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:15:54] begin the exec of open cable cmd...
+[Debug] [2025-8-25 17:15:54] Begin to deal with chain from server...
+[Debug] [2025-8-25 17:15:54] Begin to set user chain...
+[Debug] [2025-8-25 17:15:54] End to set user chain.
+[Debug] [2025-8-25 17:15:54] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:54] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:54] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 17:15:54] Log::Print : PG2L200H
+[Debug] [2025-8-25 17:15:54] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-25 17:15:56] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 17:15:56] begin to get device info from CFG file...
+[Debug] [2025-8-25 17:15:56] end to get device info from CFG file...
+[Debug] [2025-8-25 17:15:56] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:56] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:56] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:56] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:15:56] End to deal wiht chain from server.
+[Debug] [2025-8-25 17:15:56] end the exec of open cable cmd.
+[Debug] [2025-8-25 17:15:56] COMMAND[Open config cable] execute successfully, takes 4.3 secs.
+[Debug] [2025-8-25 17:15:56] Log::Print : COMMAND[Open config cable] execute successfully, takes 4.3 secs.
+[Debug] [2025-8-25 17:15:57] Begin to send programming cmd...
+[Debug] [2025-8-25 17:15:57] Send RPC:4
+[Debug] [2025-8-25 17:15:57] Begin to send program data.
+[Debug] [2025-8-25 17:15:57] End to send program data.
+[Debug] [2025-8-25 17:15:57] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:15:58] The value of Progress is 6
+[Debug] [2025-8-25 17:15:58] The value of Progress is 10
+[Debug] [2025-8-25 17:15:58] The value of Progress is 15
+[Debug] [2025-8-25 17:15:59] The value of Progress is 20
+[Debug] [2025-8-25 17:15:59] The value of Progress is 25
+[Debug] [2025-8-25 17:16:00] The value of Progress is 30
+[Debug] [2025-8-25 17:16:00] The value of Progress is 35
+[Debug] [2025-8-25 17:16:00] The value of Progress is 40
+[Debug] [2025-8-25 17:16:01] The value of Progress is 45
+[Debug] [2025-8-25 17:16:01] The value of Progress is 50
+[Debug] [2025-8-25 17:16:01] The value of Progress is 55
+[Debug] [2025-8-25 17:16:02] The value of Progress is 60
+[Debug] [2025-8-25 17:16:02] The value of Progress is 65
+[Debug] [2025-8-25 17:16:03] The value of Progress is 70
+[Debug] [2025-8-25 17:16:03] The value of Progress is 75
+[Debug] [2025-8-25 17:16:03] The value of Progress is 80
+[Debug] [2025-8-25 17:16:04] The value of Progress is 85
+[Debug] [2025-8-25 17:16:04] The value of Progress is 90
+[Debug] [2025-8-25 17:16:05] The value of Progress is 95
+[Debug] [2025-8-25 17:16:05] The value of Progress is 100
+[Debug] [2025-8-25 17:16:05] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:16:05] End to send programming cmd.
+[Debug] [2025-8-25 17:16:05] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:16:05] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 17:16:05] /***************************End Configration***************************/
+[Info] [2025-8-25 17:23:19] /***************************Start Configuration***************************/
+[Info] [2025-8-25 17:23:19] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 17:23:19] Version: 146967
+[Info] [2025-8-25 17:23:20] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:23:20] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:23:21] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 17:23:21] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 17:23:21] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 17:23:21] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 17:23:21] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 17:23:21] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 17:23:21] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 17:23:22] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 17:23:22] Finish.
+[Info] [2025-8-25 17:23:22] Connect server succeeded
+[Debug] [2025-8-25 17:23:22] Send RPC:1
+[Debug] [2025-8-25 17:23:22] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 17:23:22] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 17:23:22] Send RPC:2
+[Debug] [2025-8-25 17:23:22] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 17:23:22] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 17:23:22] Send RPC:3
+[Debug] [2025-8-25 17:23:22] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 17:23:22] End to send initialize chain cmd.
+[Debug] [2025-8-25 17:23:22] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:23:22] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:23:23] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:23:23] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 17:23:23] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:23:23] begin the exec of open cable cmd...
+[Debug] [2025-8-25 17:23:23] Begin to deal with chain from server...
+[Debug] [2025-8-25 17:23:23] Begin to set user chain...
+[Debug] [2025-8-25 17:23:23] End to set user chain.
+[Debug] [2025-8-25 17:23:23] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:23] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:23] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 17:23:23] Log::Print : PG2L200H
+[Debug] [2025-8-25 17:23:23] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 17:23:24] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 17:23:24] begin to get device info from CFG file...
+[Debug] [2025-8-25 17:23:24] end to get device info from CFG file...
+[Debug] [2025-8-25 17:23:24] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:24] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:24] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:24] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:23:24] End to deal wiht chain from server.
+[Debug] [2025-8-25 17:23:24] end the exec of open cable cmd.
+[Debug] [2025-8-25 17:23:24] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 17:23:24] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 17:23:25] Begin to send verify cmd in BS mode...
+[Debug] [2025-8-25 17:23:25] Begin to check mask file.
+[Debug] [2025-8-25 17:23:25] End to check mask file.
+[Debug] [2025-8-25 17:23:25] Send RPC:4
+[Debug] [2025-8-25 17:23:25] Begin to send verify data.
+[Debug] [2025-8-25 17:23:25] End to send verify data.
+[Debug] [2025-8-25 17:23:25] Send cmd [Verify:20004] OK
+[Debug] [2025-8-25 17:23:26] The value of Progress is 6
+[Debug] [2025-8-25 17:23:26] The value of Progress is 10
+[Debug] [2025-8-25 17:23:27] The value of Progress is 15
+[Debug] [2025-8-25 17:23:27] The value of Progress is 20
+[Debug] [2025-8-25 17:23:28] The value of Progress is 25
+[Debug] [2025-8-25 17:23:28] The value of Progress is 30
+[Debug] [2025-8-25 17:23:29] The value of Progress is 35
+[Debug] [2025-8-25 17:23:30] The value of Progress is 40
+[Debug] [2025-8-25 17:23:30] The value of Progress is 45
+[Debug] [2025-8-25 17:23:31] The value of Progress is 50
+[Debug] [2025-8-25 17:23:31] The value of Progress is 55
+[Debug] [2025-8-25 17:23:32] The value of Progress is 60
+[Debug] [2025-8-25 17:23:32] The value of Progress is 65
+[Debug] [2025-8-25 17:23:33] The value of Progress is 70
+[Debug] [2025-8-25 17:23:33] The value of Progress is 75
+[Debug] [2025-8-25 17:23:34] The value of Progress is 80
+[Debug] [2025-8-25 17:23:35] The value of Progress is 85
+[Debug] [2025-8-25 17:23:35] The value of Progress is 90
+[Debug] [2025-8-25 17:23:36] The value of Progress is 95
+[Debug] [2025-8-25 17:23:36] The value of Progress is 100
+[Error] [2025-8-25 17:23:37] fail to exec Verify cmd...
+[Debug] [2025-8-25 17:23:37] End to send verify cmd in BS mode.
+[Error] [2025-8-25 17:23:37] MsgOut: JtagServer-0607: Fail to compare C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit file with readback file.
+[Error] [2025-8-25 17:23:37] MsgOut: There are 506076 bits in Non-DRM region do not match.
+[Error] [2025-8-25 17:23:37] MsgOut: There are 194097 bits in DRM region do not match.
+[Warn] [2025-8-25 17:23:37] MsgOut: Configuration-4003: Configuration execute warning: Maybe the cable frequency is high or file error, decreasing frequency may avoid fail or check file. And check flash mode whether device supports.
+[Error] [2025-8-25 17:23:37] MsgOut: Configuration-0008: The command 'Verify' execute fail.
+[Debug] [2025-8-25 17:23:43] Begin to send programming cmd...
+[Debug] [2025-8-25 17:23:43] Send RPC:5
+[Debug] [2025-8-25 17:23:43] Begin to send program data.
+[Debug] [2025-8-25 17:23:43] End to send program data.
+[Debug] [2025-8-25 17:23:43] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:23:44] The value of Progress is 6
+[Debug] [2025-8-25 17:23:44] The value of Progress is 10
+[Debug] [2025-8-25 17:23:45] The value of Progress is 15
+[Debug] [2025-8-25 17:23:45] The value of Progress is 20
+[Debug] [2025-8-25 17:23:45] The value of Progress is 25
+[Debug] [2025-8-25 17:23:46] The value of Progress is 30
+[Debug] [2025-8-25 17:23:46] The value of Progress is 35
+[Debug] [2025-8-25 17:23:47] The value of Progress is 40
+[Debug] [2025-8-25 17:23:47] The value of Progress is 45
+[Debug] [2025-8-25 17:23:47] The value of Progress is 50
+[Debug] [2025-8-25 17:23:48] The value of Progress is 55
+[Debug] [2025-8-25 17:23:48] The value of Progress is 60
+[Debug] [2025-8-25 17:23:48] The value of Progress is 65
+[Debug] [2025-8-25 17:23:49] The value of Progress is 70
+[Debug] [2025-8-25 17:23:49] The value of Progress is 75
+[Debug] [2025-8-25 17:23:50] The value of Progress is 80
+[Debug] [2025-8-25 17:23:50] The value of Progress is 85
+[Debug] [2025-8-25 17:23:50] The value of Progress is 90
+[Debug] [2025-8-25 17:23:51] The value of Progress is 95
+[Debug] [2025-8-25 17:23:51] The value of Progress is 100
+[Debug] [2025-8-25 17:23:51] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:23:51] End to send programming cmd.
+[Debug] [2025-8-25 17:23:51] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:23:51] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 17:24:00] /***************************End Configration***************************/
+[Info] [2025-8-25 17:32:51] /***************************Start Configuration***************************/
+[Info] [2025-8-25 17:32:51] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 17:32:51] Version: 146967
+[Info] [2025-8-25 17:32:52] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:32:52] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:32:53] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 17:32:53] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 17:32:53] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 17:32:53] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 17:32:53] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 17:32:53] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 17:32:53] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 17:32:54] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 17:32:54] Finish.
+[Info] [2025-8-25 17:32:54] Connect server succeeded
+[Debug] [2025-8-25 17:32:54] Send RPC:1
+[Debug] [2025-8-25 17:32:54] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 17:32:54] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 17:32:54] Send RPC:2
+[Debug] [2025-8-25 17:32:54] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 17:32:54] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 17:32:54] Send RPC:3
+[Debug] [2025-8-25 17:32:54] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 17:32:54] End to send initialize chain cmd.
+[Debug] [2025-8-25 17:32:54] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:32:54] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-25 17:32:55] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:32:55] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 17:32:55] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:32:55] begin the exec of open cable cmd...
+[Debug] [2025-8-25 17:32:55] Begin to deal with chain from server...
+[Debug] [2025-8-25 17:32:55] Begin to set user chain...
+[Debug] [2025-8-25 17:32:55] End to set user chain.
+[Debug] [2025-8-25 17:32:55] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:55] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:55] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 17:32:55] Log::Print : PG2L200H
+[Debug] [2025-8-25 17:32:55] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 17:32:56] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 17:32:56] begin to get device info from CFG file...
+[Debug] [2025-8-25 17:32:56] end to get device info from CFG file...
+[Debug] [2025-8-25 17:32:56] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:56] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:56] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:56] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:32:56] End to deal wiht chain from server.
+[Debug] [2025-8-25 17:32:56] end the exec of open cable cmd.
+[Debug] [2025-8-25 17:32:56] COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-25 17:32:56] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-25 17:32:57] Begin to send programming cmd...
+[Debug] [2025-8-25 17:32:57] Send RPC:4
+[Debug] [2025-8-25 17:32:57] Begin to send program data.
+[Debug] [2025-8-25 17:32:57] End to send program data.
+[Debug] [2025-8-25 17:32:57] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:32:58] The value of Progress is 6
+[Debug] [2025-8-25 17:32:58] The value of Progress is 10
+[Debug] [2025-8-25 17:32:59] The value of Progress is 15
+[Debug] [2025-8-25 17:32:59] The value of Progress is 20
+[Debug] [2025-8-25 17:32:59] The value of Progress is 25
+[Debug] [2025-8-25 17:33:00] The value of Progress is 30
+[Debug] [2025-8-25 17:33:00] The value of Progress is 35
+[Debug] [2025-8-25 17:33:00] The value of Progress is 40
+[Debug] [2025-8-25 17:33:01] The value of Progress is 45
+[Debug] [2025-8-25 17:33:01] The value of Progress is 50
+[Debug] [2025-8-25 17:33:02] The value of Progress is 55
+[Debug] [2025-8-25 17:33:02] The value of Progress is 60
+[Debug] [2025-8-25 17:33:02] The value of Progress is 65
+[Debug] [2025-8-25 17:33:03] The value of Progress is 70
+[Debug] [2025-8-25 17:33:03] The value of Progress is 75
+[Debug] [2025-8-25 17:33:03] The value of Progress is 80
+[Debug] [2025-8-25 17:33:04] The value of Progress is 85
+[Debug] [2025-8-25 17:33:04] The value of Progress is 90
+[Debug] [2025-8-25 17:33:05] The value of Progress is 95
+[Debug] [2025-8-25 17:33:05] The value of Progress is 100
+[Debug] [2025-8-25 17:33:05] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:33:05] End to send programming cmd.
+[Debug] [2025-8-25 17:33:05] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:33:05] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 17:33:06] /***************************End Configration***************************/
+[Info] [2025-8-25 17:36:55] /***************************Start Configuration***************************/
+[Info] [2025-8-25 17:36:55] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 17:36:55] Version: 146967
+[Info] [2025-8-25 17:36:56] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:36:56] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 17:36:57] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 17:36:57] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 17:36:57] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 17:36:57] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 17:36:57] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 17:36:57] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 17:36:57] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 17:36:58] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 17:36:58] Finish.
+[Info] [2025-8-25 17:36:58] Connect server succeeded
+[Debug] [2025-8-25 17:36:58] Send RPC:1
+[Debug] [2025-8-25 17:36:58] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 17:36:58] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 17:36:58] Send RPC:2
+[Debug] [2025-8-25 17:36:58] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 17:36:58] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 17:36:58] Send RPC:3
+[Debug] [2025-8-25 17:36:58] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 17:36:58] End to send initialize chain cmd.
+[Debug] [2025-8-25 17:36:58] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 17:36:58] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 17:36:59] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:36:59] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 17:36:59] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 17:36:59] begin the exec of open cable cmd...
+[Debug] [2025-8-25 17:36:59] Begin to deal with chain from server...
+[Debug] [2025-8-25 17:36:59] Begin to set user chain...
+[Debug] [2025-8-25 17:36:59] End to set user chain.
+[Debug] [2025-8-25 17:36:59] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:36:59] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:36:59] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 17:36:59] Log::Print : PG2L200H
+[Debug] [2025-8-25 17:36:59] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 17:37:00] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 17:37:00] begin to get device info from CFG file...
+[Debug] [2025-8-25 17:37:00] end to get device info from CFG file...
+[Debug] [2025-8-25 17:37:00] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:37:00] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:37:00] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 17:37:00] End to update graphic item and tree item ...
+[Debug] [2025-8-25 17:37:00] End to deal wiht chain from server.
+[Debug] [2025-8-25 17:37:00] end the exec of open cable cmd.
+[Debug] [2025-8-25 17:37:00] COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-25 17:37:00] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-25 17:37:01] Begin to send programming cmd...
+[Debug] [2025-8-25 17:37:01] Send RPC:4
+[Debug] [2025-8-25 17:37:01] Begin to send program data.
+[Debug] [2025-8-25 17:37:01] End to send program data.
+[Debug] [2025-8-25 17:37:01] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:37:02] The value of Progress is 6
+[Debug] [2025-8-25 17:37:02] The value of Progress is 10
+[Debug] [2025-8-25 17:37:03] The value of Progress is 15
+[Debug] [2025-8-25 17:37:03] The value of Progress is 20
+[Debug] [2025-8-25 17:37:04] The value of Progress is 25
+[Debug] [2025-8-25 17:37:04] The value of Progress is 30
+[Debug] [2025-8-25 17:37:04] The value of Progress is 35
+[Debug] [2025-8-25 17:37:05] The value of Progress is 40
+[Debug] [2025-8-25 17:37:05] The value of Progress is 45
+[Debug] [2025-8-25 17:37:05] The value of Progress is 50
+[Debug] [2025-8-25 17:37:06] The value of Progress is 55
+[Debug] [2025-8-25 17:37:06] The value of Progress is 60
+[Debug] [2025-8-25 17:37:07] The value of Progress is 65
+[Debug] [2025-8-25 17:37:07] The value of Progress is 70
+[Debug] [2025-8-25 17:37:07] The value of Progress is 75
+[Debug] [2025-8-25 17:37:08] The value of Progress is 80
+[Debug] [2025-8-25 17:37:08] The value of Progress is 85
+[Debug] [2025-8-25 17:37:08] The value of Progress is 90
+[Debug] [2025-8-25 17:37:09] The value of Progress is 95
+[Debug] [2025-8-25 17:37:09] The value of Progress is 100
+[Debug] [2025-8-25 17:37:09] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:37:09] End to send programming cmd.
+[Debug] [2025-8-25 17:37:09] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:37:09] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:45:21] Begin to send programming cmd...
+[Debug] [2025-8-25 17:45:21] Send RPC:5
+[Debug] [2025-8-25 17:45:21] Begin to send program data.
+[Debug] [2025-8-25 17:45:21] End to send program data.
+[Debug] [2025-8-25 17:45:21] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:45:22] The value of Progress is 6
+[Debug] [2025-8-25 17:45:22] The value of Progress is 10
+[Debug] [2025-8-25 17:45:22] The value of Progress is 15
+[Debug] [2025-8-25 17:45:23] The value of Progress is 20
+[Debug] [2025-8-25 17:45:23] The value of Progress is 25
+[Debug] [2025-8-25 17:45:23] The value of Progress is 30
+[Debug] [2025-8-25 17:45:24] The value of Progress is 35
+[Debug] [2025-8-25 17:45:24] The value of Progress is 40
+[Debug] [2025-8-25 17:45:25] The value of Progress is 45
+[Debug] [2025-8-25 17:45:25] The value of Progress is 50
+[Debug] [2025-8-25 17:45:25] The value of Progress is 55
+[Debug] [2025-8-25 17:45:26] The value of Progress is 60
+[Debug] [2025-8-25 17:45:26] The value of Progress is 65
+[Debug] [2025-8-25 17:45:26] The value of Progress is 70
+[Debug] [2025-8-25 17:45:27] The value of Progress is 75
+[Debug] [2025-8-25 17:45:27] The value of Progress is 80
+[Debug] [2025-8-25 17:45:28] The value of Progress is 85
+[Debug] [2025-8-25 17:45:28] The value of Progress is 90
+[Debug] [2025-8-25 17:45:28] The value of Progress is 95
+[Debug] [2025-8-25 17:45:29] The value of Progress is 100
+[Debug] [2025-8-25 17:45:29] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:45:29] End to send programming cmd.
+[Debug] [2025-8-25 17:45:29] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:45:29] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:54:44] Begin to send programming cmd...
+[Debug] [2025-8-25 17:54:44] Send RPC:6
+[Debug] [2025-8-25 17:54:44] Begin to send program data.
+[Debug] [2025-8-25 17:54:44] End to send program data.
+[Debug] [2025-8-25 17:54:44] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 17:54:45] The value of Progress is 6
+[Debug] [2025-8-25 17:54:45] The value of Progress is 10
+[Debug] [2025-8-25 17:54:45] The value of Progress is 15
+[Debug] [2025-8-25 17:54:46] The value of Progress is 20
+[Debug] [2025-8-25 17:54:46] The value of Progress is 25
+[Debug] [2025-8-25 17:54:47] The value of Progress is 30
+[Debug] [2025-8-25 17:54:47] The value of Progress is 35
+[Debug] [2025-8-25 17:54:47] The value of Progress is 40
+[Debug] [2025-8-25 17:54:48] The value of Progress is 45
+[Debug] [2025-8-25 17:54:48] The value of Progress is 50
+[Debug] [2025-8-25 17:54:48] The value of Progress is 55
+[Debug] [2025-8-25 17:54:49] The value of Progress is 60
+[Debug] [2025-8-25 17:54:49] The value of Progress is 65
+[Debug] [2025-8-25 17:54:50] The value of Progress is 70
+[Debug] [2025-8-25 17:54:50] The value of Progress is 75
+[Debug] [2025-8-25 17:54:50] The value of Progress is 80
+[Debug] [2025-8-25 17:54:51] The value of Progress is 85
+[Debug] [2025-8-25 17:54:51] The value of Progress is 90
+[Debug] [2025-8-25 17:54:52] The value of Progress is 95
+[Debug] [2025-8-25 17:54:52] The value of Progress is 100
+[Debug] [2025-8-25 17:54:52] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 17:54:52] End to send programming cmd.
+[Debug] [2025-8-25 17:54:52] Log::Print : The done bit is 1
+[Debug] [2025-8-25 17:54:52] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 18:01:50] Begin to send programming cmd...
+[Debug] [2025-8-25 18:01:50] Send RPC:7
+[Debug] [2025-8-25 18:01:50] Begin to send program data.
+[Debug] [2025-8-25 18:01:50] End to send program data.
+[Debug] [2025-8-25 18:01:50] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 18:01:51] The value of Progress is 6
+[Debug] [2025-8-25 18:01:51] The value of Progress is 10
+[Debug] [2025-8-25 18:01:51] The value of Progress is 15
+[Debug] [2025-8-25 18:01:52] The value of Progress is 20
+[Debug] [2025-8-25 18:01:52] The value of Progress is 25
+[Debug] [2025-8-25 18:01:53] The value of Progress is 30
+[Debug] [2025-8-25 18:01:53] The value of Progress is 35
+[Debug] [2025-8-25 18:01:53] The value of Progress is 40
+[Debug] [2025-8-25 18:01:54] The value of Progress is 45
+[Debug] [2025-8-25 18:01:54] The value of Progress is 50
+[Debug] [2025-8-25 18:01:55] The value of Progress is 55
+[Debug] [2025-8-25 18:01:55] The value of Progress is 60
+[Debug] [2025-8-25 18:01:55] The value of Progress is 65
+[Debug] [2025-8-25 18:01:56] The value of Progress is 70
+[Debug] [2025-8-25 18:01:56] The value of Progress is 75
+[Debug] [2025-8-25 18:01:56] The value of Progress is 80
+[Debug] [2025-8-25 18:01:57] The value of Progress is 85
+[Debug] [2025-8-25 18:01:57] The value of Progress is 90
+[Debug] [2025-8-25 18:01:58] The value of Progress is 95
+[Debug] [2025-8-25 18:01:58] The value of Progress is 100
+[Debug] [2025-8-25 18:01:58] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 18:01:58] End to send programming cmd.
+[Debug] [2025-8-25 18:01:58] Log::Print : The done bit is 1
+[Debug] [2025-8-25 18:01:58] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 18:12:54] Begin to send programming cmd...
+[Debug] [2025-8-25 18:12:54] Send RPC:8
+[Debug] [2025-8-25 18:12:54] Begin to send program data.
+[Debug] [2025-8-25 18:12:54] End to send program data.
+[Debug] [2025-8-25 18:12:54] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 18:12:55] The value of Progress is 6
+[Debug] [2025-8-25 18:12:55] The value of Progress is 10
+[Debug] [2025-8-25 18:12:56] The value of Progress is 15
+[Debug] [2025-8-25 18:12:56] The value of Progress is 20
+[Debug] [2025-8-25 18:12:56] The value of Progress is 25
+[Debug] [2025-8-25 18:12:57] The value of Progress is 30
+[Debug] [2025-8-25 18:12:57] The value of Progress is 35
+[Debug] [2025-8-25 18:12:58] The value of Progress is 40
+[Debug] [2025-8-25 18:12:58] The value of Progress is 45
+[Debug] [2025-8-25 18:12:58] The value of Progress is 50
+[Debug] [2025-8-25 18:12:59] The value of Progress is 55
+[Debug] [2025-8-25 18:12:59] The value of Progress is 60
+[Debug] [2025-8-25 18:12:59] The value of Progress is 65
+[Debug] [2025-8-25 18:13:00] The value of Progress is 70
+[Debug] [2025-8-25 18:13:00] The value of Progress is 75
+[Debug] [2025-8-25 18:13:01] The value of Progress is 80
+[Debug] [2025-8-25 18:13:01] The value of Progress is 85
+[Debug] [2025-8-25 18:13:01] The value of Progress is 90
+[Debug] [2025-8-25 18:13:02] The value of Progress is 95
+[Debug] [2025-8-25 18:13:02] The value of Progress is 100
+[Debug] [2025-8-25 18:13:02] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 18:13:02] End to send programming cmd.
+[Debug] [2025-8-25 18:13:02] Log::Print : The done bit is 1
+[Debug] [2025-8-25 18:13:02] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 18:13:48] /***************************End Configration***************************/
+[Info] [2025-8-25 18:24:39] /***************************Start Configuration***************************/
+[Info] [2025-8-25 18:24:39] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-25 18:24:39] Version: 146967
+[Info] [2025-8-25 18:24:40] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 18:24:40] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-25 18:29:27] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-25 18:29:27] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-25 18:29:27] Client Local Address:192.168.59.1
+[Debug] [2025-8-25 18:29:27] Client Local Address:192.168.11.1
+[Debug] [2025-8-25 18:29:27] Client Local Address:222.197.174.137
+[Debug] [2025-8-25 18:29:27] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-25 18:29:27] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-25 18:29:27] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-25 18:29:27] Finish.
+[Info] [2025-8-25 18:29:27] Connect server succeeded
+[Debug] [2025-8-25 18:29:27] Send RPC:1
+[Debug] [2025-8-25 18:29:27] Send cmd [check version information:40004] OK
+[Debug] [2025-8-25 18:29:27] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-25 18:29:27] Send RPC:2
+[Debug] [2025-8-25 18:29:27] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-25 18:29:27] Begin to send initialize chain cmd...
+[Debug] [2025-8-25 18:29:27] Send RPC:3
+[Debug] [2025-8-25 18:29:27] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-25 18:29:27] End to send initialize chain cmd.
+[Debug] [2025-8-25 18:29:27] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 18:29:27] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-25 18:29:28] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 18:29:28] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-25 18:29:28] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-25 18:29:28] begin the exec of open cable cmd...
+[Debug] [2025-8-25 18:29:28] Begin to deal with chain from server...
+[Debug] [2025-8-25 18:29:28] Begin to set user chain...
+[Debug] [2025-8-25 18:29:28] End to set user chain.
+[Debug] [2025-8-25 18:29:28] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:28] End to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:28] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-25 18:29:28] Log::Print : PG2L200H
+[Debug] [2025-8-25 18:29:28] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-25 18:29:29] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-25 18:29:29] begin to get device info from CFG file...
+[Debug] [2025-8-25 18:29:29] end to get device info from CFG file...
+[Debug] [2025-8-25 18:29:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:29] End to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:29] End to update graphic item and tree item ...
+[Debug] [2025-8-25 18:29:29] End to deal wiht chain from server.
+[Debug] [2025-8-25 18:29:29] end the exec of open cable cmd.
+[Debug] [2025-8-25 18:29:29] COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 18:29:29] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.2 secs.
+[Debug] [2025-8-25 18:29:31] Begin to send programming cmd...
+[Debug] [2025-8-25 18:29:31] Send RPC:4
+[Debug] [2025-8-25 18:29:31] Begin to send program data.
+[Debug] [2025-8-25 18:29:31] End to send program data.
+[Debug] [2025-8-25 18:29:31] Send cmd [Program:20002] OK
+[Debug] [2025-8-25 18:29:31] The value of Progress is 6
+[Debug] [2025-8-25 18:29:32] The value of Progress is 10
+[Debug] [2025-8-25 18:29:32] The value of Progress is 15
+[Debug] [2025-8-25 18:29:32] The value of Progress is 20
+[Debug] [2025-8-25 18:29:33] The value of Progress is 25
+[Debug] [2025-8-25 18:29:33] The value of Progress is 30
+[Debug] [2025-8-25 18:29:33] The value of Progress is 35
+[Debug] [2025-8-25 18:29:34] The value of Progress is 40
+[Debug] [2025-8-25 18:29:34] The value of Progress is 45
+[Debug] [2025-8-25 18:29:35] The value of Progress is 50
+[Debug] [2025-8-25 18:29:35] The value of Progress is 55
+[Debug] [2025-8-25 18:29:35] The value of Progress is 60
+[Debug] [2025-8-25 18:29:36] The value of Progress is 65
+[Debug] [2025-8-25 18:29:36] The value of Progress is 70
+[Debug] [2025-8-25 18:29:36] The value of Progress is 75
+[Debug] [2025-8-25 18:29:37] The value of Progress is 80
+[Debug] [2025-8-25 18:29:37] The value of Progress is 85
+[Debug] [2025-8-25 18:29:38] The value of Progress is 90
+[Debug] [2025-8-25 18:29:38] The value of Progress is 95
+[Debug] [2025-8-25 18:29:38] The value of Progress is 100
+[Debug] [2025-8-25 18:29:39] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-25 18:29:39] End to send programming cmd.
+[Debug] [2025-8-25 18:29:39] Log::Print : The done bit is 1
+[Debug] [2025-8-25 18:29:39] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-25 18:29:39] /***************************End Configration***************************/
+[Info] [2025-8-27 18:03:22] /***************************Start Configuration***************************/
+[Info] [2025-8-27 18:03:22] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 18:03:22] Version: 146967
+[Info] [2025-8-27 18:03:23] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:03:23] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:03:25] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 18:03:25] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 18:03:25] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 18:03:25] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 18:03:25] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 18:03:25] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 18:03:25] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 18:03:26] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 18:03:26] Finish.
+[Info] [2025-8-27 18:03:26] Connect server succeeded
+[Debug] [2025-8-27 18:03:26] Send RPC:1
+[Debug] [2025-8-27 18:03:26] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 18:03:26] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 18:03:26] Send RPC:2
+[Debug] [2025-8-27 18:03:26] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 18:03:26] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 18:03:26] Send RPC:3
+[Debug] [2025-8-27 18:03:26] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 18:03:26] End to send initialize chain cmd.
+[Debug] [2025-8-27 18:03:26] COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-27 18:03:26] Log::Print : COMMAND[check version information] execute successfully, takes 0.3 secs.
+[Debug] [2025-8-27 18:03:27] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-27 18:03:27] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 18:03:27] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-27 18:03:27] begin the exec of open cable cmd...
+[Debug] [2025-8-27 18:03:27] Begin to deal with chain from server...
+[Debug] [2025-8-27 18:03:27] Begin to set user chain...
+[Debug] [2025-8-27 18:03:27] End to set user chain.
+[Debug] [2025-8-27 18:03:27] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:27] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:27] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-27 18:03:27] Log::Print : PG2L200H
+[Debug] [2025-8-27 18:03:27] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-27 18:03:28] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-27 18:03:28] begin to get device info from CFG file...
+[Debug] [2025-8-27 18:03:28] end to get device info from CFG file...
+[Debug] [2025-8-27 18:03:28] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:28] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:28] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:28] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:03:28] End to deal wiht chain from server.
+[Debug] [2025-8-27 18:03:28] end the exec of open cable cmd.
+[Debug] [2025-8-27 18:03:28] COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 18:03:28] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 18:03:29] Begin to send programming cmd...
+[Debug] [2025-8-27 18:03:29] Send RPC:4
+[Debug] [2025-8-27 18:03:29] Begin to send program data.
+[Debug] [2025-8-27 18:03:29] End to send program data.
+[Debug] [2025-8-27 18:03:29] Send cmd [Program:20002] OK
+[Debug] [2025-8-27 18:03:30] The value of Progress is 6
+[Debug] [2025-8-27 18:03:30] The value of Progress is 10
+[Debug] [2025-8-27 18:03:31] The value of Progress is 15
+[Debug] [2025-8-27 18:03:31] The value of Progress is 20
+[Debug] [2025-8-27 18:03:31] The value of Progress is 25
+[Debug] [2025-8-27 18:03:32] The value of Progress is 30
+[Debug] [2025-8-27 18:03:32] The value of Progress is 35
+[Debug] [2025-8-27 18:03:32] The value of Progress is 40
+[Debug] [2025-8-27 18:03:33] The value of Progress is 45
+[Debug] [2025-8-27 18:03:33] The value of Progress is 50
+[Debug] [2025-8-27 18:03:34] The value of Progress is 55
+[Debug] [2025-8-27 18:03:34] The value of Progress is 60
+[Debug] [2025-8-27 18:03:34] The value of Progress is 65
+[Debug] [2025-8-27 18:03:35] The value of Progress is 70
+[Debug] [2025-8-27 18:03:35] The value of Progress is 75
+[Debug] [2025-8-27 18:03:36] The value of Progress is 80
+[Debug] [2025-8-27 18:03:36] The value of Progress is 85
+[Debug] [2025-8-27 18:03:36] The value of Progress is 90
+[Debug] [2025-8-27 18:03:37] The value of Progress is 95
+[Debug] [2025-8-27 18:03:37] The value of Progress is 100
+[Debug] [2025-8-27 18:03:37] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-27 18:03:37] End to send programming cmd.
+[Debug] [2025-8-27 18:03:37] Log::Print : The done bit is 1
+[Debug] [2025-8-27 18:03:37] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-27 18:03:38] /***************************End Configration***************************/
+[Info] [2025-8-27 18:10:39] /***************************Start Configuration***************************/
+[Info] [2025-8-27 18:10:39] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 18:10:39] Version: 146967
+[Info] [2025-8-27 18:10:40] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:10:40] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:10:43] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 18:10:43] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 18:10:43] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 18:10:43] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 18:10:43] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 18:10:43] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 18:10:43] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 18:10:43] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 18:10:43] Finish.
+[Info] [2025-8-27 18:10:43] Connect server succeeded
+[Debug] [2025-8-27 18:10:43] Send RPC:1
+[Debug] [2025-8-27 18:10:43] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 18:10:43] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 18:10:44] Send RPC:2
+[Debug] [2025-8-27 18:10:44] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 18:10:44] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 18:10:44] Send RPC:3
+[Debug] [2025-8-27 18:10:44] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 18:10:44] End to send initialize chain cmd.
+[Debug] [2025-8-27 18:10:44] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-27 18:10:44] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-27 18:10:45] COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-27 18:10:45] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 18:10:45] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 1.0 secs.
+[Debug] [2025-8-27 18:10:45] begin the exec of open cable cmd...
+[Debug] [2025-8-27 18:10:45] Begin to deal with chain from server...
+[Debug] [2025-8-27 18:10:45] Begin to set user chain...
+[Debug] [2025-8-27 18:10:45] End to set user chain.
+[Debug] [2025-8-27 18:10:45] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:45] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:45] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-27 18:10:45] Log::Print : PG2L200H
+[Debug] [2025-8-27 18:10:45] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-27 18:10:57] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-27 18:10:57] begin to get device info from CFG file...
+[Debug] [2025-8-27 18:10:57] end to get device info from CFG file...
+[Debug] [2025-8-27 18:10:57] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:57] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:57] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:57] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:10:57] End to deal wiht chain from server.
+[Debug] [2025-8-27 18:10:57] end the exec of open cable cmd.
+[Debug] [2025-8-27 18:10:57] COMMAND[Open config cable] execute successfully, takes 13.5 secs.
+[Debug] [2025-8-27 18:10:57] Log::Print : COMMAND[Open config cable] execute successfully, takes 13.5 secs.
+[Debug] [2025-8-27 18:10:58] Begin to send programming cmd...
+[Debug] [2025-8-27 18:10:58] Send RPC:4
+[Debug] [2025-8-27 18:10:58] Begin to send program data.
+[Debug] [2025-8-27 18:10:58] End to send program data.
+[Debug] [2025-8-27 18:10:58] Send cmd [Program:20002] OK
+[Debug] [2025-8-27 18:10:59] The value of Progress is 6
+[Debug] [2025-8-27 18:10:59] The value of Progress is 10
+[Debug] [2025-8-27 18:11:00] The value of Progress is 15
+[Debug] [2025-8-27 18:11:00] The value of Progress is 20
+[Debug] [2025-8-27 18:11:00] The value of Progress is 25
+[Debug] [2025-8-27 18:11:01] The value of Progress is 30
+[Debug] [2025-8-27 18:11:01] The value of Progress is 35
+[Debug] [2025-8-27 18:11:01] The value of Progress is 40
+[Debug] [2025-8-27 18:11:02] The value of Progress is 45
+[Debug] [2025-8-27 18:11:02] The value of Progress is 50
+[Debug] [2025-8-27 18:11:03] The value of Progress is 55
+[Debug] [2025-8-27 18:11:03] The value of Progress is 60
+[Debug] [2025-8-27 18:11:03] The value of Progress is 65
+[Debug] [2025-8-27 18:11:04] The value of Progress is 70
+[Debug] [2025-8-27 18:11:04] The value of Progress is 75
+[Debug] [2025-8-27 18:11:04] The value of Progress is 80
+[Debug] [2025-8-27 18:11:05] The value of Progress is 85
+[Debug] [2025-8-27 18:11:05] The value of Progress is 90
+[Debug] [2025-8-27 18:11:06] The value of Progress is 95
+[Debug] [2025-8-27 18:11:06] The value of Progress is 100
+[Debug] [2025-8-27 18:11:06] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-27 18:11:06] End to send programming cmd.
+[Debug] [2025-8-27 18:11:06] Log::Print : The done bit is 1
+[Debug] [2025-8-27 18:11:06] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-27 18:11:14] /***************************End Configration***************************/
+[Info] [2025-8-27 18:42:23] /***************************Start Configuration***************************/
+[Info] [2025-8-27 18:42:23] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 18:42:23] Version: 146967
+[Info] [2025-8-27 18:42:24] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:42:24] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 18:42:26] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 18:42:26] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 18:42:26] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 18:42:26] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 18:42:26] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 18:42:26] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 18:42:26] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 18:42:26] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 18:42:26] Finish.
+[Info] [2025-8-27 18:42:26] Connect server succeeded
+[Debug] [2025-8-27 18:42:26] Send RPC:1
+[Debug] [2025-8-27 18:42:26] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 18:42:26] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 18:42:26] Send RPC:2
+[Debug] [2025-8-27 18:42:26] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 18:42:26] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 18:42:26] Send RPC:3
+[Debug] [2025-8-27 18:42:26] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 18:42:26] End to send initialize chain cmd.
+[Debug] [2025-8-27 18:42:26] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 18:42:26] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 18:42:27] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 18:42:27] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 18:42:27] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 18:42:28] begin the exec of open cable cmd...
+[Debug] [2025-8-27 18:42:28] Begin to deal with chain from server...
+[Debug] [2025-8-27 18:42:28] Begin to set user chain...
+[Debug] [2025-8-27 18:42:28] End to set user chain.
+[Debug] [2025-8-27 18:42:28] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:28] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:28] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-27 18:42:28] Log::Print : PG2L200H
+[Debug] [2025-8-27 18:42:28] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-27 18:42:29] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-27 18:42:29] begin to get device info from CFG file...
+[Debug] [2025-8-27 18:42:29] end to get device info from CFG file...
+[Debug] [2025-8-27 18:42:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:29] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:29] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:29] End to update graphic item and tree item ...
+[Debug] [2025-8-27 18:42:29] End to deal wiht chain from server.
+[Debug] [2025-8-27 18:42:29] end the exec of open cable cmd.
+[Debug] [2025-8-27 18:42:29] COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 18:42:29] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 18:42:30] Begin to send programming cmd...
+[Debug] [2025-8-27 18:42:30] Send RPC:4
+[Debug] [2025-8-27 18:42:30] Begin to send program data.
+[Debug] [2025-8-27 18:42:30] End to send program data.
+[Debug] [2025-8-27 18:42:30] Send cmd [Program:20002] OK
+[Debug] [2025-8-27 18:42:30] The value of Progress is 6
+[Debug] [2025-8-27 18:42:31] The value of Progress is 10
+[Debug] [2025-8-27 18:42:31] The value of Progress is 15
+[Debug] [2025-8-27 18:42:32] The value of Progress is 20
+[Debug] [2025-8-27 18:42:32] The value of Progress is 25
+[Debug] [2025-8-27 18:42:32] The value of Progress is 30
+[Debug] [2025-8-27 18:42:33] The value of Progress is 35
+[Debug] [2025-8-27 18:42:33] The value of Progress is 40
+[Debug] [2025-8-27 18:42:33] The value of Progress is 45
+[Debug] [2025-8-27 18:42:34] The value of Progress is 50
+[Debug] [2025-8-27 18:42:34] The value of Progress is 55
+[Debug] [2025-8-27 18:42:35] The value of Progress is 60
+[Debug] [2025-8-27 18:42:35] The value of Progress is 65
+[Debug] [2025-8-27 18:42:35] The value of Progress is 70
+[Debug] [2025-8-27 18:42:36] The value of Progress is 75
+[Debug] [2025-8-27 18:42:36] The value of Progress is 80
+[Debug] [2025-8-27 18:42:37] The value of Progress is 85
+[Debug] [2025-8-27 18:42:37] The value of Progress is 90
+[Debug] [2025-8-27 18:42:37] The value of Progress is 95
+[Debug] [2025-8-27 18:42:38] The value of Progress is 100
+[Debug] [2025-8-27 18:42:38] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-27 18:42:38] End to send programming cmd.
+[Debug] [2025-8-27 18:42:38] Log::Print : The done bit is 1
+[Debug] [2025-8-27 18:42:38] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-27 18:42:39] /***************************End Configration***************************/
+[Info] [2025-8-27 20:10:58] /***************************Start Configuration***************************/
+[Info] [2025-8-27 20:10:58] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 20:10:58] Version: 146967
+[Info] [2025-8-27 20:10:59] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:10:59] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:11:01] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 20:11:01] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 20:11:01] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 20:11:01] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 20:11:01] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 20:11:01] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 20:11:01] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 20:11:02] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 20:11:02] Finish.
+[Info] [2025-8-27 20:11:02] Connect server succeeded
+[Debug] [2025-8-27 20:11:02] Send RPC:1
+[Debug] [2025-8-27 20:11:02] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 20:11:02] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 20:11:02] Send RPC:2
+[Debug] [2025-8-27 20:11:02] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 20:11:02] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 20:11:02] Send RPC:3
+[Debug] [2025-8-27 20:11:02] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 20:11:02] End to send initialize chain cmd.
+[Debug] [2025-8-27 20:11:02] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 20:11:02] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 20:11:03] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 20:11:03] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 20:11:03] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Info] [2025-8-27 20:11:06] /***************************End Configration***************************/
+[Info] [2025-8-27 20:11:11] /***************************Start Configuration***************************/
+[Info] [2025-8-27 20:11:11] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 20:11:11] Version: 146967
+[Info] [2025-8-27 20:11:12] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:11:12] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:11:14] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 20:11:14] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 20:11:14] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 20:11:14] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 20:11:14] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 20:11:14] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 20:11:14] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 20:11:14] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 20:11:14] Finish.
+[Info] [2025-8-27 20:11:14] Connect server succeeded
+[Debug] [2025-8-27 20:11:14] Send RPC:1
+[Debug] [2025-8-27 20:11:14] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 20:11:14] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 20:11:14] Send RPC:2
+[Debug] [2025-8-27 20:11:14] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 20:11:14] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 20:11:14] Send RPC:3
+[Debug] [2025-8-27 20:11:14] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 20:11:14] End to send initialize chain cmd.
+[Debug] [2025-8-27 20:11:14] COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 20:11:14] Log::Print : COMMAND[check version information] execute successfully, takes 0.0 secs.
+[Debug] [2025-8-27 20:11:15] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 20:11:15] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 20:11:15] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 20:11:16] begin the exec of open cable cmd...
+[Debug] [2025-8-27 20:11:16] Begin to deal with chain from server...
+[Debug] [2025-8-27 20:11:16] Begin to set user chain...
+[Debug] [2025-8-27 20:11:16] End to set user chain.
+[Debug] [2025-8-27 20:11:16] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:16] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:16] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-27 20:11:16] Log::Print : PG2L200H
+[Debug] [2025-8-27 20:11:16] Log::Print : This device configure situation (done bit): 0
+[Info] [2025-8-27 20:11:17] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-27 20:11:17] begin to get device info from CFG file...
+[Debug] [2025-8-27 20:11:17] end to get device info from CFG file...
+[Debug] [2025-8-27 20:11:17] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:17] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:17] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:17] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:11:17] End to deal wiht chain from server.
+[Debug] [2025-8-27 20:11:17] end the exec of open cable cmd.
+[Debug] [2025-8-27 20:11:17] COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 20:11:17] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.4 secs.
+[Debug] [2025-8-27 20:11:17] Begin to send programming cmd...
+[Debug] [2025-8-27 20:11:17] Send RPC:4
+[Debug] [2025-8-27 20:11:17] Begin to send program data.
+[Debug] [2025-8-27 20:11:17] End to send program data.
+[Debug] [2025-8-27 20:11:17] Send cmd [Program:20002] OK
+[Debug] [2025-8-27 20:11:18] The value of Progress is 6
+[Debug] [2025-8-27 20:11:18] The value of Progress is 10
+[Debug] [2025-8-27 20:11:19] The value of Progress is 15
+[Debug] [2025-8-27 20:11:19] The value of Progress is 20
+[Debug] [2025-8-27 20:11:20] The value of Progress is 25
+[Debug] [2025-8-27 20:11:20] The value of Progress is 30
+[Debug] [2025-8-27 20:11:20] The value of Progress is 35
+[Debug] [2025-8-27 20:11:21] The value of Progress is 40
+[Debug] [2025-8-27 20:11:21] The value of Progress is 45
+[Debug] [2025-8-27 20:11:22] The value of Progress is 50
+[Debug] [2025-8-27 20:11:22] The value of Progress is 55
+[Debug] [2025-8-27 20:11:22] The value of Progress is 60
+[Debug] [2025-8-27 20:11:23] The value of Progress is 65
+[Debug] [2025-8-27 20:11:23] The value of Progress is 70
+[Debug] [2025-8-27 20:11:23] The value of Progress is 75
+[Debug] [2025-8-27 20:11:24] The value of Progress is 80
+[Debug] [2025-8-27 20:11:24] The value of Progress is 85
+[Debug] [2025-8-27 20:11:25] The value of Progress is 90
+[Debug] [2025-8-27 20:11:25] The value of Progress is 95
+[Debug] [2025-8-27 20:11:25] The value of Progress is 100
+[Debug] [2025-8-27 20:11:26] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-27 20:11:26] End to send programming cmd.
+[Debug] [2025-8-27 20:11:26] Log::Print : The done bit is 1
+[Debug] [2025-8-27 20:11:26] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-27 20:11:26] /***************************End Configration***************************/
+[Info] [2025-8-27 20:32:02] /***************************Start Configuration***************************/
+[Info] [2025-8-27 20:32:02] Path: E:/pango/PDS_2022.2-SP6.4/bin
+[Info] [2025-8-27 20:32:02] Version: 146967
+[Info] [2025-8-27 20:32:03] Current Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:32:03] PDS Dir Path: C:/Users/lhx/Desktop/lan_osc
+[Info] [2025-8-27 20:32:05] Configuration is not connect with server. connect first then scan chain.
+[Debug] [2025-8-27 20:32:05] Client Local host name:LAPTOP-E3CFACBD
+[Debug] [2025-8-27 20:32:05] Client Local Address:192.168.59.1
+[Debug] [2025-8-27 20:32:05] Client Local Address:192.168.11.1
+[Debug] [2025-8-27 20:32:05] Client Local Address:113.54.202.17
+[Debug] [2025-8-27 20:32:05] Server Address:127.0.0.1, Port:65420
+[Debug] [2025-8-27 20:32:05] Log::Print : Connecting to server[127.0.0.1 : 65420].
+[Info] [2025-8-27 20:32:06] Connect OK, Server: 127.0.0.1  Port: 65420
+[Debug] [2025-8-27 20:32:06] Finish.
+[Info] [2025-8-27 20:32:06] Connect server succeeded
+[Debug] [2025-8-27 20:32:06] Send RPC:1
+[Debug] [2025-8-27 20:32:06] Send cmd [check version information:40004] OK
+[Debug] [2025-8-27 20:32:06] Log::Print : Connect to server[127.0.0.1 : 65420] successfully.
+[Debug] [2025-8-27 20:32:06] Send RPC:2
+[Debug] [2025-8-27 20:32:06] Send cmd [get_cable_paras:40010] OK
+[Debug] [2025-8-27 20:32:06] Begin to send initialize chain cmd...
+[Debug] [2025-8-27 20:32:06] Send RPC:3
+[Debug] [2025-8-27 20:32:06] Send cmd [Open config cable:20001] OK
+[Debug] [2025-8-27 20:32:06] End to send initialize chain cmd.
+[Debug] [2025-8-27 20:32:06] COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-27 20:32:06] Log::Print : COMMAND[check version information] execute successfully, takes 0.1 secs.
+[Debug] [2025-8-27 20:32:07] COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 20:32:07] Log::Print : The cable List : 
+Cable index 0:USB Cable II/fffffffffffffffe 
+
+[Debug] [2025-8-27 20:32:07] Log::Print : COMMAND[get_cable_paras] execute successfully, takes 0.9 secs.
+[Debug] [2025-8-27 20:32:07] begin the exec of open cable cmd...
+[Debug] [2025-8-27 20:32:07] Begin to deal with chain from server...
+[Debug] [2025-8-27 20:32:07] Begin to set user chain...
+[Debug] [2025-8-27 20:32:07] End to set user chain.
+[Debug] [2025-8-27 20:32:07] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:07] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:07] Log::Print : PANGO USB CABLE II cable driver: D2XX DLL
+[Debug] [2025-8-27 20:32:07] Log::Print : PG2L200H
+[Debug] [2025-8-27 20:32:07] Log::Print : This device configure situation (done bit): 1
+[Info] [2025-8-27 20:32:08] set OpenLastPath: C:/Users/lhx/Desktop/lan_osc/generate_bitstream/osc_top.sbit
+[Debug] [2025-8-27 20:32:08] begin to get device info from CFG file...
+[Debug] [2025-8-27 20:32:08] end to get device info from CFG file...
+[Debug] [2025-8-27 20:32:08] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:08] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:08] Begin to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:08] End to update graphic item and tree item ...
+[Debug] [2025-8-27 20:32:08] End to deal wiht chain from server.
+[Debug] [2025-8-27 20:32:08] end the exec of open cable cmd.
+[Debug] [2025-8-27 20:32:08] COMMAND[Open config cable] execute successfully, takes 2.8 secs.
+[Debug] [2025-8-27 20:32:08] Log::Print : COMMAND[Open config cable] execute successfully, takes 2.8 secs.
+[Debug] [2025-8-27 20:32:10] Begin to send programming cmd...
+[Debug] [2025-8-27 20:32:10] Send RPC:4
+[Debug] [2025-8-27 20:32:10] Begin to send program data.
+[Debug] [2025-8-27 20:32:10] End to send program data.
+[Debug] [2025-8-27 20:32:10] Send cmd [Program:20002] OK
+[Debug] [2025-8-27 20:32:11] The value of Progress is 6
+[Debug] [2025-8-27 20:32:11] The value of Progress is 10
+[Debug] [2025-8-27 20:32:12] The value of Progress is 15
+[Debug] [2025-8-27 20:32:12] The value of Progress is 20
+[Debug] [2025-8-27 20:32:12] The value of Progress is 25
+[Debug] [2025-8-27 20:32:13] The value of Progress is 30
+[Debug] [2025-8-27 20:32:13] The value of Progress is 35
+[Debug] [2025-8-27 20:32:14] The value of Progress is 40
+[Debug] [2025-8-27 20:32:14] The value of Progress is 45
+[Debug] [2025-8-27 20:32:14] The value of Progress is 50
+[Debug] [2025-8-27 20:32:15] The value of Progress is 55
+[Debug] [2025-8-27 20:32:15] The value of Progress is 60
+[Debug] [2025-8-27 20:32:15] The value of Progress is 65
+[Debug] [2025-8-27 20:32:16] The value of Progress is 70
+[Debug] [2025-8-27 20:32:16] The value of Progress is 75
+[Debug] [2025-8-27 20:32:17] The value of Progress is 80
+[Debug] [2025-8-27 20:32:17] The value of Progress is 85
+[Debug] [2025-8-27 20:32:17] The value of Progress is 90
+[Debug] [2025-8-27 20:32:18] The value of Progress is 95
+[Debug] [2025-8-27 20:32:18] The value of Progress is 100
+[Debug] [2025-8-27 20:32:18] COMMAND[Program] execute successfully, takes 8.1 secs.
+[Debug] [2025-8-27 20:32:18] End to send programming cmd.
+[Debug] [2025-8-27 20:32:18] Log::Print : The done bit is 1
+[Debug] [2025-8-27 20:32:18] Log::Print : COMMAND[Program] execute successfully, takes 8.1 secs.
+[Info] [2025-8-27 20:32:19] /***************************End Configration***************************/

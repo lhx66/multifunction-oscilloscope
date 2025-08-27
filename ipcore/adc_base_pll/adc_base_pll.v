@@ -38,39 +38,39 @@ module adc_base_pll (
     
     localparam integer STATIC_RATIOM    = 1; //@IPC int 1,128 
     
-    localparam real    STATIC_RATIO0    = 60.0; //@IPC int 1.0000,128.0000 
+    localparam real    STATIC_RATIO0    = 12.0; //@IPC int 1.0000,128.0000 
         
-    localparam integer STATIC_RATIO1    = 120; //@IPC int 1,128 
+    localparam integer STATIC_RATIO1    = 24; //@IPC int 1,128 
     
-    localparam integer STATIC_RATIO2    = 60; //@IPC int 1,128 
+    localparam integer STATIC_RATIO2    = 24; //@IPC int 1,128 
     
-    localparam integer STATIC_RATIO3    = 12; //@IPC int 1,128 
+    localparam integer STATIC_RATIO3    = 24; //@IPC int 1,128 
     
-    localparam integer STATIC_RATIO4    = 12; //@IPC int 1,128 
+    localparam integer STATIC_RATIO4    = 24; //@IPC int 1,128 
     
-    localparam integer STATIC_RATIO5    = 12; //@IPC int 1,128 
+    localparam integer STATIC_RATIO5    = 24; //@IPC int 1,128 
     
-    localparam integer STATIC_RATIO6    = 12; //@IPC int 1,128 
+    localparam integer STATIC_RATIO6    = 24; //@IPC int 1,128 
     
-    localparam real    STATIC_RATIOF    = 12.0; //@IPC int 1.0000,128.0000 
+    localparam real    STATIC_RATIOF    = 24.0; //@IPC int 1.0000,128.0000 
         
     localparam integer STATIC_RATIOPHY  = 27; //@IPC int 1,128 
     
-    localparam integer STATIC_DUTY0     = 60; //@IPC int 2,255
+    localparam integer STATIC_DUTY0     = 12; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY1     = 120; //@IPC int 2,255
+    localparam integer STATIC_DUTY1     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY2     = 60; //@IPC int 2,255
+    localparam integer STATIC_DUTY2     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY3     = 12; //@IPC int 2,255
+    localparam integer STATIC_DUTY3     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY4     = 12; //@IPC int 2,255
+    localparam integer STATIC_DUTY4     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY5     = 12; //@IPC int 2,255
+    localparam integer STATIC_DUTY5     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTY6     = 12; //@IPC int 2,255
+    localparam integer STATIC_DUTY6     = 24; //@IPC int 2,255
     
-    localparam integer STATIC_DUTYF     = 12; //@IPC int 2,255
+    localparam integer STATIC_DUTYF     = 24; //@IPC int 2,255
     
     localparam integer STATIC_DUTYPHY   = 2; //@IPC int 2,255
     
@@ -98,7 +98,7 @@ module adc_base_pll (
     
     localparam integer STATIC_CPHASE1   = 0; //@IPC int 0,127 
     
-    localparam integer STATIC_CPHASE2   = 0; //@IPC int 0,127 
+    localparam integer STATIC_CPHASE2   = 12; //@IPC int 0,127 
     
     localparam integer STATIC_CPHASE3   = 0; //@IPC int 0,127 
     
