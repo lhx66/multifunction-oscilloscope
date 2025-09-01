@@ -31215,9 +31215,9 @@ Total I/O ports = 77 of 400 (19.25%)
         </column_headers>
         <row>
             <data>0h:0m:16s</data>
-            <data>0h:0m:17s</data>
+            <data>0h:0m:16s</data>
             <data>0h:0m:19s</data>
-            <data>526</data>
+            <data>524</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>

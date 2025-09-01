@@ -140,7 +140,7 @@
             <data>0h:0m:4s</data>
             <data>0h:0m:4s</data>
             <data>0h:0m:10s</data>
-            <data>248</data>
+            <data>249</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -148,42 +148,6 @@
     </table>
     <table id="compile_messages" title="Compile Messages" column_number="1">
         <column_headers/>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_cfg_pll/hdmi_cfg_pll.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/FFT_512.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/COLORMAP_PIC_ROM.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/colormap_table_rom.idf' is not the same as the current project.</data>
-        </row>
-        <row>
-            <data message="5">Flow-4058: The device information PG2L200H-6FBB676 of IP 'C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.idf' is not the same as the current project.</data>
-        </row>
         <row>
             <data message="4">Enable Verilog2k features and keywords</data>
         </row>
@@ -9465,7 +9429,7 @@
                 </column_headers>
                 <row>
                     <data>Part</data>
-                    <data>PG2L100H-6FBG676</data>
+                    <data>PG2L200H-6FBB676</data>
                 </row>
                 <row>
                     <data>Top Module</data>

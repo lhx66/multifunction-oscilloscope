@@ -20,6 +20,28 @@
 
 
 
+
+
+
+C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh|
+
+C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh|
+C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/LOGO_ROM_init_param.v|
 
 
@@ -47,6 +69,12 @@ C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORM
 
 
 C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/colormap_table_rom_init_param.v|
+
+
+
+
+
+
 
 
 

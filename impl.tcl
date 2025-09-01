@@ -759,3 +759,44 @@ dev_map
 pnr 
 report_timing 
 gen_bit_stream 
+add_design "C:/Users/lhx/Desktop/lan_osc/source/rgmii_interface.v"
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/eth_txfifo/eth_txfifo.idf
+remove_design -force C:/Users/lhx/Desktop/lan_osc/ipcore/eth_txfifo/eth_txfifo.idf
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/eth_txfifo/eth_txfifo.idf
+remove_design -verilog "C:/Users/lhx/Desktop/lan_osc/source/rgmii_interface.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v"
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.idf
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.idf
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.idf
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_resample.v"
+remove_design -verilog "C:/Users/lhx/Desktop/lan_osc/source/adc_resample.v"
+remove_design -verilog "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v"
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
