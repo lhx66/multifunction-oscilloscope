@@ -4,10 +4,10 @@ module command_control(
 	input                        uart_rx,
 	output                       uart_tx,
 
-    output reg [31:0] sample_div_in,//ÔËĞĞÊ±ÇëÇóµÄÃ¿Í°Ñù±¾Êı ³õÊ¼10
-    output reg [11:0] trigger_level_in,//´¥·¢µçÆ½Ñ¡Ôñ ³õÊ¼2048
-    output reg acq_mode,//0 = ´¥·¢²É¼¯, 1 = ×ÔÓÉ²É¼¯
-    output reg edge_sel,//0 = ÉÏÉıÑØ´¥·¢, 1 = ÏÂ½µÑØ´¥·¢
+    output reg [31:0] sample_div_in,//è¿è¡Œæ—¶è¯·æ±‚çš„æ¯æ¡¶æ ·æœ¬æ•° åˆå§‹10
+    output reg [11:0] trigger_level_in,//è§¦å‘ç”µå¹³é€‰æ‹© åˆå§‹2048
+    output reg acq_mode,//0 = è§¦å‘é‡‡é›†, 1 = è‡ªç”±é‡‡é›†
+    output reg edge_sel,//0 = ä¸Šå‡æ²¿è§¦å‘, 1 = ä¸‹é™æ²¿è§¦å‘
     output reg [1:0] trig_mode,// 00:ch1, 01:ch2, 10:any
     output reg [7:0] gain_offset_change, //{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
     output reg fftspring_on
@@ -91,7 +91,7 @@ begin
 			begin
 				tx_data_valid <= 1'b0;
 			end
-			else if(wait_cnt >= CLK_FRE * 10_00) // ±ÜÃâÉÏÎ»»ú·¢ËÍÃüÁîÌ«¿ì
+			else if(wait_cnt >= CLK_FRE * 10_00) // é¿å…ä¸Šä½æœºå‘é€å‘½ä»¤å¤ªå¿«
 				state <= IDLE;
 		end
 		default:
@@ -136,7 +136,7 @@ uart_tx#
 );
 
 //cmd parse
-wire up_down = (receive_data[23:16]==8'd1)?1'b1:1'b0;//1´ú±íµµÎ»Ôö¼Ó£¬0´ú±íµµÎ»½µµÍ
+wire up_down = (receive_data[23:16]==8'd1)?1'b1:1'b0;//1ä»£è¡¨æ¡£ä½å¢åŠ ï¼Œ0ä»£è¡¨æ¡£ä½é™ä½
 always @ (posedge clk or negedge rst_n) begin
     if (~rst_n) begin
         receive_data <= 0;
@@ -146,13 +146,13 @@ always @ (posedge clk or negedge rst_n) begin
         edge_sel <= 0;
         trig_mode <= 2'b00;
         fftspring_on <= 1'b1;
-        send_data <= {"¸ßËÙÊ¾²¨Æ÷",16'h0d0a};
+        send_data <= {"é«˜é€Ÿç¤ºæ³¢å™¨",16'h0d0a};
         send_start <= 1'b1;
     end  else  begin
         if(rx_data_valid)
             receive_data <= {receive_data[5*8-1:0], rx_data};
         else 
-            case({receive_data[6*8-1:6*8-16], receive_data[15:0]}) //Ã¿´Î·¢ÃüÁî¶¼ÊÇ6×Ö½Ú£¬°üº¬Á½×Ö½ÚÖ¡Í·ºÍÁ½×Ö½ÚÖ¡Î²
+            case({receive_data[6*8-1:6*8-16], receive_data[15:0]}) //æ¯æ¬¡å‘å‘½ä»¤éƒ½æ˜¯6å­—èŠ‚ï¼ŒåŒ…å«ä¸¤å­—èŠ‚å¸§å¤´å’Œä¸¤å­—èŠ‚å¸§å°¾
                 32'hFEFE_0D0A:begin 
                 sample_div_in <= (up_down&&sample_div_in==1)? 5:(up_down&&sample_div_in==5)? 10:
                                  (up_down&&sample_div_in==10)? 50:(up_down&&sample_div_in==50)? 100:
@@ -169,23 +169,22 @@ always @ (posedge clk or negedge rst_n) begin
                                  ((~up_down)&&sample_div_in==500_000)? 100_000:((~up_down)&&sample_div_in==1000_000)? 500_000:
                                  ((~up_down)&&sample_div_in==5_000_000)? 100_000:((~up_down)&&sample_div_in==10_000_000)? 5_000_000:5_000_000;
                 send_data <= (up_down)?{"timebase up",16'h0d0a}:{"timebase down",16'h0d0a};send_start <= 1'b1;                
-                receive_data <= 0; end //Ê±»ùµ÷ÕûÆ÷
+                receive_data <= 0; end //æ—¶åŸºè°ƒæ•´å™¨
 
                 32'hFCFC_0D0A:begin
-                trigger_level_in <= (up_down&&(trigger_level_in<12'd4068))? (trigger_level_in+40):
-                                    ((~up_down)&&(trigger_level_in>12'd48))? (trigger_level_in-40):12'd2048;
+                trigger_level_in <= (up_down)? (trigger_level_in+40):(trigger_level_in-40);
                 send_data <= (up_down)?{"triggerlevel up",16'h0d0a}:{"triggerlevel down",16'h0d0a};send_start <= 1'b1; 
-                receive_data <= 0; end //´¥·¢µçÆ½µ÷Õû
+                receive_data <= 0; end //è§¦å‘ç”µå¹³è°ƒæ•´
 
                 32'hECEC_0D0A:begin
                 acq_mode <= ~acq_mode;
                 send_data <= (acq_mode)?{"trigger mode",16'h0d0a}:{"free mode",16'h0d0a};send_start <= 1'b1; 
-                receive_data <= 0; end //0 = ´¥·¢²É¼¯, 1 = ×ÔÓÉ²É¼¯
+                receive_data <= 0; end //0 = è§¦å‘é‡‡é›†, 1 = è‡ªç”±é‡‡é›†
 
                 32'hEDED_0D0A:begin
                 edge_sel <= ~edge_sel;
                 send_data <= (edge_sel)?{"up trigger",16'h0d0a}:{"down trigger",16'h0d0a};send_start <= 1'b1; 
-                receive_data <= 0; end //0 = ÉÏÉıÑØ´¥·¢, 1 = ÏÂ½µÑØ´¥·¢
+                receive_data <= 0; end //0 = ä¸Šå‡æ²¿è§¦å‘, 1 = ä¸‹é™æ²¿è§¦å‘
 
                 32'hCACA_0D0A:begin
                 trig_mode <= receive_data[17:16];
@@ -200,7 +199,7 @@ always @ (posedge clk or negedge rst_n) begin
                 32'hCBCA_0D0A:begin
                 fftspring_on <= ~fftspring_on;
                 send_data <= (fftspring_on)?{"fftspring off",16'h0d0a}:{"fftspring on",16'h0d0a};send_start <= 1'b1;
-                receive_data <= 0; end//fftÆÙ²¼Í¼¿ª¹Ø
+                receive_data <= 0; end//fftç€‘å¸ƒå›¾å¼€å…³
 
                 default:begin
                 send_start <= 1'b0;  gain_offset_change <= 8'd0;

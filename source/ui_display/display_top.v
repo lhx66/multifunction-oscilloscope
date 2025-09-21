@@ -4,29 +4,29 @@ module  display_top #(
     input        sys_clk,
     input        sys_rst_n,
 
-//ADCµ×²ãÇı¶¯½Ó¿Ú
-    input [ADC_BASE_WIDTH-1:0]  adc_base_data1,//±ØĞëÊÇÎŞ·ûºÅÊı£¬»òÕßÈ«²¿Ìí¼ÓÆ«ÖÃºó·Ç¸º
+//ADCåº•å±‚é©±åŠ¨æ¥å£
+    input [ADC_BASE_WIDTH-1:0]  adc_base_data1,//å¿…é¡»æ˜¯æ— ç¬¦å·æ•°ï¼Œæˆ–è€…å…¨éƒ¨æ·»åŠ åç½®åéè´Ÿâ‰¥0
     input [ADC_BASE_WIDTH-1:0]  adc_base_data2,
     input adc_base_clk,
 
-//´®¿Úµ÷Õû²ÎÊı
-    input [31:0] sample_div_in,//ÔËĞĞÊ±ÇëÇóµÄÃ¿Í°Ñù±¾Êı ³õÊ¼10
-    input [11:0] trigger_level_in,//´¥·¢µçÆ½Ñ¡Ôñ ³õÊ¼2048
-    input acq_mode,//0 = ´¥·¢²É¼¯, 1 = ×ÔÓÉ²É¼¯
-    input edge_sel,//0 = ÉÏÉıÑØ´¥·¢, 1 = ÏÂ½µÑØ´¥·¢
+//ä¸²å£è°ƒæ•´å‚æ•°
+    input [31:0] sample_div_in,//è¿è¡Œæ—¶è¯·æ±‚çš„æ¯æ¡¶æ ·æœ¬æ•° åˆå§‹10
+    input [11:0] trigger_level_in,//è§¦å‘ç”µå¹³é€‰æ‹© åˆå§‹2048
+    input acq_mode,//0 = è§¦å‘é‡‡é›†, 1 = è‡ªç”±é‡‡é›†
+    input edge_sel,//0 = ä¸Šå‡æ²¿è§¦å‘, 1 = ä¸‹é™æ²¿è§¦å‘
     input  [1:0]  trig_mode,       // 00:ch1, 01:ch2, 10:any
     input  fftspring_on,
-    input [1:0]               ch1_gain_change,// 00²»±ä,01Ôö¼Ó,10¼õÉÙ
+    input [1:0]               ch1_gain_change,// 00ä¸å˜,01å¢åŠ ,10å‡å°‘
     input [1:0]               ch2_gain_change,
     input [1:0]               ch1_offset_change,
     input [1:0]               ch2_offset_change,
    
-//hdmi½Ó¿Ú 
+//hdmiæ¥å£ 
     output rstn_out,
     output            hd_scl    ,
     inout             hd_sda    ,
     output            led_int       ,
-    output              pixclk_out       ,//pixclk                           
+    output              pixclk_out       ,//pixclk                           ÃŸ
     output         vs_out        , 
     output         hs_out        , 
     output         de_out        ,
@@ -53,14 +53,14 @@ wire  [23:0]  video_rgb;
 //**                    main code
 //*****************************************************
 
-//ÏñËØÊ±ÖÓ
+//åƒç´ æ—¶é’Ÿ
 hdmi_pll u_hdmi_pll (
   .clkout0(pixel_clk),    // output
   .lock(clk_locked),          // output
   .clkin1(sys_clk)       // input
 );
 
-//Àı»¯ÊÓÆµÏÔÊ¾Çı¶¯Ä£¿é
+//ä¾‹åŒ–è§†é¢‘æ˜¾ç¤ºé©±åŠ¨æ¨¡å—
 video_driver  u_video_driver(
     .pixel_clk      ( pixel_clk    ),
     .sys_rst_n      ( sys_rst_n    ),
@@ -69,15 +69,15 @@ video_driver  u_video_driver(
     .video_vs       ( video_vs     ),
     .video_de       ( video_de     ),
     .video_rgb      ( video_rgb    ),
-	.data_req		(),
+    .data_req       (),
 
     .pixel_xpos     ( pixel_xpos_w ),
     .pixel_ypos     ( pixel_ypos_w ),
-	.pixel_data     ( pixel_data_w )
+    .pixel_data     ( pixel_data_w )
 );
 
 
-//Àı»¯HDMIÇı¶¯Ä£¿é
+//ä¾‹åŒ–HDMIé©±åŠ¨æ¨¡å—
 hdmi_drive u_hdmi_drive(
     .sys_clk(sys_clk)       , 
     .rstn_out(rstn_out)      ,
@@ -102,46 +102,58 @@ hdmi_drive u_hdmi_drive(
     .b_in(video_rgb[7:0])          
 );
 
-
-
-//µ÷ÕûÊ¾²¨Æ÷²É¼¯Ä£Ê½£¨×ÔÓÉ¡¢´¥·¢£©£¬Í¬²½Ê±ÖÓÓò
+//è°ƒæ•´ç¤ºæ³¢å™¨é‡‡é›†æ¨¡å¼ï¼ˆè‡ªç”±ã€è§¦å‘ï¼‰ï¼ŒåŒæ­¥æ—¶é’ŸåŸŸ
 wire [2*ADC_BASE_WIDTH-1:0]      display_data1;
 wire [2*ADC_BASE_WIDTH-1:0]      display_data2;
 wire frame_start = (pixel_xpos_w==0) && (pixel_ypos_w==0);
-localparam rd_data_latency = 11'd5;//ÓÉÓÚÆÁÄ»ÉÏ²¢·Ç´ÓµÚÒ»ÁĞ¿ªÊ¼Ğ´ÈëÊı¾İ£¬²¢ÇÒÆäËû¼ÆËãÄ£¿éÒıÈëÁËÑÓ³Ù
+localparam rd_data_latency = 11'd5;//ç”±äºå±å¹•ä¸Šå¹¶éä»ç¬¬ä¸€åˆ—å¼€å§‹å†™å…¥æ•°æ®ï¼Œå¹¶ä¸”å…¶ä»–è®¡ç®—æ¨¡å—å¼•å…¥äº†å»¶è¿Ÿ
 wire [10:0] hdmi_read_x = (pixel_xpos_w>rd_data_latency)?(pixel_xpos_w - rd_data_latency):11'd0;
 
-adc_data_send_to_display #(
-    .DATA_W(ADC_BASE_WIDTH),               // ADC Î»¿í
-    .COLUMNS(1024)            // HDMI ÓĞĞ§ÁĞÊı
-)   adc_data_send_to_display_m0(
-    .sys_rst_n(sys_rst_n),         // Òì²½µÍµç¸´Î»£¨È«Ä£¿éÊ¹ÓÃ£©
-    // Ğ´Óò£¨ADC Ê±ÖÓÓò£©
-    .adc_clk(adc_base_clk),           // ADC Ê±ÖÓ£¨Ğ´Óò£©
-    .adc_sample_in1(adc_base_data1),         // ADC ²ÉÑù£¨Ê¼ÖÕÓĞĞ§£©
-    .adc_sample_in2(adc_base_data2),
-    .sample_div_in(sample_div_in),     // ÔËĞĞÊ±ÇëÇóµÄÃ¿Í°Ñù±¾Êı
-    .trigger_level_in(trigger_level_in),  // ´¥·¢µçÆ½£¨ÔËĞĞÊ±¿Éµ÷£©
-    .acq_mode(acq_mode),          // 0 = ´¥·¢²É¼¯, 1 = ×ÔÓÉ²É¼¯£¨free-run£©
-    .trig_en(1),           // µ± acq_mode==0 Ê±ÊÇ·ñÆôÓÃ´¥·¢¼ì²â£¨1=Ê¹ÄÜ£©
-    .edge_sel(edge_sel),          // 0 = ÉÏÉıÑØ´¥·¢, 1 = ÏÂ½µÑØ´¥·¢
-    .auto_trig_en(1),      // ×Ô¶¯´¥·¢Ê¹ÄÜ£¨³¬Ê±ºóÇ¿ÖÆ´¥·¢£©
-    .trig_mode(trig_mode),
-    // ¶ÁÓò£¨HDMI Ê±ÖÓÓò£©
-    .dpram_rd_clk(sys_clk),      // ¶ÁÊ±ÖÓ£¨HDMI ÏñËØÊ±ÖÓ£©
-    .hdmi_x(pixel_xpos_w),          // µ±Ç° HDMI ÁĞ£¨0..COLUMNS-1£©
-    // Êä³ö£º¶ÁÓòÖ±½Ó»ñµÃ´ò°üÊı¾İ {min,max}£¨¿í¶È = 2*DATA_W£©
-    .frame_start(frame_start),
-    .display_data1(display_data1),
-    .display_data2(display_data2)
+wire trig_asserted_wire;
+
+trigger_detector u_trigger_detector (
+    .sys_rst_n        (sys_rst_n),
+    .adc_clk          (adc_base_clk),
+    .adc_sample_in1   (adc_base_data1),
+    .adc_sample_in2   (adc_base_data2),
+    .trigger_level_in (trigger_level_in[ADC_BASE_WIDTH-1:0]),
+    .trig_en          (1'b1),
+    .edge_sel         (edge_sel),
+    .trig_mode        (trig_mode),
+    .trig_asserted    (trig_asserted_wire)
 );
 
-//Êı¾İÔ¤´¦Àí
+adc_data_send_to_display_core #(
+    .DATA_W(ADC_BASE_WIDTH),
+    .COLUMNS(1024),
+    .RAM_OUTPUT_LATENCY(1)
+) u_adc_core (
+    .sys_rst_n        (sys_rst_n),
+    .adc_clk          (adc_base_clk),
+    .adc_sample_in1   (adc_base_data1),
+    .adc_sample_in2   (adc_base_data2),
+    .sample_div_in    (sample_div_in),
+    .trig_asserted_in (trig_asserted_wire),
+    .trigger_level_in (trigger_level_in[ADC_BASE_WIDTH-1:0]),
+    .acq_mode         (acq_mode),
+    .trig_en          (1'b1),
+    .edge_sel         (edge_sel),
+    .auto_trig_en     (1'b1),
+    .trig_mode        (trig_mode),
+    .dpram_rd_clk     (sys_clk),
+    .hdmi_x           (pixel_xpos_w),
+    .frame_start      (frame_start),
+    .display_data1    (display_data1),
+    .display_data2    (display_data2)
+);
+
+
+//æ•°æ®é¢„å¤„ç†
 wire [2*ADC_BASE_WIDTH+1:0] ch1_display_data;
 wire [2*ADC_BASE_WIDTH+1:0] ch2_display_data;
 
 wave_preprocessing #(
-    .DATA_W(ADC_BASE_WIDTH)   // 9¨C16 ÈÎÒâÖµ
+    .DATA_W(ADC_BASE_WIDTH)   // 9â€“16 ä»»æ„å€¼
 )wave_preprocessing_m0(
     .sys_clk_50m(sys_clk),
     .sys_rst_n(sys_rst_n),
@@ -151,61 +163,17 @@ wave_preprocessing #(
     .ch2_gain_change(ch2_gain_change),
     .ch1_offset_change(ch1_offset_change),
     .ch2_offset_change(ch2_offset_change),
-    // Êä³öÏÔÊ¾£ºÃ¿Í¨µÀ {of_min, of_max, min, max}
+    // è¾“å‡ºæ˜¾ç¤ºï¼šæ¯é€šé“ {of_min, of_max, min, max}
     .ch1_display_data(ch1_display_data),
     .ch2_display_data(ch2_display_data),
-    // ±©Â¶µ±Ç°µµÎ»/²½ÊıÒÔ±ã UI ÏÔÊ¾
+    // æš´éœ²å½“å‰æ¡£ä½/æ­¥æ•°ä»¥ä¾¿ UI æ˜¾ç¤º
     .ch1_gain_level_out(),   // -11..+11
     .ch2_gain_level_out(),
-    .ch1_offset_level_out(), // -64..+64 (Ã¿²½ = 8)
+    .ch1_offset_level_out(), // -64..+64 (æ¯æ­¥ = 8)
     .ch2_offset_level_out()
 );
 
-
-//FFTÆÙ²¼Í¼Êı¾İ²úÉú
-wire [ADC_BASE_WIDTH-1:0] fs_data_in = (display_data1[ADC_BASE_WIDTH-1])?{~display_data1[ADC_BASE_WIDTH-1], display_data1[ADC_BASE_WIDTH-2:0]}:
-                                                                         ({~display_data1[ADC_BASE_WIDTH-1], display_data1[ADC_BASE_WIDTH-2:0]}+1);
-wire [31:0] i_fft_data_tdata = {20'd0, fs_data_in};
-reg valid_a;
-always @(posedge sys_clk or negedge sys_rst_n) begin
-    if(!sys_rst_n)
-        valid_a <= 1'b0;
-    else if(frame_start)
-        valid_a <= 1'b1;
-    else if(pixel_xpos_w>=1023)
-        valid_a <= 1'b0;
-end
-wire i_fft_data_tvalid = (valid_a && (pixel_xpos_w>=512) && (pixel_xpos_w<1024))?1'b1:1'b0;
-wire i_fft_data_tlast = (valid_a && (pixel_xpos_w==1023))?1'b1:1'b0;
-wire [14:0] FS_rdaddr_in;
-wire [23:0] FS_rgb;
-
-/*
-FS_datatodisplay #(
-    .MAG_SHIFT(8)                   // ¿ØÖÆ·ùÖµµ½ 8-bit µÄËõ·Å
-)FS_datatodisplay_m0(
-    .sys_clk(sys_clk),
-    .sys_rst_n(sys_rst_n),
-
-    // FFT ÊäÈëÁ÷£¨Íâ²¿²úÉú²¢ËÍÈë±¾Ä£¿é¸øÄÚ²¿ FFT IP£©
-    .i_fft_data_tdata(i_fft_data_tdata),   // ¸ß16Î»Ğé²¿(Ìî³ä+12Î»)£¬µÍ16Î»Êµ²¿(Ìî³ä+12Î»)
-    .i_fft_data_tvalid(i_fft_data_tvalid),
-    .i_fft_data_tlast(i_fft_data_tlast),
-    .i_aclk(sys_clk),
-
-    // Íâ²¿¶ÁÈ¡½Ó¿Ú£¨ÏßĞÔµØÖ· 0..FFT_SIZE*FRAME_COUNT-1£©
-    .rd_addr_in(FS_rdaddr_in),
-    .rd_clk(pixel_clk),             // Íâ²¿ÏÔÊ¾¶ÁÈ¡Ê±ÖÓ
-    .rd_data_out(FS_rgb),        // ´Ó RAM ¶Á³öµÄ RGB888 Êı¾İ£¨°´×î¾ÉÖ¡Ó³Éä£©
-
-    // Êä³ö£ºµ± FFT Êä³öÒ»¸ö bin Ê±£¬¸ø³ö¶ÔÓ¦ÑÕÉ«£¨¿ÉÑ¡ÓÃÓÚµ÷ÊÔ/¼´Ê±ÏÔÊ¾£©
-    .out_rgb_data(),
-    .out_rgb_valid(),
-    .o_fft_input_ready()// FFT ÊäÈë ready£¨±£³Ö 1£©
-);*/
-
-
-//»æÍ¼Ö»È¡¸ß9Î»
+//ç»˜å›¾åªå–é«˜9ä½
 wire [8:0] ch1_min = ch1_display_data[2*ADC_BASE_WIDTH-1:2*ADC_BASE_WIDTH-9];
 wire [8:0] ch1_max = ch1_display_data[ADC_BASE_WIDTH-1:ADC_BASE_WIDTH-9];
 wire [1:0] ch1_overflow = ch1_display_data[2*ADC_BASE_WIDTH+1:2*ADC_BASE_WIDTH];
@@ -214,35 +182,35 @@ wire [8:0] ch2_max = ch2_display_data[ADC_BASE_WIDTH-1:ADC_BASE_WIDTH-9];
 wire [1:0] ch2_overflow = ch2_display_data[2*ADC_BASE_WIDTH+1:2*ADC_BASE_WIDTH];
 wire [10:0]  meas_col_pos = 11'd1008;
 wire [10:0]  meas_row_pos = 11'd220;
-wire trigger_on = acq_mode;
+wire trigger_on = ~acq_mode;  // ä¿®æ­£ï¼š0=è§¦å‘é‡‡é›†æ—¶trigger_on=1ï¼Œ1=è‡ªç”±é‡‡é›†æ—¶trigger_on=0
 wire [31:0]  timebase_ms = 32'd100;
 
-//ÕæÕı»æÍ¼µÄÄ£¿é
+//çœŸæ­£ç»˜å›¾çš„æ¨¡å—
 osc_ui_display #(
-   .DATA_W(9)    // Ä¬ÈÏÏÔÊ¾¸ß9Î»
+   .DATA_W(9)    // é»˜è®¤æ˜¾ç¤ºé«˜9ä½
 )osc_ui_display_m0(
     .pixel_clk(pixel_clk),
     .sys_rst_n(sys_rst_n),
-    .column(pixel_xpos_w),    // µ±Ç°ÏñËØºá×ø±ê (0..1279)
-    .row(pixel_ypos_w),       // µ±Ç°ÏñËØ×İ×ø±ê (0..719)
-    .vga_rgb888(pixel_data_w), // RGB888 Êä³ö
+    .column(pixel_xpos_w),    // å½“å‰åƒç´ æ¨ªåæ ‡ (0..1279)
+    .row(pixel_ypos_w),       // å½“å‰åƒç´ çºµåæ ‡ (0..719)
+    .vga_rgb888(pixel_data_w), // RGB888 è¾“å‡º
 
-    //²ÎÊıÏÔÊ¾
+    //å‚æ•°æ˜¾ç¤º
     .meas_col_pos(meas_col_pos),
     .meas_row_pos(meas_row_pos),
     .trigger_on(trigger_on),
     .timebase_ms(timebase_ms),
     .fftspring_on(fftspring_on),
 
-    // Ã¿ÁĞ¶ÔÓ¦µÄ min/max£¨Íâ²¿°´ column °Ñ¶ÔÓ¦ÁĞµÄÊı¾İÇı¶¯µ½±¾Ä£¿é£©
+    // æ¯åˆ—å¯¹åº”çš„ min/maxï¼ˆå¤–éƒ¨æŒ‰ column æŠŠå¯¹åº”åˆ—çš„æ•°æ®é©±åŠ¨åˆ°æœ¬æ¨¡å—ï¼‰
     .ch1_min(ch1_min),
     .ch1_max(ch1_max),
     .ch1_overflow(ch1_overflow),
-    .ch2_min(ch2_min),    // ¿ÉÑ¡£ºµÚ¶şÍ¨µÀ
+    .ch2_min(ch2_min),    // å¯é€‰ï¼šç¬¬äºŒé€šé“
     .ch2_max(ch2_max),
     .ch2_overflow(ch2_overflow),
-    .FS_rgb(FS_rgb),
-    .FS_rdaddr_in(FS_rdaddr_in)
+    .FS_rgb(),            // ä¿æŒæœªè¿æ¥ï¼ˆåŸæ³¨é‡Šä¸­çš„ FFT æ¨¡å—æœªå¯ç”¨ï¼‰
+    .FS_rdaddr_in()
 );
 
-endmodule 
+endmodule

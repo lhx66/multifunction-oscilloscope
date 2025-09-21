@@ -1,0 +1,1217 @@
+# Reading D:/modeltech64_10.1c/tcl/vsim/pref.tcl 
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# do {run_behav_compile.tcl} 
+# ** Error: (vlib-35) Failed to create directory "work".
+# 
+# File exists. (errno = EEXIST)
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module da_wave_send
+# -- Compiling module dds
+# -- Compiling module key_debounce
+# -- Compiling module adc_base_drive
+# -- Compiling module uart_rx
+# -- Compiling module command_control
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v(78): (vlog-2730) Undefined variable: 'rx_data_valid'.
+# 
+# -- Compiling module uart_tx
+# -- Compiling module adc_data_send_to_display
+# -- Compiling module display_top
+# -- Compiling module osc_ui_display
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(509): (vlog-2730) Undefined variable: 'in_fs_area'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(526): (vlog-2730) Undefined variable: 'in_logo_area'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(527): (vlog-2730) Undefined variable: 'COLOR_LOGO'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(529): (vlog-2730) Undefined variable: 'in_colormap_area'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(530): (vlog-2730) Undefined variable: 'colormap_pic_data'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(629): 'in_logo_area' already declared in this scope (osc_ui_display).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(642): 'COLOR_LOGO' already declared in this scope (osc_ui_display).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(657): 'in_colormap_area' already declared in this scope (osc_ui_display).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(670): 'colormap_pic_data' already declared in this scope (osc_ui_display).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(684): 'in_fs_area' already declared in this scope (osc_ui_display).
+# -- Compiling module video_driver
+# -- Compiling module osc_top
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(52): (vlog-2730) Undefined variable: 'adc_interleave_on'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(52): (vlog-2730) Undefined variable: 'adc_interleave_clk'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(53): 'adc_interleave_on' already declared in this scope (osc_top).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(55): 'adc_interleave_clk' already declared in this scope (osc_top).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(82): (vlog-2730) Undefined variable: 'gain_offset_change'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(86): 'gain_offset_change' already declared in this scope (osc_top).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(143): 'fftspring_on' already declared in this scope (osc_top).
+# -- Compiling module wave_preprocessing
+# -- Compiling module hdmi_drive
+# -- Compiling module iic_dri
+# -- Compiling module ms72xx_ctl
+# -- Compiling module ms7210_ctl
+# -- Compiling module FS_datatodisplay
+# -- Compiling module arp_cache
+# -- Compiling module arp_mac_top
+# -- Compiling module arp_rx
+# -- Compiling module arp_tx
+# -- Compiling module crc32_gen
+# -- Compiling module eth_udp_test
+# -- Compiling module icmp
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v(365): Cannot find `include file "check_sum.vh" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module ip_layer
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v(69): 'ip_tx_req' already declared in this scope (ip_layer).
+# -- Compiling module ip_rx
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v(48): Cannot find `include file "check_sum.vh" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module ip_tx
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v(49): Cannot find `include file "check_sum.vh" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# -- Compiling module ip_tx_mode
+# -- Compiling module mac_layer
+# -- Compiling module mac_rx
+# -- Compiling module mac_tx
+# -- Compiling module mac_tx_mode
+# -- Compiling module rgmii_interface
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v(206): 'gmii_ctl' already declared in this scope (rgmii_interface).
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v(207): 'rgmii_rx_valid_xor_error' already declared in this scope (rgmii_interface).
+# -- Compiling module udp_ip_mac_top
+# -- Compiling module udp_layer
+# -- Compiling module udp_rx
+# -- Compiling module udp_tx
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v(54): (vlog-2730) Undefined variable: 'state'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v(54): (vlog-2730) Undefined variable: 'IDLE'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v(69): 'IDLE' already declared in this scope.
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v(74): 'state' already declared in this scope (udp_tx).
+# -- Compiling module ethernet_test
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v(116): 'udp_rec_data_length' already declared in this scope (ethernet_test).
+# -- Compiling module cordic_amplitude_angle
+# -- Compiling module cordic_sin_cos
+# -- Compiling module nco_cordic
+# -- Compiling module real_to_complex_mixer
+# ** Error: C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v(125): Range must be bounded by constant expressions.
+# -- Compiling module phase_diff
+# -- Compiling module adc_base_pll
+# -- Compiling module ipm2l_sdpram_v1_10_ram_adc_data_to_display
+# -- Compiling module ram_adc_data_to_display
+# -- Compiling module ipm2l_rom_v1_8_LOGO_ROM
+# -- Compiling module ipm2l_spram_v1_8_LOGO_ROM
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(50): Cannot find `include file "LOGO_ROM_init_param.v" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(511): (vlog-2730) Undefined variable: 'INIT_00'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(512): (vlog-2730) Undefined variable: 'INIT_01'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(513): (vlog-2730) Undefined variable: 'INIT_02'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(514): (vlog-2730) Undefined variable: 'INIT_03'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(515): (vlog-2730) Undefined variable: 'INIT_04'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(516): (vlog-2730) Undefined variable: 'INIT_05'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(517): (vlog-2730) Undefined variable: 'INIT_06'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(518): (vlog-2730) Undefined variable: 'INIT_07'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(519): (vlog-2730) Undefined variable: 'INIT_08'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(520): (vlog-2730) Undefined variable: 'INIT_09'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(521): (vlog-2730) Undefined variable: 'INIT_0A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(522): (vlog-2730) Undefined variable: 'INIT_0B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(523): (vlog-2730) Undefined variable: 'INIT_0C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(524): (vlog-2730) Undefined variable: 'INIT_0D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(525): (vlog-2730) Undefined variable: 'INIT_0E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(526): (vlog-2730) Undefined variable: 'INIT_0F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(527): (vlog-2730) Undefined variable: 'INIT_10'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(528): (vlog-2730) Undefined variable: 'INIT_11'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(529): (vlog-2730) Undefined variable: 'INIT_12'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(530): (vlog-2730) Undefined variable: 'INIT_13'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(531): (vlog-2730) Undefined variable: 'INIT_14'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(532): (vlog-2730) Undefined variable: 'INIT_15'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(533): (vlog-2730) Undefined variable: 'INIT_16'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(534): (vlog-2730) Undefined variable: 'INIT_17'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(535): (vlog-2730) Undefined variable: 'INIT_18'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(536): (vlog-2730) Undefined variable: 'INIT_19'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(537): (vlog-2730) Undefined variable: 'INIT_1A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(538): (vlog-2730) Undefined variable: 'INIT_1B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(539): (vlog-2730) Undefined variable: 'INIT_1C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(540): (vlog-2730) Undefined variable: 'INIT_1D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(541): (vlog-2730) Undefined variable: 'INIT_1E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(542): (vlog-2730) Undefined variable: 'INIT_1F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(543): (vlog-2730) Undefined variable: 'INIT_20'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(544): (vlog-2730) Undefined variable: 'INIT_21'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(545): (vlog-2730) Undefined variable: 'INIT_22'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(546): (vlog-2730) Undefined variable: 'INIT_23'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(547): (vlog-2730) Undefined variable: 'INIT_24'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(548): (vlog-2730) Undefined variable: 'INIT_25'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(549): (vlog-2730) Undefined variable: 'INIT_26'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(550): (vlog-2730) Undefined variable: 'INIT_27'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(551): (vlog-2730) Undefined variable: 'INIT_28'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(552): (vlog-2730) Undefined variable: 'INIT_29'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(553): (vlog-2730) Undefined variable: 'INIT_2A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(554): (vlog-2730) Undefined variable: 'INIT_2B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(555): (vlog-2730) Undefined variable: 'INIT_2C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(556): (vlog-2730) Undefined variable: 'INIT_2D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(557): (vlog-2730) Undefined variable: 'INIT_2E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(558): (vlog-2730) Undefined variable: 'INIT_2F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(559): (vlog-2730) Undefined variable: 'INIT_30'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(560): (vlog-2730) Undefined variable: 'INIT_31'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(561): (vlog-2730) Undefined variable: 'INIT_32'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(562): (vlog-2730) Undefined variable: 'INIT_33'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(563): (vlog-2730) Undefined variable: 'INIT_34'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(564): (vlog-2730) Undefined variable: 'INIT_35'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(565): (vlog-2730) Undefined variable: 'INIT_36'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(566): (vlog-2730) Undefined variable: 'INIT_37'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(567): (vlog-2730) Undefined variable: 'INIT_38'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(568): (vlog-2730) Undefined variable: 'INIT_39'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(569): (vlog-2730) Undefined variable: 'INIT_3A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(570): (vlog-2730) Undefined variable: 'INIT_3B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(571): (vlog-2730) Undefined variable: 'INIT_3C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(572): (vlog-2730) Undefined variable: 'INIT_3D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(573): (vlog-2730) Undefined variable: 'INIT_3E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(574): (vlog-2730) Undefined variable: 'INIT_3F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(575): (vlog-2730) Undefined variable: 'INIT_40'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(576): (vlog-2730) Undefined variable: 'INIT_41'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(577): (vlog-2730) Undefined variable: 'INIT_42'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(578): (vlog-2730) Undefined variable: 'INIT_43'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(579): (vlog-2730) Undefined variable: 'INIT_44'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(580): (vlog-2730) Undefined variable: 'INIT_45'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(581): (vlog-2730) Undefined variable: 'INIT_46'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(582): (vlog-2730) Undefined variable: 'INIT_47'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(583): (vlog-2730) Undefined variable: 'INIT_48'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(584): (vlog-2730) Undefined variable: 'INIT_49'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(585): (vlog-2730) Undefined variable: 'INIT_4A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(586): (vlog-2730) Undefined variable: 'INIT_4B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(587): (vlog-2730) Undefined variable: 'INIT_4C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(588): (vlog-2730) Undefined variable: 'INIT_4D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(589): (vlog-2730) Undefined variable: 'INIT_4E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(590): (vlog-2730) Undefined variable: 'INIT_4F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(591): (vlog-2730) Undefined variable: 'INIT_50'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(592): (vlog-2730) Undefined variable: 'INIT_51'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(593): (vlog-2730) Undefined variable: 'INIT_52'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(594): (vlog-2730) Undefined variable: 'INIT_53'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(595): (vlog-2730) Undefined variable: 'INIT_54'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(596): (vlog-2730) Undefined variable: 'INIT_55'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(597): (vlog-2730) Undefined variable: 'INIT_56'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(598): (vlog-2730) Undefined variable: 'INIT_57'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(599): (vlog-2730) Undefined variable: 'INIT_58'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(600): (vlog-2730) Undefined variable: 'INIT_59'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(601): (vlog-2730) Undefined variable: 'INIT_5A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(602): (vlog-2730) Undefined variable: 'INIT_5B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(603): (vlog-2730) Undefined variable: 'INIT_5C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(604): (vlog-2730) Undefined variable: 'INIT_5D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(605): (vlog-2730) Undefined variable: 'INIT_5E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(606): (vlog-2730) Undefined variable: 'INIT_5F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(607): (vlog-2730) Undefined variable: 'INIT_60'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(608): (vlog-2730) Undefined variable: 'INIT_61'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(609): (vlog-2730) Undefined variable: 'INIT_62'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(610): (vlog-2730) Undefined variable: 'INIT_63'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(611): (vlog-2730) Undefined variable: 'INIT_64'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(612): (vlog-2730) Undefined variable: 'INIT_65'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(613): (vlog-2730) Undefined variable: 'INIT_66'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(614): (vlog-2730) Undefined variable: 'INIT_67'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(615): (vlog-2730) Undefined variable: 'INIT_68'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(616): (vlog-2730) Undefined variable: 'INIT_69'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(617): (vlog-2730) Undefined variable: 'INIT_6A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(618): (vlog-2730) Undefined variable: 'INIT_6B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(619): (vlog-2730) Undefined variable: 'INIT_6C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(620): (vlog-2730) Undefined variable: 'INIT_6D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(621): (vlog-2730) Undefined variable: 'INIT_6E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(622): (vlog-2730) Undefined variable: 'INIT_6F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(623): (vlog-2730) Undefined variable: 'INIT_70'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(624): (vlog-2730) Undefined variable: 'INIT_71'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(625): (vlog-2730) Undefined variable: 'INIT_72'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(626): (vlog-2730) Undefined variable: 'INIT_73'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(627): (vlog-2730) Undefined variable: 'INIT_74'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(628): (vlog-2730) Undefined variable: 'INIT_75'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(629): (vlog-2730) Undefined variable: 'INIT_76'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(630): (vlog-2730) Undefined variable: 'INIT_77'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(631): (vlog-2730) Undefined variable: 'INIT_78'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(632): (vlog-2730) Undefined variable: 'INIT_79'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(633): (vlog-2730) Undefined variable: 'INIT_7A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(634): (vlog-2730) Undefined variable: 'INIT_7B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(635): (vlog-2730) Undefined variable: 'INIT_7C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(636): (vlog-2730) Undefined variable: 'INIT_7D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(637): (vlog-2730) Undefined variable: 'INIT_7E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v(638): (vlog-2730) Undefined variable: 'INIT_7F'.
+# 
+# -- Compiling module LOGO_ROM
+# -- Compiling module dds_clk
+# -- Compiling module ipm2l_rom_v1_8_rom_400x8b
+# -- Compiling module ipm2l_spram_v1_8_rom_400x8b
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(50): Cannot find `include file "rom_400x8b_init_param.v" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(491): (vlog-2730) Undefined variable: 'INIT_00'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(492): (vlog-2730) Undefined variable: 'INIT_01'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(493): (vlog-2730) Undefined variable: 'INIT_02'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(494): (vlog-2730) Undefined variable: 'INIT_03'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(495): (vlog-2730) Undefined variable: 'INIT_04'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(496): (vlog-2730) Undefined variable: 'INIT_05'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(497): (vlog-2730) Undefined variable: 'INIT_06'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(498): (vlog-2730) Undefined variable: 'INIT_07'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(499): (vlog-2730) Undefined variable: 'INIT_08'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(500): (vlog-2730) Undefined variable: 'INIT_09'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(501): (vlog-2730) Undefined variable: 'INIT_0A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(502): (vlog-2730) Undefined variable: 'INIT_0B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(503): (vlog-2730) Undefined variable: 'INIT_0C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(504): (vlog-2730) Undefined variable: 'INIT_0D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(505): (vlog-2730) Undefined variable: 'INIT_0E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(506): (vlog-2730) Undefined variable: 'INIT_0F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(507): (vlog-2730) Undefined variable: 'INIT_10'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(508): (vlog-2730) Undefined variable: 'INIT_11'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(509): (vlog-2730) Undefined variable: 'INIT_12'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(510): (vlog-2730) Undefined variable: 'INIT_13'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(511): (vlog-2730) Undefined variable: 'INIT_14'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(512): (vlog-2730) Undefined variable: 'INIT_15'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(513): (vlog-2730) Undefined variable: 'INIT_16'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(514): (vlog-2730) Undefined variable: 'INIT_17'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(515): (vlog-2730) Undefined variable: 'INIT_18'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(516): (vlog-2730) Undefined variable: 'INIT_19'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(517): (vlog-2730) Undefined variable: 'INIT_1A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(518): (vlog-2730) Undefined variable: 'INIT_1B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(519): (vlog-2730) Undefined variable: 'INIT_1C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(520): (vlog-2730) Undefined variable: 'INIT_1D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(521): (vlog-2730) Undefined variable: 'INIT_1E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(522): (vlog-2730) Undefined variable: 'INIT_1F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(523): (vlog-2730) Undefined variable: 'INIT_20'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(524): (vlog-2730) Undefined variable: 'INIT_21'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(525): (vlog-2730) Undefined variable: 'INIT_22'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(526): (vlog-2730) Undefined variable: 'INIT_23'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(527): (vlog-2730) Undefined variable: 'INIT_24'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(528): (vlog-2730) Undefined variable: 'INIT_25'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(529): (vlog-2730) Undefined variable: 'INIT_26'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(530): (vlog-2730) Undefined variable: 'INIT_27'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(531): (vlog-2730) Undefined variable: 'INIT_28'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(532): (vlog-2730) Undefined variable: 'INIT_29'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(533): (vlog-2730) Undefined variable: 'INIT_2A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(534): (vlog-2730) Undefined variable: 'INIT_2B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(535): (vlog-2730) Undefined variable: 'INIT_2C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(536): (vlog-2730) Undefined variable: 'INIT_2D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(537): (vlog-2730) Undefined variable: 'INIT_2E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(538): (vlog-2730) Undefined variable: 'INIT_2F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(539): (vlog-2730) Undefined variable: 'INIT_30'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(540): (vlog-2730) Undefined variable: 'INIT_31'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(541): (vlog-2730) Undefined variable: 'INIT_32'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(542): (vlog-2730) Undefined variable: 'INIT_33'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(543): (vlog-2730) Undefined variable: 'INIT_34'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(544): (vlog-2730) Undefined variable: 'INIT_35'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(545): (vlog-2730) Undefined variable: 'INIT_36'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(546): (vlog-2730) Undefined variable: 'INIT_37'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(547): (vlog-2730) Undefined variable: 'INIT_38'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(548): (vlog-2730) Undefined variable: 'INIT_39'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(549): (vlog-2730) Undefined variable: 'INIT_3A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(550): (vlog-2730) Undefined variable: 'INIT_3B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(551): (vlog-2730) Undefined variable: 'INIT_3C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(552): (vlog-2730) Undefined variable: 'INIT_3D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(553): (vlog-2730) Undefined variable: 'INIT_3E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v(554): (vlog-2730) Undefined variable: 'INIT_3F'.
+# 
+# -- Compiling module rom_400x8b
+# -- Compiling module sys_clk_gen
+# -- Compiling module hdmi_cfg_pll
+# -- Compiling module hdmi_pll
+# -- Compiling module FFT_512
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/synplify/ipsxe_fft_core_v1_1_vpAll.vp(31): The appropriate key has not been specified
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/synplify/ipsxe_fft_core_v1_1_vpAll.vp(31): syntax error in protected region.
+# -- Compiling module ipsxe_fft_drm_sdpram_18k
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/synplify/ipsxe_fft_core_v1_1_vpAll.vp(31): syntax error in protected region.
+# -- Compiling module ipsxe_fft_drm_sdpram_36k
+# -- Compiling module ipsxe_fft_drm_sdpram_v1_6a_18k
+# -- Compiling module ipsxe_fft_drm_sdpram_v1_6a_36k
+# -- Compiling module ipsxe_fft_distram_sreg
+# -- Compiling module ipsxe_fft_distributed_shiftregister_v1_3
+# -- Compiling module ipsxe_fft_distributed_sdpram_v1_2
+# -- Compiling module ipsxe_fft_distram_sdpram
+# -- Compiling module ipm2l_rom_v1_8_COLORMAP_PIC_ROM
+# -- Compiling module ipm2l_spram_v1_8_COLORMAP_PIC_ROM
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(50): Cannot find `include file "COLORMAP_PIC_ROM_init_param.v" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(511): (vlog-2730) Undefined variable: 'INIT_00'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(512): (vlog-2730) Undefined variable: 'INIT_01'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(513): (vlog-2730) Undefined variable: 'INIT_02'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(514): (vlog-2730) Undefined variable: 'INIT_03'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(515): (vlog-2730) Undefined variable: 'INIT_04'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(516): (vlog-2730) Undefined variable: 'INIT_05'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(517): (vlog-2730) Undefined variable: 'INIT_06'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(518): (vlog-2730) Undefined variable: 'INIT_07'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(519): (vlog-2730) Undefined variable: 'INIT_08'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(520): (vlog-2730) Undefined variable: 'INIT_09'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(521): (vlog-2730) Undefined variable: 'INIT_0A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(522): (vlog-2730) Undefined variable: 'INIT_0B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(523): (vlog-2730) Undefined variable: 'INIT_0C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(524): (vlog-2730) Undefined variable: 'INIT_0D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(525): (vlog-2730) Undefined variable: 'INIT_0E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(526): (vlog-2730) Undefined variable: 'INIT_0F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(527): (vlog-2730) Undefined variable: 'INIT_10'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(528): (vlog-2730) Undefined variable: 'INIT_11'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(529): (vlog-2730) Undefined variable: 'INIT_12'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(530): (vlog-2730) Undefined variable: 'INIT_13'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(531): (vlog-2730) Undefined variable: 'INIT_14'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(532): (vlog-2730) Undefined variable: 'INIT_15'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(533): (vlog-2730) Undefined variable: 'INIT_16'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(534): (vlog-2730) Undefined variable: 'INIT_17'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(535): (vlog-2730) Undefined variable: 'INIT_18'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(536): (vlog-2730) Undefined variable: 'INIT_19'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(537): (vlog-2730) Undefined variable: 'INIT_1A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(538): (vlog-2730) Undefined variable: 'INIT_1B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(539): (vlog-2730) Undefined variable: 'INIT_1C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(540): (vlog-2730) Undefined variable: 'INIT_1D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(541): (vlog-2730) Undefined variable: 'INIT_1E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(542): (vlog-2730) Undefined variable: 'INIT_1F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(543): (vlog-2730) Undefined variable: 'INIT_20'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(544): (vlog-2730) Undefined variable: 'INIT_21'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(545): (vlog-2730) Undefined variable: 'INIT_22'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(546): (vlog-2730) Undefined variable: 'INIT_23'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(547): (vlog-2730) Undefined variable: 'INIT_24'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(548): (vlog-2730) Undefined variable: 'INIT_25'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(549): (vlog-2730) Undefined variable: 'INIT_26'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(550): (vlog-2730) Undefined variable: 'INIT_27'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(551): (vlog-2730) Undefined variable: 'INIT_28'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(552): (vlog-2730) Undefined variable: 'INIT_29'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(553): (vlog-2730) Undefined variable: 'INIT_2A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(554): (vlog-2730) Undefined variable: 'INIT_2B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(555): (vlog-2730) Undefined variable: 'INIT_2C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(556): (vlog-2730) Undefined variable: 'INIT_2D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(557): (vlog-2730) Undefined variable: 'INIT_2E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(558): (vlog-2730) Undefined variable: 'INIT_2F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(559): (vlog-2730) Undefined variable: 'INIT_30'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(560): (vlog-2730) Undefined variable: 'INIT_31'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(561): (vlog-2730) Undefined variable: 'INIT_32'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(562): (vlog-2730) Undefined variable: 'INIT_33'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(563): (vlog-2730) Undefined variable: 'INIT_34'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(564): (vlog-2730) Undefined variable: 'INIT_35'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(565): (vlog-2730) Undefined variable: 'INIT_36'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(566): (vlog-2730) Undefined variable: 'INIT_37'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(567): (vlog-2730) Undefined variable: 'INIT_38'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(568): (vlog-2730) Undefined variable: 'INIT_39'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(569): (vlog-2730) Undefined variable: 'INIT_3A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(570): (vlog-2730) Undefined variable: 'INIT_3B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(571): (vlog-2730) Undefined variable: 'INIT_3C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(572): (vlog-2730) Undefined variable: 'INIT_3D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(573): (vlog-2730) Undefined variable: 'INIT_3E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(574): (vlog-2730) Undefined variable: 'INIT_3F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(575): (vlog-2730) Undefined variable: 'INIT_40'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(576): (vlog-2730) Undefined variable: 'INIT_41'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(577): (vlog-2730) Undefined variable: 'INIT_42'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(578): (vlog-2730) Undefined variable: 'INIT_43'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(579): (vlog-2730) Undefined variable: 'INIT_44'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(580): (vlog-2730) Undefined variable: 'INIT_45'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(581): (vlog-2730) Undefined variable: 'INIT_46'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(582): (vlog-2730) Undefined variable: 'INIT_47'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(583): (vlog-2730) Undefined variable: 'INIT_48'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(584): (vlog-2730) Undefined variable: 'INIT_49'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(585): (vlog-2730) Undefined variable: 'INIT_4A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(586): (vlog-2730) Undefined variable: 'INIT_4B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(587): (vlog-2730) Undefined variable: 'INIT_4C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(588): (vlog-2730) Undefined variable: 'INIT_4D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(589): (vlog-2730) Undefined variable: 'INIT_4E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(590): (vlog-2730) Undefined variable: 'INIT_4F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(591): (vlog-2730) Undefined variable: 'INIT_50'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(592): (vlog-2730) Undefined variable: 'INIT_51'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(593): (vlog-2730) Undefined variable: 'INIT_52'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(594): (vlog-2730) Undefined variable: 'INIT_53'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(595): (vlog-2730) Undefined variable: 'INIT_54'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(596): (vlog-2730) Undefined variable: 'INIT_55'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(597): (vlog-2730) Undefined variable: 'INIT_56'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(598): (vlog-2730) Undefined variable: 'INIT_57'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(599): (vlog-2730) Undefined variable: 'INIT_58'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(600): (vlog-2730) Undefined variable: 'INIT_59'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(601): (vlog-2730) Undefined variable: 'INIT_5A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(602): (vlog-2730) Undefined variable: 'INIT_5B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(603): (vlog-2730) Undefined variable: 'INIT_5C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(604): (vlog-2730) Undefined variable: 'INIT_5D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(605): (vlog-2730) Undefined variable: 'INIT_5E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(606): (vlog-2730) Undefined variable: 'INIT_5F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(607): (vlog-2730) Undefined variable: 'INIT_60'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(608): (vlog-2730) Undefined variable: 'INIT_61'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(609): (vlog-2730) Undefined variable: 'INIT_62'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(610): (vlog-2730) Undefined variable: 'INIT_63'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(611): (vlog-2730) Undefined variable: 'INIT_64'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(612): (vlog-2730) Undefined variable: 'INIT_65'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(613): (vlog-2730) Undefined variable: 'INIT_66'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(614): (vlog-2730) Undefined variable: 'INIT_67'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(615): (vlog-2730) Undefined variable: 'INIT_68'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(616): (vlog-2730) Undefined variable: 'INIT_69'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(617): (vlog-2730) Undefined variable: 'INIT_6A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(618): (vlog-2730) Undefined variable: 'INIT_6B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(619): (vlog-2730) Undefined variable: 'INIT_6C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(620): (vlog-2730) Undefined variable: 'INIT_6D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(621): (vlog-2730) Undefined variable: 'INIT_6E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(622): (vlog-2730) Undefined variable: 'INIT_6F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(623): (vlog-2730) Undefined variable: 'INIT_70'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(624): (vlog-2730) Undefined variable: 'INIT_71'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(625): (vlog-2730) Undefined variable: 'INIT_72'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(626): (vlog-2730) Undefined variable: 'INIT_73'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(627): (vlog-2730) Undefined variable: 'INIT_74'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(628): (vlog-2730) Undefined variable: 'INIT_75'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(629): (vlog-2730) Undefined variable: 'INIT_76'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(630): (vlog-2730) Undefined variable: 'INIT_77'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(631): (vlog-2730) Undefined variable: 'INIT_78'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(632): (vlog-2730) Undefined variable: 'INIT_79'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(633): (vlog-2730) Undefined variable: 'INIT_7A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(634): (vlog-2730) Undefined variable: 'INIT_7B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(635): (vlog-2730) Undefined variable: 'INIT_7C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(636): (vlog-2730) Undefined variable: 'INIT_7D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(637): (vlog-2730) Undefined variable: 'INIT_7E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v(638): (vlog-2730) Undefined variable: 'INIT_7F'.
+# 
+# -- Compiling module COLORMAP_PIC_ROM
+# -- Compiling module ipm2l_rom_v1_8_colormap_table_rom
+# -- Compiling module ipm2l_spram_v1_8_colormap_table_rom
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(50): Cannot find `include file "colormap_table_rom_init_param.v" in directories:
+#     D:/modeltech64_10.1c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, D:/modeltech64_10.1c/uvm-1.1b/../verilog_src/uvm-1.1b/src
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(491): (vlog-2730) Undefined variable: 'INIT_00'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(492): (vlog-2730) Undefined variable: 'INIT_01'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(493): (vlog-2730) Undefined variable: 'INIT_02'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(494): (vlog-2730) Undefined variable: 'INIT_03'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(495): (vlog-2730) Undefined variable: 'INIT_04'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(496): (vlog-2730) Undefined variable: 'INIT_05'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(497): (vlog-2730) Undefined variable: 'INIT_06'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(498): (vlog-2730) Undefined variable: 'INIT_07'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(499): (vlog-2730) Undefined variable: 'INIT_08'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(500): (vlog-2730) Undefined variable: 'INIT_09'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(501): (vlog-2730) Undefined variable: 'INIT_0A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(502): (vlog-2730) Undefined variable: 'INIT_0B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(503): (vlog-2730) Undefined variable: 'INIT_0C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(504): (vlog-2730) Undefined variable: 'INIT_0D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(505): (vlog-2730) Undefined variable: 'INIT_0E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(506): (vlog-2730) Undefined variable: 'INIT_0F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(507): (vlog-2730) Undefined variable: 'INIT_10'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(508): (vlog-2730) Undefined variable: 'INIT_11'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(509): (vlog-2730) Undefined variable: 'INIT_12'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(510): (vlog-2730) Undefined variable: 'INIT_13'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(511): (vlog-2730) Undefined variable: 'INIT_14'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(512): (vlog-2730) Undefined variable: 'INIT_15'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(513): (vlog-2730) Undefined variable: 'INIT_16'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(514): (vlog-2730) Undefined variable: 'INIT_17'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(515): (vlog-2730) Undefined variable: 'INIT_18'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(516): (vlog-2730) Undefined variable: 'INIT_19'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(517): (vlog-2730) Undefined variable: 'INIT_1A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(518): (vlog-2730) Undefined variable: 'INIT_1B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(519): (vlog-2730) Undefined variable: 'INIT_1C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(520): (vlog-2730) Undefined variable: 'INIT_1D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(521): (vlog-2730) Undefined variable: 'INIT_1E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(522): (vlog-2730) Undefined variable: 'INIT_1F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(523): (vlog-2730) Undefined variable: 'INIT_20'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(524): (vlog-2730) Undefined variable: 'INIT_21'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(525): (vlog-2730) Undefined variable: 'INIT_22'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(526): (vlog-2730) Undefined variable: 'INIT_23'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(527): (vlog-2730) Undefined variable: 'INIT_24'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(528): (vlog-2730) Undefined variable: 'INIT_25'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(529): (vlog-2730) Undefined variable: 'INIT_26'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(530): (vlog-2730) Undefined variable: 'INIT_27'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(531): (vlog-2730) Undefined variable: 'INIT_28'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(532): (vlog-2730) Undefined variable: 'INIT_29'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(533): (vlog-2730) Undefined variable: 'INIT_2A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(534): (vlog-2730) Undefined variable: 'INIT_2B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(535): (vlog-2730) Undefined variable: 'INIT_2C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(536): (vlog-2730) Undefined variable: 'INIT_2D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(537): (vlog-2730) Undefined variable: 'INIT_2E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(538): (vlog-2730) Undefined variable: 'INIT_2F'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(539): (vlog-2730) Undefined variable: 'INIT_30'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(540): (vlog-2730) Undefined variable: 'INIT_31'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(541): (vlog-2730) Undefined variable: 'INIT_32'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(542): (vlog-2730) Undefined variable: 'INIT_33'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(543): (vlog-2730) Undefined variable: 'INIT_34'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(544): (vlog-2730) Undefined variable: 'INIT_35'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(545): (vlog-2730) Undefined variable: 'INIT_36'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(546): (vlog-2730) Undefined variable: 'INIT_37'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(547): (vlog-2730) Undefined variable: 'INIT_38'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(548): (vlog-2730) Undefined variable: 'INIT_39'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(549): (vlog-2730) Undefined variable: 'INIT_3A'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(550): (vlog-2730) Undefined variable: 'INIT_3B'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(551): (vlog-2730) Undefined variable: 'INIT_3C'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(552): (vlog-2730) Undefined variable: 'INIT_3D'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(553): (vlog-2730) Undefined variable: 'INIT_3E'.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v(554): (vlog-2730) Undefined variable: 'INIT_3F'.
+# 
+# -- Compiling module colormap_table_rom
+# -- Compiling module ipm2l_sdpram_v1_10_FFTspring_display_ram
+# -- Compiling module FFTspring_display_ram
+# -- Compiling module ref_clock
+# -- Compiling module ipm_distributed_sdpram_v1_3_udp_shift_register
+# -- Compiling module ipm_distributed_shiftregister_v1_4_udp_shift_register
+# -- Compiling module udp_shift_register
+# -- Compiling module ipm2l_sdpram_v1_10_icmp_rx_ram_8_256
+# -- Compiling module icmp_rx_ram_8_256
+# -- Compiling module ipm2l_mult_v1_3_complex_multiply
+# -- Compiling module complex_multiply
+# -- Compiling module ipm2l_apm_data_pipeline
+# -- Compiling module ipm2l_apm_distributed_sdpram
+# -- Compiling module ipm2l_apm_distributed_shiftregister
+# -- Compiling module FIR_Decimator128
+# -- Compiling module ipsxe_fir_core_v1_2_FIR_Decimator128
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(52): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(56): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(58): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(60): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(62): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(64): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(66): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(68): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(70): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(72): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(74): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(76): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(78): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(80): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(82): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(84): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(86): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(88): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(90): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(92): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(94): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(96): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(98): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(100): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(102): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(104): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(106): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(108): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(110): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(112): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(114): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(116): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(118): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(120): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(122): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(124): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(126): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(128): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(130): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(132): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(134): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(136): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(138): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(140): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(142): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(144): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(146): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(148): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(150): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(152): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(154): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(156): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(158): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(160): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(162): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(164): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(166): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(168): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(170): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(172): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(174): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(176): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(178): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(180): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(31): The appropriate key has not been specified
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(31): syntax error in protected region.
+# -- Compiling module ipsxe_fir_data_pipeline
+# ** Error: C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(31): syntax error in protected region.
+# -- Compiling module ipsxe_fir_distributed_sdpram
+# -- Compiling module ipsxe_fir_distributed_shiftregister
+# -- Compiling module tb_nco_cordic
+# ** Warning: C:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v(7): (vlog-2275) 'complex_multiply' already exists and will be overwritten.
+# 
+# -- Compiling module complex_multiply
+# -- Compiling module tb_real_to_complex_mixer_out44
+# -- Compiling module tb_phase_diff
+# ** Error: D:/modeltech64_10.1c/win64/vlog failed.
+# Error in macro ./run_behav_compile.tcl line 116
+# D:/modeltech64_10.1c/win64/vlog failed.
+#     while executing
+# "vlog -work work   \
+# "C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v" \
+# "C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v" \
+# "C:/Users/lhx/Desktop..."
+# do {run_behav_simulate.tcl} 
+# vsim -L work -L usim -L adc_e2 -L ddc_e2 -L dll_e2 -L hsstlp_lane -L hsstlp_pll -L iolhr_dft -L ipal_e1 -L ipal_e2 -L iserdes_e2 -L oserdes_e2 -L pciegen2 -novopt tb_phase_diff usim.GTP_GRS 
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.tb_phase_diff
+# Loading work.tb_phase_diff
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.phase_diff
+# Loading work.phase_diff
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.nco_cordic
+# Loading work.nco_cordic
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.cordic_sin_cos
+# Loading work.cordic_sin_cos
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v(51): Instantiation of 'real_to_complex_mixer' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v(70): Instantiation of 'real_to_complex_mixer' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.FIR_Decimator128
+# Loading work.FIR_Decimator128
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.ipsxe_fir_core_v1_2_FIR_Decimator128
+# Loading work.ipsxe_fir_core_v1_2_FIR_Decimator128
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(12367): Instantiation of 'ipsxe_fir_polyphase_decimator_top_v1_2' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut/FIR_Decimator128_I1/u_ipsxe_fir_core_v1_2_FIR_Decimator128
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(12367): Instantiation of 'ipsxe_fir_polyphase_decimator_top_v1_2' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut/FIR_Decimator128_Q1/u_ipsxe_fir_core_v1_2_FIR_Decimator128
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(12367): Instantiation of 'ipsxe_fir_polyphase_decimator_top_v1_2' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut/FIR_Decimator128_I2/u_ipsxe_fir_core_v1_2_FIR_Decimator128
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# ** Error: (vsim-3033) C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(12367): Instantiation of 'ipsxe_fir_polyphase_decimator_top_v1_2' failed. The design unit was not found.
+# 
+#         Region: /tb_phase_diff/dut/FIR_Decimator128_Q2/u_ipsxe_fir_core_v1_2_FIR_Decimator128
+#         Searched libraries:
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/usim
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/adc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ddc_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/dll_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_lane
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/hsstlp_pll
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iolhr_dft
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e1
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/ipal_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/iserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/oserdes_e2
+#             E:/pango/PDS_2022.2-SP6.4/compiled_library/pciegen2
+#             C:/Users/lhx/Desktop/lan_osc/sim/behav/work
+# Refreshing C:/Users/lhx/Desktop/lan_osc/sim/behav/work.cordic_amplitude_angle
+# Loading work.cordic_amplitude_angle
+# Loading usim.GTP_GRS
+# Error loading design
+# Error: Error loading design 
+#        Pausing macro execution 
+# MACRO ./run_behav_simulate.tcl PAUSED at line 6

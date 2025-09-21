@@ -1,0 +1,1347 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\lhx\Desktop\lan_osc\sim\behav
+vadc_base_drive
+IH9^blJU3AFMkbij2j95V?3
+VG@lKah4K2]3050CCR:FXn2
+Z1 dC:\Users\lhx\Desktop\lan_osc\sim\behav
+Z2 w1756297612
+8C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v
+L0 1
+Z3 OL;L;10.1c;51
+r1
+31
+Z4 !s108 1757761868.855000
+Z5 !s107 C:/Users/lhx/Desktop/lan_osc/source/tb_phase_diff.v|C:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v|C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_data_pipeline.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v|C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v|C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/rtl/ipm2l_sdpram_v1_10_FFTspring_display_ram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_rom_v1_8_colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_rom_v1_8_COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sdpram/ipsxe_fft_distram_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_sdpram_v1_2.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_shiftregister_v1_3.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/ipsxe_fft_distram_sreg.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_36k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_18k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/ipsxe_fft_drm_sdpram_36k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/ipsxe_fft_drm_sdpram_18k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/synplify/ipsxe_fft_core_v1_1_vpAll.vp|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/FFT_512.v|C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v|C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_cfg_pll/hdmi_cfg_pll.v|C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_rom_v1_8_rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_rom_v1_8_LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v|C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v|C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v|C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v|C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v|C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v|C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v|C:/Users/lhx/Desktop/lan_osc/source/FS_datatodisplay.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms7210_ctl.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms72xx_ctl.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/iic_dri.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/hdmi_loop.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v|C:/Users/lhx/Desktop/lan_osc/source/osc_top.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_tx.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v|C:/Users/lhx/Desktop/lan_osc/source/dds/key_debounce.v|C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v|C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v|
+Z6 !s90 -reportprogress|300|-work|work|C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v|C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v|C:/Users/lhx/Desktop/lan_osc/source/dds/key_debounce.v|C:/Users/lhx/Desktop/lan_osc/source/adc_drive/adc_base_drive.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_rx.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v|C:/Users/lhx/Desktop/lan_osc/source/uart/uart_tx.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v|C:/Users/lhx/Desktop/lan_osc/source/osc_top.v|C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/hdmi_loop.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/iic_dri.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms72xx_ctl.v|C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms7210_ctl.v|C:/Users/lhx/Desktop/lan_osc/source/FS_datatodisplay.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v|C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v|C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v|C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v|C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v|C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v|C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v|C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_rom_v1_8_LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_spram_v1_8_LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_rom_v1_8_rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_spram_v1_8_rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.v|C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.v|C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_cfg_pll/hdmi_cfg_pll.v|C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/FFT_512.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/synplify/ipsxe_fft_core_v1_1_vpAll.vp|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/ipsxe_fft_drm_sdpram_18k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/ipsxe_fft_drm_sdpram_36k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_18k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_36k.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/ipsxe_fft_distram_sreg.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_shiftregister_v1_3.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_sdpram_v1_2.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sdpram/ipsxe_fft_distram_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_rom_v1_8_COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_spram_v1_8_COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/COLORMAP_PIC_ROM.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_rom_v1_8_colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_spram_v1_8_colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/colormap_table_rom.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/rtl/ipm2l_sdpram_v1_10_FFTspring_display_ram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v|C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v|C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_data_pipeline.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_sdpram.v|C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v|C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v|C:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v|C:/Users/lhx/Desktop/lan_osc/source/tb_phase_diff.v|
+Z7 o-work work -L mtiAvm -L mtiOvm -L mtiUvm -L mtiUPF
+!i10b 1
+!s100 InzTDACO=mRO95C=W0maP0
+!s85 0
+vadc_base_pll
+IfckYN?:LmmXJ?gOiKkYVJ1
+VTK3a3Bh?hJghm5h2iL;8N1
+R1
+w1756297605
+8C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 G@nlTIRInOG;Qn[`=C=IZ2
+!s85 0
+vadc_data_send_to_display
+IL=3ZN5j@e1oWNJ]L?oOSb0
+VkM;I?^DY9=6cGLXnHZDDN0
+R1
+R2
+8C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v
+FC:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v
+L0 4
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 AKSX<M]UAF3APX635oMj00
+!s85 0
+varp_cache
+I=2FI>D[[0jgnKQ@]@Ah5E0
+VTl=?638?B5Id=7UY248h:3
+R1
+w1646928902
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v
+L0 22
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 QUencWmM]6OKCY;kTP_1Q0
+!s85 0
+varp_mac_top
+Ia1:^zTSj0K0FZ@zNQ:h_=0
+V@^CA511_4HiJKzQ1>5U[K3
+R1
+w1647608646
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 mCf3ndQiLVb2gz@lSVSki3
+!s85 0
+varp_rx
+IcM^Ve__h?BZ[IWLPnJa[f2
+VM[Y^EdV[;`K_dHcfe=ebC0
+R1
+w1679038218
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 iNQVRJA:^5Wol4oMMVCRE1
+!s85 0
+varp_tx
+IBYQMAJT;FD<hoQUYmoX`J0
+ViFA>XXFe=Di76IDLFm]hb2
+R1
+w1647532514
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v
+L0 22
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 19AZ50bPWT2e30:5G0fea2
+!s85 0
+vCOLORMAP_PIC_ROM
+If7;:9eL7TRQ6bm]434DUV2
+VGYI_7[BP=kYFA5V?T[`6j0
+R1
+Z8 w1755936804
+8C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/COLORMAP_PIC_ROM.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/COLORMAP_PIC_ROM.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+n@c@o@l@o@r@m@a@p_@p@i@c_@r@o@m
+!i10b 1
+!s100 ZPXcX=ngPQSU2BG3U`HNh2
+!s85 0
+vcolormap_table_rom
+Ik]M30a^JTgkg4gj1Mz1<X2
+VLH35KODXIIK[n4b;;zj>I0
+R1
+Z9 w1755936793
+8C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/colormap_table_rom.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/colormap_table_rom.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 FEPjgeI>Cd6dKVQa[:3kS2
+!s85 0
+vcomplex_multiply
+IQ:h1X]CCc?2T]@LN@hV2N3
+V6cPOZn3Hz>NO_M>S?4eej2
+R1
+Z10 w1757427324
+Z11 8C:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v
+Z12 FC:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v
+L0 7
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 ?P`k9nR;fCNHO7>o8dYDF2
+!s85 0
+vcordic_amplitude_angle
+VS<C_mPI5B<=07Y@Ioeg;D3
+r1
+!s85 0
+31
+I7zRBA^kV7MP;i0[fC^W`h1
+R1
+w1729350741
+8C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v
+FC:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v
+L0 1
+R3
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 lHSJUgO4=i3ZY4mc[46R?1
+vcordic_sin_cos
+V=3OeQ?X3Oa3a886fO`XJN3
+r1
+31
+IJKgPXoSF>6m[:o5_GAGej1
+R1
+w1757306855
+8C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v
+FC:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v
+L0 1
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!i10b 1
+!s100 c=;4C9o0O0n]ANaD:1kSa3
+vcrc32_gen
+Id`iHe;1U1QhmjeKWcMhi70
+VkizRd_SO8Y40B;1KYUBgR0
+R1
+w1646469704
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v
+L0 22
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 eWXC7A5Oz6aCjgcY0=0ZU1
+!s85 0
+vda_wave_send
+I3acL;ZRclm^HBD8Sam<NP2
+V3Ffchc4QTObLb?>n>EOUX2
+R1
+w1755680094
+8C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v
+FC:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 aPJ3md1W<F_jRh1:Kj2dd1
+!s85 0
+vdds
+IAiO0kV2<BadoElB<l=F1K3
+VVLfV8]]<ONG?fBAZ?Qm2?0
+R1
+w1755577427
+8C:/Users/lhx/Desktop/lan_osc/source/dds/dds.v
+FC:/Users/lhx/Desktop/lan_osc/source/dds/dds.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 GSiK`IGMYCL75=`[VT>JI0
+!s85 0
+vdds_clk
+IgT@?H7ZeFkBE8TL=7RZ0U2
+VDO^8@68c2GZjW7_mdcloj0
+R1
+w1755936809
+8C:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/dds_clk/dds_clk.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 o8UA4P5R8Lm3NFb7>n_cN0
+!s85 0
+vdisplay_top
+I23_O=<RPbdj]Ha7P?f]6J3
+VQeaHadFf@kYoW1EfzTET70
+R1
+w1757499981
+8C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v
+FC:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v
+L0 1
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 cSUFGFGCBOOThjCJT^oHP2
+!s85 0
+veth_udp_test
+IJ2Y1ADzV2m?EdbdQLLZdW1
+V9Yo0@ID4bO7C2L9>Lblmh1
+R1
+w1756455701
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 DWJ8=NM5lfQZcjzdYn:iH1
+!s85 0
+vFFT_512
+IIGT[81mMzfFWJ0>cF`m>D2
+V@2:F8hD27=oSBPcXNP^A83
+R1
+w1755936796
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/FFT_512.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/FFT_512.v
+L0 13
+R3
+r1
+31
+R4
+R5
+R6
+R7
+n@f@f@t_512
+!i10b 1
+!s100 `lQi@[`>a@]4OWeYi34oQ1
+!s85 0
+vFFTspring_display_ram
+IGLdUgFg6`@51L21<@j;[I0
+VJF<>iX@hLJDd6QL1RWV`n3
+R1
+Z13 w1755936790
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+n@f@f@tspring_display_ram
+!i10b 1
+!s100 <TCaY3Eh0>3Roje`UB3]f2
+!s85 0
+vFIR_Decimator128
+VZTaTQ9G60?Z3=BRBlm`=A2
+r1
+31
+IBG@a5;KI62^6zSU7;b@oX3
+R1
+Z14 w1757755228
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v
+L0 17
+R3
+R4
+R5
+R6
+R7
+n@f@i@r_@decimator128
+!s85 0
+!i10b 1
+!s100 _Uco8onn^I4j8RK:8:_Ih2
+vFS_datatodisplay
+I^?eVI63^=^cGi:UbRJaU41
+VUOG:K>8`fX5ecF;A@0=2H0
+R1
+R2
+8C:/Users/lhx/Desktop/lan_osc/source/FS_datatodisplay.v
+FC:/Users/lhx/Desktop/lan_osc/source/FS_datatodisplay.v
+L0 7
+R3
+r1
+31
+R4
+R5
+R6
+R7
+n@f@s_datatodisplay
+!i10b 1
+!s100 eLj[MEmzHUOI_DcQS]dWh1
+!s85 0
+vhdmi_cfg_pll
+ILY<fh@fNjYWm[_i6_`loa0
+VAL:E0a:3ma[6?hMAeSC973
+R1
+w1755936776
+8C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_cfg_pll/hdmi_cfg_pll.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_cfg_pll/hdmi_cfg_pll.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 ?BO`[1bCMj2MG2`_8WFM:3
+!s85 0
+vhdmi_drive
+IZG8K4Zc1o63;aSNPjFE921
+VC?8XEXLJXj1iGOBo_0LzW1
+R1
+w1755679416
+8C:/Users/lhx/Desktop/lan_osc/source/hdmi/hdmi_loop.v
+FC:/Users/lhx/Desktop/lan_osc/source/hdmi/hdmi_loop.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 7bdmkTYc@5Rii5f_90OH>2
+!s85 0
+vhdmi_pll
+IO?95Wm^_]iG@C`@R0Q8MO1
+ViKYO:dcBhFK0<iRYcF_5S3
+R1
+w1755936770
+8C:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/hdmi_pll/hdmi_pll.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 ZjDKefR_fLV]<2;PWK=kI3
+!s85 0
+vicmp_rx_ram_8_256
+IX`gPXPMj0fl<H63C=Oknb0
+VlVIDWJ`dbY_bLaBNZDL170
+R1
+Z15 w1756444141
+8C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 @;JXL7AnBnQj8ZCSTE>P=0
+!s85 0
+viic_dri
+I^CM25WfcIe2cm7f?Rll8D3
+V?eg<7ozG4CG4D`^F95Z[z3
+R1
+w1676639664
+8C:/Users/lhx/Desktop/lan_osc/source/hdmi/iic_dri.v
+FC:/Users/lhx/Desktop/lan_osc/source/hdmi/iic_dri.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 E8]o;Hdc?T5ISoeF>KX:R1
+!s85 0
+vip_tx_mode
+I8TD6QV2;OcALi14H[iUNH1
+Vg[l=o:2>g^c1gMYKd<`1S2
+R1
+w1647571200
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 9>YgQVX@^Y`CfF9kS3i;g0
+!s85 0
+vipm2l_apm_data_pipeline
+I9NiiUFO]C^>fVRa5hYZKM2
+VgS5MM5m1?=`<74CHeUKJf1
+R1
+Z16 w1706635258
+8C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v
+L0 21
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 IFFN:`d:Y;Oi=6z<=hDDd1
+!s85 0
+vipm2l_apm_distributed_sdpram
+II4h216hU=]k<C4VLWW5i82
+V7CcUTLD[:63`Y1CAH@WD:2
+R1
+R16
+8C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v
+L0 22
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 kh`XkHk9Cdm8ID`[Pjgc>2
+!s85 0
+vipm2l_apm_distributed_shiftregister
+I79bBA_kz49gAQRWg_U`532
+V_mo?4Q`jTY64[kPin4[DQ0
+R1
+R16
+8C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v
+L0 21
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 V;22^97]eId7Obo]4e0kJ3
+!s85 0
+vipm2l_mult_v1_3_complex_multiply
+I6Sz1TUQK9[=5[jJ_DDmnZ2
+V^X;jI2d[GHD4^MAF@]m5Q2
+R1
+w1757419852
+8C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 :k0_e[bP5JzJM0B=nkjl=3
+!s85 0
+vipm2l_rom_v1_8_COLORMAP_PIC_ROM
+ILFQ]eHRWia]ZOXh9e4QHn3
+V1Xlm3b3NYg8ECIU:Z^AQo3
+R1
+R8
+8C:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_rom_v1_8_COLORMAP_PIC_ROM.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/COLORMAP_PIC_ROM/rtl/ipm2l_rom_v1_8_COLORMAP_PIC_ROM.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+nipm2l_rom_v1_8_@c@o@l@o@r@m@a@p_@p@i@c_@r@o@m
+!i10b 1
+!s100 P01jKmU]?^gVF4^G8WE=a2
+!s85 0
+vipm2l_rom_v1_8_colormap_table_rom
+IDIE=APgI<QXFg>I[X784K3
+V=X:A2D0?4kTmLdddIc<@K0
+R1
+R9
+8C:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_rom_v1_8_colormap_table_rom.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/colormap_table_rom/rtl/ipm2l_rom_v1_8_colormap_table_rom.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 56gPJP2>aYPGL?0eF56;]1
+!s85 0
+vipm2l_rom_v1_8_LOGO_ROM
+IfD@U]g3nGkX]5fk5E?[5E3
+VF59XKbX@[UWlDAlz3I<h30
+R1
+Z17 w1755936801
+8C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_rom_v1_8_LOGO_ROM.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/rtl/ipm2l_rom_v1_8_LOGO_ROM.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+nipm2l_rom_v1_8_@l@o@g@o_@r@o@m
+!i10b 1
+!s100 Bz7Km3K5d=ZjEHgk>YR2U1
+!s85 0
+vipm2l_rom_v1_8_rom_400x8b
+I]9U`Ef1QC]T_1:cKoMR;T2
+VD`_@J8Fhn[2z^:DDfQ1V`0
+R1
+Z18 w1755936811
+8C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_rom_v1_8_rom_400x8b.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rtl/ipm2l_rom_v1_8_rom_400x8b.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 lR<C<lWkDlelVeI1KMi>V0
+!s85 0
+vipm2l_sdpram_v1_10_FFTspring_display_ram
+I>6WeJgCNX?zm2C:;_Z6cH3
+VdgblUYEL[=RPQO2n<1QGD2
+R1
+R13
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/rtl/ipm2l_sdpram_v1_10_FFTspring_display_ram.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/rtl/ipm2l_sdpram_v1_10_FFTspring_display_ram.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+nipm2l_sdpram_v1_10_@f@f@tspring_display_ram
+!i10b 1
+!s100 ]73HzAzBO_V3M:kijTYZc0
+!s85 0
+vipm2l_sdpram_v1_10_icmp_rx_ram_8_256
+I0=JYLC3ea?dSUODMaW]]e3
+VV7`_eWK0KM]3`7jQ]7_dD3
+R1
+R15
+8C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 P[h:FcmmzXQ0IP5<if;n33
+!s85 0
+vipm2l_sdpram_v1_10_ram_adc_data_to_display
+IBI1MZY]3kQJnWD^nPJ08k2
+V6HJ8V@z0mmWX_;?M2SVVV3
+R1
+Z19 w1755936784
+8C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 @k99O`VlJHO<^SV5SOa2C0
+!s85 0
+vipm_distributed_sdpram_v1_3_udp_shift_register
+IBbY>mZ2l=L0fnWg09hE<a3
+Vz3g78A@a2:@E7VH1@W_Y>1
+R1
+Z20 w1756444045
+8C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 o4niddVd1=zfblkThAh]`2
+!s85 0
+vipm_distributed_shiftregister_v1_4_udp_shift_register
+I]`]`_cAcP7TdZ9nlE3DdT1
+VR^XZ3Kg?e7F;6I=EjzWK_0
+R1
+R20
+8C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 nidUKX<:boB;z^L;fcMa21
+!s85 0
+vipsxe_fft_distram_sdpram
+Iz7Nh0>Gm25Wio`Shd[GVQ3
+VNJ9mg`N__`@>VF=3h21DA0
+R1
+Z21 w1755573624
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sdpram/ipsxe_fft_distram_sdpram.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sdpram/ipsxe_fft_distram_sdpram.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 o7`]Z]P<Hh6IHoI;_]U1K0
+!s85 0
+vipsxe_fft_distram_sreg
+I;R=I75HHj]@Xzi=OB0fe@3
+VJ81OWM8S76PZ:iYPc:Q851
+R1
+R21
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/ipsxe_fft_distram_sreg.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/ipsxe_fft_distram_sreg.v
+L0 21
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 _mo>dR=ebPZ9^9W:NmE?23
+!s85 0
+vipsxe_fft_distributed_sdpram_v1_2
+IMjT0gJYNY6E=i3?DSgGLW3
+ViO7VI=NP<f[YQ::>AVjBm2
+R1
+R21
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_sdpram_v1_2.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_sdpram_v1_2.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 OI6U<gmCB5fzdI6X6U@Gl2
+!s85 0
+vipsxe_fft_distributed_shiftregister_v1_3
+IQ<Z]c:m9f_^H[DGLkfLSV2
+VjG4dJH>Bi[6?51F<A3Ghh2
+R1
+R21
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_shiftregister_v1_3.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/distram_sreg/rtl/ipsxe_fft_distributed_shiftregister_v1_3.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 W^KE^H?L5iI;ZYUHfXZaT2
+!s85 0
+vipsxe_fft_drm_sdpram_v1_6a_18k
+IZAAKKM[Kb^zO1>9MkZgm80
+V[LLRFUZfN@B9[bh]oeohN3
+R1
+R21
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_18k.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_18k.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 QnEKRNQ3iMVR?CdO[6YS[0
+!s85 0
+vipsxe_fft_drm_sdpram_v1_6a_36k
+IKDVWZESThAB[TZI9bJN7<0
+VG:fIbBLYOTj]eX<NaF>En1
+R1
+R21
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_36k.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FFT_512/rtl/drm_sdpram/rtl/ipsxe_fft_drm_sdpram_v1_6a_36k.v
+L0 20
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 HWXb1eh>U^k84JQ69:<;T3
+!s85 0
+vipsxe_fir_core_v1_2_FIR_Decimator128
+VXX_L_mRBeanAfXA9VXJ?90
+r1
+31
+I?Y:14S3e[Qmez:RFn?9A;2
+R1
+R14
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v
+L0 17
+R3
+R4
+R5
+R6
+R7
+nipsxe_fir_core_v1_2_@f@i@r_@decimator128
+!s85 0
+!i10b 1
+!s100 cJ>ULBT18K4oUO6BN8Feh2
+vipsxe_fir_distributed_shiftregister
+I1Rj:Ak8QM^U`I^G4nPzdI3
+Vz@cdiT;>ZUIhZb?9d;z_D2
+R1
+w1757223601
+8C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v
+L0 21
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 F1n::R40D`^kBPKOcjbco1
+!s85 0
+vkey_debounce
+IKQem4Di1>l=hezn7Jha`91
+VA8V^<b>k[a9E4PN2lP?b=2
+R1
+w1685604178
+8C:/Users/lhx/Desktop/lan_osc/source/dds/key_debounce.v
+FC:/Users/lhx/Desktop/lan_osc/source/dds/key_debounce.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 E>1W[fYG7KChA[aXg=^lP2
+!s85 0
+vLOGO_ROM
+IiNaRb0YC]HhS?7=j1G?E03
+V7MHVa90P_C;CC]^VNSdcf1
+R1
+R17
+8C:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/LOGO_ROM/LOGO_ROM.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+n@l@o@g@o_@r@o@m
+!i10b 1
+!s100 QOeNkL3Qn]<TkSBeC_WTF1
+!s85 0
+vmac_layer
+IQBf9i2VLPE7ITkURacA7g3
+VTo6:n?j0g]1[dGGF@`Sf[3
+R1
+w1646930292
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 eM[8Pn[UkQzmkD=j9fzo_1
+!s85 0
+vmac_rx
+ISo_3JF:lA3<F_^l4KoXk^1
+V?UGJWg:ZdTOL5Pm=agAH[2
+R1
+w1646933036
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 CV<`::j5c@LXT@S[<o?5`3
+!s85 0
+vmac_tx
+IN7jY9Pd2;QHZ;3PE7m=`D0
+VdAOi^oXbQk^DQmPPLoIA?1
+R1
+w1647537424
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 Q`@=TQWEdP=PAlzmkZFzU3
+!s85 0
+vmac_tx_mode
+Ic95jG[422A[Rl0=Kmd_0D3
+VEkWRM07ceIolazDoaE<Ke2
+R1
+w1647537378
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 6R@1]Ql0E<jF2c5G^EmJ32
+!s85 0
+vms7210_ctl
+I4D4bO^jNGlXYXb?jJbmA70
+VIl[T6W>aES=4k2kl1>eei0
+R1
+w1755748179
+8C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms7210_ctl.v
+FC:/Users/lhx/Desktop/lan_osc/source/hdmi/ms7210_ctl.v
+L0 22
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 6;@lN49W1`A@lMKBL@=gO1
+!s85 0
+vms72xx_ctl
+Im:Tc@L7bh4mV?<BW@e6hJ2
+VGRmm_cU0W29BV=[FU^J0Z2
+R1
+w1755596091
+8C:/Users/lhx/Desktop/lan_osc/source/hdmi/ms72xx_ctl.v
+FC:/Users/lhx/Desktop/lan_osc/source/hdmi/ms72xx_ctl.v
+L0 11
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 eX?MU<m<[iI=aRzgLKB]W3
+!s85 0
+vnco_cordic
+V0oIdKiUhEl0M6IQe=Y]QC0
+r1
+31
+I3G>=GTe]57lDO5;5kkJ1X2
+R1
+w1757742559
+8C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v
+FC:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v
+L0 4
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!i10b 1
+!s100 MgRY?8LM?Naf??^aUIP;:1
+vphase_diff
+V6joD5Vj?^iHS<CW[E9IKn2
+r1
+31
+IQ2>[K50PAm<Lj1S059bfH1
+R1
+w1757759319
+8C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v
+FC:/Users/lhx/Desktop/lan_osc/source/phase_diff.v
+L0 1
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!i10b 1
+!s100 ]YomeQgGiG4aoObo4hDiZ3
+vram_adc_data_to_display
+IkDB00jl<`<NZ^3lm1P3>32
+V:QZW72On3KRR8Wa1W0GfB0
+R1
+R19
+8C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 CmYALWg1C^G0m^N3ddMjl3
+!s85 0
+vref_clock
+I93c`hjK<LM;RniAIN`o_01
+V[zN_b9Z3Q^gOWj^A7FYUa3
+R1
+w1756443963
+8C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 WcL3ZZUP?jSG6z3@JT64z0
+!s85 0
+vrom_400x8b
+I=X7TUCY7d?^jD77mLGPgi2
+Vi]LC3GP93UKbjB@n:XA>l0
+R1
+R18
+8C:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/rom_400x8b/rom_400x8b.v
+L0 16
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 >e>cCCdCP2<T?h]XMNo4Z0
+!s85 0
+vsys_clk_gen
+I:hD75lL2Wbb_mI_Ye9<TN3
+Vb7h:2CM0[=z5`VQM5[Ydi0
+R1
+w1755936743
+8C:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/sys_clk_gen/sys_clk_gen.v
+L0 18
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 9em:mhk3^0GXL23B_ZoIb3
+!s85 0
+vtb_nco_cordic
+IK=S>2@^4E3hLZmZQQ[@:O0
+V57HB`LzgnV;aBOcPF9<3C2
+R1
+w1757313772
+8C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v
+FC:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v
+L0 3
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 ;Y_anGdd[>`m1S2@YCLgN3
+!s85 0
+vtb_phase_diff
+Vo9BE=8J725XC>>kSG05JC1
+r1
+31
+Ia22LPYjab1`04NeOQ6QcH0
+R1
+w1757760131
+8C:/Users/lhx/Desktop/lan_osc/source/tb_phase_diff.v
+FC:/Users/lhx/Desktop/lan_osc/source/tb_phase_diff.v
+L0 3
+R3
+R4
+R5
+R6
+R7
+!s85 0
+!i10b 1
+!s100 bLD_ImA^zH<WH]]k[bc;U0
+vtb_real_to_complex_mixer_out44
+I]^eoJQ_ZFNAgjO]_=1=NN0
+VNb4KS;Bbn_`Uz19@^1i<>0
+R1
+R10
+R11
+R12
+L0 46
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 S]<Q5S;NFlBR>S3JPLHi62
+!s85 0
+vuart_rx
+IUF=HnKZkY4dmC;niR_RmC1
+V;8=_JedmLNPTWN>i=UL`22
+R1
+Z22 w1729003816
+8C:/Users/lhx/Desktop/lan_osc/source/uart/uart_rx.v
+FC:/Users/lhx/Desktop/lan_osc/source/uart/uart_rx.v
+L0 1
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 eQeA1N5z2@gDBbRmZHRl42
+!s85 0
+vuart_tx
+I9?bm<LgFFK`KzNOkD0SAj1
+V@Kno7jon7`Kc7S?@Mz<j12
+R1
+R22
+8C:/Users/lhx/Desktop/lan_osc/source/uart/uart_tx.v
+FC:/Users/lhx/Desktop/lan_osc/source/uart/uart_tx.v
+L0 1
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 EzCNi9zJC`1^1z@[3kKig0
+!s85 0
+vudp_ip_mac_top
+IY^5d2dfkbYjLGcF>XRgK@1
+VLDh5UHzWJ6D9coiSfTlJ:1
+R1
+w1693919050
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 MA_9<D1LkCo>az=CfThTW2
+!s85 0
+vudp_layer
+IZeHUeWEN]B97L0KaKDVao1
+VhzKUKPCI3AJ4^JeZMUHZV3
+R1
+w1647530540
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 X][_dULBljM?Q2>ZFETj13
+!s85 0
+vudp_rx
+I64OJbZ0[n2h;^F2V=X9Qa0
+Vhd?l8heJOT]Q73[zg6Xej1
+R1
+w1647531126
+8C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v
+FC:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v
+L0 23
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 faVVF9?e0@DnV6RCI^;i^3
+!s85 0
+vudp_shift_register
+IDMaic;Y5?RMT?[UWYP0]i2
+VAAXFRZHmzlogkEL>l2<><2
+R1
+R20
+8C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v
+FC:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v
+L0 19
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 ZD]?Y2TLU@mSgd=`jLJ5O3
+!s85 0
+vvideo_driver
+IN^PX:cKlJWTDDeF14MWfE2
+VP<DjIYPzAoEkl6I]K9`iH2
+R1
+w1696590245
+8C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v
+FC:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v
+L0 24
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 O6bCL98IHX5L^OXQFj7RM2
+!s85 0
+vwave_preprocessing
+IY^OKmfb68_o^;@6mYTbNU0
+V=E;c6FE6n8QD^J[7`1KBE0
+R1
+w1755748517
+8C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v
+FC:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v
+L0 10
+R3
+r1
+31
+R4
+R5
+R6
+R7
+!i10b 1
+!s100 KldJ`4Dm65Yhb<;lOSXI[3
+!s85 0

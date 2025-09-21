@@ -78,6 +78,118 @@
             <data>Verilog</data>
         </row>
         <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v</data>
+            <data>Verilog</data>
+        </row>
+        <row>
             <data>C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.idf</data>
             <data>IP</data>
         </row>
@@ -125,6 +237,26 @@
             <data>C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.idf</data>
             <data>IP</data>
         </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.idf</data>
+            <data>IP</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.idf</data>
+            <data>IP</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.idf</data>
+            <data>IP</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.idf</data>
+            <data>IP</data>
+        </row>
+        <row>
+            <data>C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.idf</data>
+            <data>IP</data>
+        </row>
     </table>
     <table id="compile_runtime" title="Compile Runtime &amp; Memory" column_number="7">
         <column_headers>
@@ -137,10 +269,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:0m:4s</data>
-            <data>0h:0m:4s</data>
-            <data>0h:0m:10s</data>
-            <data>249</data>
+            <data>0h:0m:5s</data>
+            <data>0h:0m:5s</data>
+            <data>0h:0m:14s</data>
+            <data>312</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -149,7 +281,7 @@
     <table id="compile_messages" title="Compile Messages" column_number="1">
         <column_headers/>
         <row>
-            <data message="4">Enable Verilog2k features and keywords</data>
+            <data message="4">Enable SystemVerilog features and keywords</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/dds/da_wave_send.v</data>
@@ -197,7 +329,7 @@
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v</data>
         </row>
         <row>
-            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 4)] Analyzing module adc_data_send_to_display (library work)</data>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 2)] Analyzing module adc_data_send_to_display_core (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v</data>
@@ -258,6 +390,219 @@
         </row>
         <row>
             <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/FS_datatodisplay.v(line number: 7)] Analyzing module FS_datatodisplay (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_cache.v(line number: 22)] Analyzing module arp_cache (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_mac_top.v(line number: 23)] Analyzing module arp_mac_top (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_rx.v(line number: 23)] Analyzing module arp_rx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/arp_tx.v(line number: 22)] Analyzing module arp_tx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/crc32_gen.v(line number: 22)] Analyzing module crc32_gen (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 23)] Analyzing module eth_udp_test (library work)</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 64)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 65)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 66)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 67)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 68)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 69)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 70)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 71)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 72)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2006: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/eth_udp_test.v(line number: 73)] Ansi_parameter force parameter in body to localparam</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/icmp.v(line number: 23)] Analyzing module icmp (library work)</data>
+        </row>
+        <row>
+            <data message="4">Found Verilog include file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh</data>
+        </row>
+        <row>
+            <data message="5">Public-4030: File 'C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh' has been added. It is skipped.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_layer.v(line number: 23)] Analyzing module ip_layer (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_rx.v(line number: 23)] Analyzing module ip_rx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Found Verilog include file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh</data>
+        </row>
+        <row>
+            <data message="5">Public-4030: File 'C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh' has been added. It is skipped.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx.v(line number: 23)] Analyzing module ip_tx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Found Verilog include file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh</data>
+        </row>
+        <row>
+            <data message="5">Public-4030: File 'C:/Users/lhx/Desktop/lan_osc/source/adc_eth/check_sum.vh' has been added. It is skipped.</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ip_tx_mode.v(line number: 23)] Analyzing module ip_tx_mode (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_layer.v(line number: 23)] Analyzing module mac_layer (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_rx.v(line number: 23)] Analyzing module mac_rx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx.v(line number: 23)] Analyzing module mac_tx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/mac_tx_mode.v(line number: 23)] Analyzing module mac_tx_mode (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/rgmii_interface.v(line number: 5)] Analyzing module rgmii_interface (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_ip_mac_top.v(line number: 23)] Analyzing module udp_ip_mac_top (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_layer.v(line number: 23)] Analyzing module udp_layer (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_rx.v(line number: 23)] Analyzing module udp_rx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/udp_tx.v(line number: 23)] Analyzing module udp_tx (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/adc_eth/ethernet_test.v(line number: 23)] Analyzing module ethernet_test (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v(line number: 1)] Analyzing module cordic_amplitude_angle (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v(line number: 1)] Analyzing module cordic_sin_cos (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v(line number: 4)] Analyzing module nco_cordic (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v(line number: 4)] Analyzing module real_to_complex_mixer (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v(line number: 1)] Analyzing module phase_diff (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v(line number: 4)] Analyzing module trigger_detector (library work)</data>
         </row>
         <row>
             <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/adc_base_pll/adc_base_pll.v</data>
@@ -1676,6 +2021,288 @@
             <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FFTspring_display_ram/FFTspring_display_ram.v(line number: 16)] Analyzing module FFTspring_display_ram (library work)</data>
         </row>
         <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/ref_clock/ref_clock.v(line number: 18)] Analyzing module ref_clock (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v(line number: 20)] Analyzing module ipm_distributed_sdpram_v1_3_udp_shift_register (library work)</data>
+        </row>
+        <row>
+            <data message="4">[C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_sdpram_v1_3_udp_shift_register.v(line number: 29)] Convert attribute name from syn_ramstyle to PAP_RAM_STYLE</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/rtl/ipm_distributed_shiftregister_v1_4_udp_shift_register.v(line number: 19)] Analyzing module ipm_distributed_shiftregister_v1_4_udp_shift_register (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/udp_shift_register/udp_shift_register.v(line number: 19)] Analyzing module udp_shift_register (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 18)] Analyzing module ipm2l_sdpram_v1_10_icmp_rx_ram_8_256 (library work)</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 290)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 291)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 294)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 298)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 302)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 306)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 314)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 315)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 318)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 319)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 322)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 323)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 326)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 327)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 330)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 331)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 334)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 335)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 338)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 339)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 342)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 343)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 346)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 347)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 350)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 351)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 354)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 355)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 358)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 359)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 362)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 363)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 366)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 367)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 371)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 372)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 375)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 376)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 380)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 381)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 386)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 387)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 390)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 391)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 396)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/rtl/ipm2l_sdpram_v1_10_icmp_rx_ram_8_256.v(line number: 397)] Ignore 'system task' $finish</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/icmp_rx_ram_8_256/icmp_rx_ram_8_256.v(line number: 16)] Analyzing module icmp_rx_ram_8_256 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v(line number: 20)] Analyzing module ipm2l_mult_v1_3_complex_multiply (library work)</data>
+        </row>
+        <row>
+            <data message="5">Verilog-2008: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_mult_v1_3_complex_multiply.v(line number: 171)] Ignore 'system task' $display</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.v(line number: 17)] Analyzing module complex_multiply (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_data_pipeline.v(line number: 21)] Analyzing module ipm2l_apm_data_pipeline (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v(line number: 22)] Analyzing module ipm2l_apm_distributed_sdpram (library work)</data>
+        </row>
+        <row>
+            <data message="4">[C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_sdpram.v(line number: 31)] Convert attribute name from syn_ramstyle to PAP_RAM_STYLE</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/rtl/ipm2l_apm_data_pipeline/ipm2l_apm_distributed_shiftregister.v(line number: 21)] Analyzing module ipm2l_apm_distributed_shiftregister (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.v(line number: 17)] Analyzing module FIR_Decimator128 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(line number: 17)] Analyzing module ipsxe_fir_core_v1_2_FIR_Decimator128 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 9481)] Analyzing module ipsxe_fir_half_band_asymmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 29054)] Analyzing module ipsxe_fir_half_band_symmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 50351)] Analyzing module ipsxe_fir_half_band_top_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 72954)] Analyzing module ipsxe_fir_polyphase_decimator_asymmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 93847)] Analyzing module ipsxe_fir_polyphase_decimator_symmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 115854)] Analyzing module ipsxe_fir_polyphase_decimator_top_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 137460)] Analyzing module ipsxe_fir_polyphase_interpolator_asymmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 154561)] Analyzing module ipsxe_fir_polyphase_interpolator_top_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 171998)] Analyzing module ipsxe_fir_single_rate_asymmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 192065)] Analyzing module ipsxe_fir_single_rate_symmetric_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/synplify/ipsxe_fir_core_v1_2_vpAll.vp(line number: 214024)] Analyzing module ipsxe_fir_single_rate_top_v1_2 (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_data_pipeline.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_data_pipeline.v(line number: 21)] Analyzing module ipsxe_fir_data_pipeline (library work)</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_sdpram.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_sdpram.v(line number: 22)] Analyzing module ipsxe_fir_distributed_sdpram (library work)</data>
+        </row>
+        <row>
+            <data message="4">[C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_sdpram.v(line number: 31)] Convert attribute name from syn_ramstyle to PAP_RAM_STYLE</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0001: Analyzing file C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0002: [C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/rtl/ipsxe_fir_data_pipeline/ipsxe_fir_distributed_shiftregister.v(line number: 21)] Analyzing module ipsxe_fir_distributed_shiftregister (library work)</data>
+        </row>
+        <row>
             <data message="4">Module &quot;osc_top&quot; is set as top module.</data>
         </row>
         <row>
@@ -1819,21 +2446,35 @@
     DATA_BYTE = 2'b01</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 117)] Elaborating instance adc_data_send_to_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 114)] Elaborating instance u_trigger_detector</data>
         </row>
         <row>
-            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 4)] Elaborating module adc_data_send_to_display</data>
+            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v(line number: 4)] Elaborating module trigger_detector</data>
         </row>
         <row>
-            <data message="4">Module instance {osc_top/display_top_m0/adc_data_send_to_display_m0} parameter value:
+            <data message="4">Module instance {osc_top/display_top_m0/u_trigger_detector} parameter value:
+    DATA_W = 32'b00000000000000000000000000001100
+    TRIG_HYST = 32'b00000000000000000000000000000100
+    TRIG_DEBOUNCE = 32'b00000000000000000000000000000100
+    SUPPRESS_CYCLES = 32'b00000000000000000000000000001000
+    CONFIRM_CYCLES = 32'b00000000000000000000000000000100
+    NOISE_THRESHOLD = 32'b00000000000000000000000000001000
+    TRIGGER_DEPTH = 32'b00000000000000000000000010000000</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 130)] Elaborating instance u_adc_core</data>
+        </row>
+        <row>
+            <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 2)] Elaborating module adc_data_send_to_display_core</data>
+        </row>
+        <row>
+            <data message="4">Module instance {osc_top/display_top_m0/u_adc_core} parameter value:
     DATA_W = 32'b00000000000000000000000000001100
     COLUMNS = 32'b00000000000000000000010000000000
-    RAM_OUTPUT_LATENCY = 32'b00000000000000000000000000000001
-    TRIG_HYST = 32'b00000000000000000000000000000000
-    TRIG_DEBOUNCE = 32'b00000000000000000000000000000001</data>
+    RAM_OUTPUT_LATENCY = 32'b00000000000000000000000000000001</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 568)] Elaborating instance ram_adc_data_to_display_ch1</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 416)] Elaborating instance ram_adc_data_to_display_ch1</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v(line number: 16)] Elaborating module ram_adc_data_to_display</data>
@@ -1845,7 +2486,7 @@
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 18)] Elaborating module ipm2l_sdpram_v1_10_ram_adc_data_to_display</data>
         </row>
         <row>
-            <data message="4">Module instance {osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display} parameter value:
+            <data message="4">Module instance {osc_top/display_top_m0/u_adc_core/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display} parameter value:
     c_CAS_MODE = 36K
     c_WR_ADDR_WIDTH = 32'b00000000000000000000000000001011
     c_WR_DATA_WIDTH = 32'b00000000000000000000000000011000
@@ -1924,16 +2565,16 @@
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Elaborating instance U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/u_adc_core/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/u_adc_core/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[0].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_SBITERR in module instance osc_top/display_top_m0/u_adc_core/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/adc_data_send_to_display_m0/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 871)] Give initial value 0 for the no drive pin INJECT_DBITERR in module instance osc_top/display_top_m0/u_adc_core/ram_adc_data_to_display_ch1/U_ipm2l_sdpram_ram_adc_data_to_display.ADDR_LOOP[0].DATA_LOOP[1].U_GTP_DRM36K_E1</data>
         </row>
         <row>
             <data message="5">Verilog-2020: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 780)] Net DA_bus[8] in ipm2l_sdpram_v1_10_ram_adc_data_to_display(original module ipm2l_sdpram_v1_10_ram_adc_data_to_display) does not have a driver, tie it to 0</data>
@@ -2176,34 +2817,28 @@
             <data message="5">Verilog-2020: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/rtl/ipm2l_sdpram_v1_10_ram_adc_data_to_display.v(line number: 781)] Net DB_bus[71] in ipm2l_sdpram_v1_10_ram_adc_data_to_display(original module ipm2l_sdpram_v1_10_ram_adc_data_to_display) does not have a driver, tie it to 0</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 580)] Elaborating instance ram_adc_data_to_display_ch2</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 428)] Elaborating instance ram_adc_data_to_display_ch2</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/ipcore/ram_adc_data_to_display/ram_adc_data_to_display.v(line number: 16)] Elaborating module ram_adc_data_to_display</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 568)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 416)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/u_adc_core.ram_adc_data_to_display_ch1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 568)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch1</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 416)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/u_adc_core.ram_adc_data_to_display_ch1</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 580)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch2</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 428)] Give initial value 0 for the no drive pin wr_rst in module instance osc_top/display_top_m0/u_adc_core.ram_adc_data_to_display_ch2</data>
         </row>
         <row>
-            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 580)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/adc_data_send_to_display_m0.ram_adc_data_to_display_ch2</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 428)] Give initial value 0 for the no drive pin rd_rst in module instance osc_top/display_top_m0/u_adc_core.ram_adc_data_to_display_ch2</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 114)] Width mismatch between port trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
+            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 126)] Width mismatch between port hdmi_x and signal bound to it for instantiated module adc_data_send_to_display_core</data>
         </row>
         <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 114)] Width mismatch between port auto_trig_en and signal bound to it for instantiated module adc_data_send_to_display</data>
-        </row>
-        <row>
-            <data message="5">Verilog-2019: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 114)] Width mismatch between port hdmi_x and signal bound to it for instantiated module adc_data_send_to_display</data>
-        </row>
-        <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 145)] Elaborating instance wave_preprocessing_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 157)] Elaborating instance wave_preprocessing_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/wave_preprocessing.v(line number: 10)] Elaborating module wave_preprocessing</data>
@@ -2213,7 +2848,7 @@
     DATA_W = 32'b00000000000000000000000000001100</data>
         </row>
         <row>
-            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 223)] Elaborating instance osc_ui_display_m0</data>
+            <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 191)] Elaborating instance osc_ui_display_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0003: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(line number: 5)] Elaborating module osc_ui_display</data>
@@ -8568,7 +9203,7 @@
             <data message="5">Verilog-2021: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/osc_ui_display.v(line number: 466)] Net char6_pixel_on.char_x_12 in osc_ui_display(original module osc_ui_display) does not have a driver, tie it to 0</data>
         </row>
         <row>
-            <data message="5">Verilog-2036: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 223)] Net FS_rgb connected to input port of module instance osc_top/display_top_m0.osc_ui_display_m0 has no driver, tie it to 0</data>
+            <data message="5">Verilog-2023: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/display_top.v(line number: 191)] Give initial value 0 for the no drive pin FS_rgb in module instance osc_top/display_top_m0.osc_ui_display_m0</data>
         </row>
         <row>
             <data message="4">Verilog-0004: [C:/Users/lhx/Desktop/lan_osc/source/osc_top.v(line number: 130)] Elaborating instance dds_m0</data>
@@ -8784,46 +9419,46 @@
             <data message="5">Sdm-2014: [C:/Users/lhx/Desktop/lan_osc/source/uart/uart_test.v(line number: 12)] Feedback mux created for signal 'gain_offset_change'. It is possible a async set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value. </data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[31] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v(line number: 67)] Removed register node display_top_m0/u_trigger_detector/init_counter[7] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[30] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v(line number: 67)] Removed register node display_top_m0/u_trigger_detector/init_counter[6] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[29] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[31] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[28] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[30] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[27] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[29] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[26] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[28] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[25] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[27] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[24] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[26] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[23] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[25] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[22] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[24] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[21] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[23] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 147)] Removed register node display_top_m0/adc_data_send_to_display_m0/since_idle_cnt[20] that is stuck at constant 0.</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[22] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="4">Removed inst trigger_level_reg_prev that is redundant to lvl_cur[11:0].</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[21] that is stuck at constant 0.</data>
         </row>
         <row>
-            <data message="4">Removed inst low_thr that is redundant to high_thr[11:0].</data>
+            <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/adc_data_send_to_display.v(line number: 113)] Removed register node display_top_m0/u_adc_core/since_idle_cnt[20] that is stuck at constant 0.</data>
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v(line number: 75)] Removed register node display_top_m0/u_video_driver/cnt_h[11] that is stuck at constant 0.</data>
@@ -8833,9 +9468,6 @@
         </row>
         <row>
             <data message="5">Sdm-2000: [C:/Users/lhx/Desktop/lan_osc/source/ui_display/video_driver.v(line number: 75)] Removed register node display_top_m0/u_video_driver/cnt_v[10] that is stuck at constant 0.</data>
-        </row>
-        <row>
-            <data message="4">Removed inst prev_sample2_valid that is redundant to prev_sample1_valid.</data>
         </row>
         <row>
             <data message="4">FSM sample_div_in_fsm[31:0] inferred.</data>
@@ -9419,6 +10051,27 @@
         <row>
             <data message="5">Loop was found during constant probe.</data>
         </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
+        <row>
+            <data message="5">Loop was found during constant probe.</data>
+        </row>
     </table>
     <general_container id="compile_settings">
         <table_container>
@@ -9447,7 +10100,7 @@
                     </column_headers>
                     <row>
                         <data>SystemVerilog</data>
-                        <data>false</data>
+                        <data>true</data>
                     </row>
                     <row>
                         <data>Allow Duplicate Modules</data>

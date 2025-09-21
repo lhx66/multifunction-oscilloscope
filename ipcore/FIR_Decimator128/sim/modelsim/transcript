@@ -1,0 +1,157 @@
+# //  ModelSim SE-64 10.1c Jul 28 2012 
+# //
+# //  Copyright 1991-2012 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  THIS WORK CONTAINS TRADE SECRET AND PROPRIETARY INFORMATION
+# //  WHICH IS THE PROPERTY OF MENTOR GRAPHICS CORPORATION OR ITS
+# //  LICENSORS AND IS SUBJECT TO LICENSE TERMS.
+# //
+# do ipsxe_fir_onboard_top.do 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.1c Compiler 2012.07 Jul 27 2012
+# -- Compiling module GTP_APM_E2
+# -- Compiling module GTP_GRS
+# -- Compiling module FIR_Decimator128
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(52): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(54): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(56): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(58): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(60): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(62): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(64): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(66): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(68): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(70): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(72): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(74): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(76): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(78): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(80): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(82): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(84): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(86): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(88): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(90): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(92): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(94): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(96): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(98): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(100): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(102): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(104): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(106): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(108): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(110): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(112): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(114): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(116): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(118): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(120): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(122): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(124): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(126): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(128): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(130): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(132): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(134): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(136): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(138): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(140): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(142): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(144): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(146): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(148): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(150): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(152): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(154): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(156): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(158): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(160): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(162): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(164): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(166): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(168): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(170): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(172): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(174): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(176): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(178): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: ../../rtl/ipsxe_fir_core_v1_2_FIR_Decimator128.v(180): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# -- Compiling module ipsxe_fir_core_v1_2_FIR_Decimator128
+# -- Compiling module ipsxe_fir_distributed_shiftregister
+# -- Compiling module ipsxe_fir_distributed_sdpram
+# -- Compiling module ipsxe_fir_data_pipeline
+# -- Compiling module ipsxe_fir_onboard_top
+# -- Compiling module ipsxe_fir_frame_gen
+# -- Compiling module ipsxe_fir_frame_chk
+# -- Compiling module ipsxe_fir_cross_sync_v1_0
+# -- Compiling module ipsxe_fir_onboard_top_tb
+# 
+# Top level modules:
+# 	ipsxe_fir_onboard_top_tb

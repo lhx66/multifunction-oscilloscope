@@ -800,3 +800,329 @@ dev_map
 pnr 
 report_timing 
 gen_bit_stream 
+add_design "C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_amplitude_angle.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/cordic/cordic_sin_cos.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v"
+remove_design -force -verilog "C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v"
+add_simulation "C:/Users/lhx/Desktop/lan_osc/source/tb_nco_cordic.v"
+remove_design -force C:/Users/lhx/Desktop/lan_osc/ipcore/eth_txfifo/eth_txfifo.idf
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module nco_cordic
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module nco_cordic
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.idf
+remove_design -force C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.idf
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/complex_multiply/complex_multiply.idf
+add_design "C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v"
+add_simulation "C:/Users/lhx/Desktop/lan_osc/source/tb_real_to_complex_mixer.v"
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module real_to_complex_mixer
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module real_to_complex_mixer
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_decimator/FIR_decimator.idf
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module real_to_complex_mixer
+remove_design -force C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_decimator/FIR_decimator.idf
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module real_to_complex_mixer
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/FIR_Decimator128.idf
+add_design "C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v"
+add_simulation "C:/Users/lhx/Desktop/lan_osc/source/tb_phase_diff.v"
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module phase_diff
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+add_design "C:/Users/lhx/Desktop/lan_osc/source/ui_display/trigger_detector.v"
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+pnr 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/adder/adder.idf
+remove_design -force C:/Users/lhx/Desktop/lan_osc/ipcore/adder/adder.idf
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 

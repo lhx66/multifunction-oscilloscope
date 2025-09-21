@@ -5524,48 +5524,48 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>835</data>
+            <data>862</data>
             <data>30075</data>
             <data>3</data>
             <row>
                 <data>  FF</data>
-                <data>1165</data>
+                <data>1169</data>
                 <data>240600</data>
                 <data>1</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>2607</data>
+                <data>2599</data>
                 <data>120300</data>
                 <data>3</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>651</data>
+                <data>675</data>
                 <data>120300</data>
                 <data>1</data>
             </row>
         </row>
         <row>
             <data>Use of CLMS</data>
-            <data>215</data>
+            <data>229</data>
             <data>9875</data>
             <data>3</data>
             <row>
                 <data>  FF</data>
-                <data>334</data>
+                <data>304</data>
                 <data>79000</data>
                 <data>1</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>734</data>
+                <data>782</data>
                 <data>39500</data>
                 <data>2</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>171</data>
+                <data>177</data>
                 <data>39500</data>
                 <data>1</data>
             </row>
@@ -5620,15 +5620,15 @@
         </row>
         <row>
             <data>Use of HARD0</data>
-            <data>320</data>
+            <data>332</data>
             <data>25050</data>
             <data>2</data>
         </row>
         <row>
             <data>Use of HCKB</data>
-            <data>10</data>
+            <data>11</data>
             <data>120</data>
-            <data>9</data>
+            <data>10</data>
             <row>
                 <data> HCKB dataused</data>
                 <data>0</data>
@@ -5865,8 +5865,8 @@
         </column_headers>
         <row>
             <data>osc_top</data>
-            <data>2809</data>
-            <data>1499</data>
+            <data>2866</data>
+            <data>1473</data>
             <data>0</data>
             <data>0</data>
             <data>17</data>
@@ -5892,7 +5892,7 @@
             <row>
                 <data>adc_base_drive_m0</data>
                 <data>0</data>
-                <data>48</data>
+                <data>24</data>
                 <data>0</data>
                 <data>0</data>
                 <data>0</data>
@@ -5945,8 +5945,8 @@
             </row>
             <row>
                 <data>command_control_m0</data>
-                <data>271</data>
-                <data>289</data>
+                <data>267</data>
+                <data>292</data>
                 <data>0</data>
                 <data>0</data>
                 <data>0</data>
@@ -5971,7 +5971,7 @@
                 <data>0</data>
                 <row>
                     <data>uart_rx_inst</data>
-                    <data>40</data>
+                    <data>41</data>
                     <data>43</data>
                     <data>0</data>
                     <data>0</data>
@@ -6026,7 +6026,7 @@
             </row>
             <row>
                 <data>dds_m0</data>
-                <data>112</data>
+                <data>113</data>
                 <data>69</data>
                 <data>0</data>
                 <data>0</data>
@@ -6106,7 +6106,7 @@
                 </row>
                 <row>
                     <data>u_key_freq_debounce</data>
-                    <data>36</data>
+                    <data>37</data>
                     <data>23</data>
                     <data>0</data>
                     <data>0</data>
@@ -6242,8 +6242,8 @@
             </row>
             <row>
                 <data>display_top_m0</data>
-                <data>2426</data>
-                <data>1093</data>
+                <data>2486</data>
+                <data>1088</data>
                 <data>0</data>
                 <data>0</data>
                 <data>16.5</data>
@@ -6267,143 +6267,8 @@
                 <data>0</data>
                 <data>0</data>
                 <row>
-                    <data>adc_data_send_to_display_m0</data>
-                    <data>306</data>
-                    <data>437</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>4</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <data>0</data>
-                    <row>
-                        <data>ram_adc_data_to_display_ch1</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>2</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <row>
-                            <data>U_ipm2l_sdpram_ram_adc_data_to_display</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>2</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                        </row>
-                    </row>
-                    <row>
-                        <data>ram_adc_data_to_display_ch2</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>2</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <data>0</data>
-                        <row>
-                            <data>U_ipm2l_sdpram_ram_adc_data_to_display</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>2</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                            <data>0</data>
-                        </row>
-                    </row>
-                </row>
-                <row>
                     <data>osc_ui_display_m0</data>
-                    <data>1489</data>
+                    <data>1491</data>
                     <data>86</data>
                     <data>0</data>
                     <data>0</data>
@@ -6591,8 +6456,143 @@
                     </row>
                 </row>
                 <row>
+                    <data>u_adc_core</data>
+                    <data>265</data>
+                    <data>404</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>4</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <row>
+                        <data>ram_adc_data_to_display_ch1</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>2</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <row>
+                            <data>U_ipm2l_sdpram_ram_adc_data_to_display</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>2</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                        </row>
+                    </row>
+                    <row>
+                        <data>ram_adc_data_to_display_ch2</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>2</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <data>0</data>
+                        <row>
+                            <data>U_ipm2l_sdpram_ram_adc_data_to_display</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>2</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                            <data>0</data>
+                        </row>
+                    </row>
+                </row>
+                <row>
                     <data>u_hdmi_drive</data>
-                    <data>155</data>
+                    <data>153</data>
                     <data>168</data>
                     <data>0</data>
                     <data>0</data>
@@ -6645,7 +6645,7 @@
                     </row>
                     <row>
                         <data>ms72xx_ctl</data>
-                        <data>125</data>
+                        <data>123</data>
                         <data>127</data>
                         <data>0</data>
                         <data>0</data>
@@ -6671,7 +6671,7 @@
                         <data>0</data>
                         <row>
                             <data>U_ms7210_ctl</data>
-                            <data>74</data>
+                            <data>71</data>
                             <data>60</data>
                             <data>0</data>
                             <data>0</data>
@@ -6698,7 +6698,7 @@
                         </row>
                         <row>
                             <data>iic_dri_inst</data>
-                            <data>50</data>
+                            <data>51</data>
                             <data>64</data>
                             <data>0</data>
                             <data>0</data>
@@ -6739,6 +6739,33 @@
                     <data>0</data>
                     <data>0</data>
                     <data>1</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                </row>
+                <row>
+                    <data>u_trigger_detector</data>
+                    <data>101</data>
+                    <data>28</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
+                    <data>0</data>
                     <data>0</data>
                     <data>0</data>
                     <data>0</data>
@@ -6847,10 +6874,10 @@
             <data>RAM(GB)</data>
         </column_headers>
         <row>
-            <data>0h:1m:1s</data>
-            <data>0h:1m:10s</data>
-            <data>0h:1m:8s</data>
-            <data>3,052</data>
+            <data>0h:1m:24s</data>
+            <data>0h:1m:42s</data>
+            <data>0h:1m:31s</data>
+            <data>3,036</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -6937,16 +6964,25 @@
             <data message="4">Column Clock Check open.</data>
         </row>
         <row>
-            <data message="4">GP end with result: density(0.002377)</data>
+            <data message="4">GP end with result: density(0.000968)</data>
         </row>
         <row>
             <data message="4">Process macros using &quot;Global&quot;.</data>
         </row>
         <row>
-            <data message="4">GP end with result: density(0.000761)</data>
+            <data message="4">GP end with result: density(0.000318)</data>
         </row>
         <row>
-            <data message="4">LUT6D pack result: There are 809 LUT6 in collection, pack success:20</data>
+            <data message="4">LUT6D pack result: There are 694 LUT6 in collection, pack success:18</data>
+        </row>
+        <row>
+            <data message="4">Place-6001: Add the new FF instances CLMS_177_781(/FFAPP3/FF) CLMA_231_714(/FFAPP3/FF) replicated by the FF instance CLMA_201_714(/FFAPP1/FF) .</data>
+        </row>
+        <row>
+            <data message="5">Timing-4105: The worst slack of endpoint display_top_m0/u_trigger_detector/ch2_stable_cnt[2]/opit_0_inv_L6Q_perm/I2 of clock sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|adc_base_drive_m0/adc_base_pll_m0/u_gpll/CLKOUT1_Inferred is 107ps(fast corner), but required hold violation threshold is 200ps.</data>
+        </row>
+        <row>
+            <data message="6">STA-3017: There are 3 clock cross SRB paths do not meet the required hold violation threshold(200ps).</data>
         </row>
     </table>
     <general_container id="pnr_settings">
@@ -7220,7 +7256,7 @@
                     <data>clkbufg_0/gopclkbufg</data>
                     <data>USCM_383_930</data>
                     <data>ntclkbufg_0</data>
-                    <data>647</data>
+                    <data>649</data>
                     <data>0</data>
                     <data>sys_clk_gen_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT0</data>
@@ -7230,7 +7266,7 @@
                     <data>clkbufg_1/gopclkbufg</data>
                     <data>USCM_383_882</data>
                     <data>ntclkbufg_1</data>
-                    <data>283</data>
+                    <data>292</data>
                     <data>0</data>
                     <data>adc_base_drive_m0/adc_base_pll_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT1</data>
@@ -7250,7 +7286,7 @@
                     <data>clkbufg_3/gopclkbufg</data>
                     <data>USCM_383_888</data>
                     <data>ntclkbufg_3</data>
-                    <data>126</data>
+                    <data>125</data>
                     <data>0</data>
                     <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT0</data>
@@ -7297,10 +7333,10 @@
                     <data>adc_base_drive_m0/adc_base_pll_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_727_769</data>
                     <data>CLKIN2</data>
-                    <data>_GND562</data>
+                    <data>_GND548</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_562</data>
+                    <data>GND_548</data>
                     <data>Z</data>
                     <data>CLMA_717_792</data>
                 </row>
@@ -7319,10 +7355,10 @@
                     <data>dds_m0/dds_clk_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_7_463</data>
                     <data>CLKIN2</data>
-                    <data>_GND522</data>
+                    <data>_GND508</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_522</data>
+                    <data>GND_508</data>
                     <data>Z</data>
                     <data>CLMA_21_486</data>
                 </row>
@@ -7341,10 +7377,10 @@
                     <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_727_463</data>
                     <data>CLKIN2</data>
-                    <data>_GND552</data>
+                    <data>_GND538</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_552</data>
+                    <data>GND_538</data>
                     <data>Z</data>
                     <data>CLMA_717_486</data>
                 </row>
@@ -7363,10 +7399,10 @@
                     <data>display_top_m0/u_hdmi_pll/u_gpll/gpll_inst</data>
                     <data>GPLL_7_769</data>
                     <data>CLKIN2</data>
-                    <data>_GND532</data>
+                    <data>_GND518</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_532</data>
+                    <data>GND_518</data>
                     <data>Z</data>
                     <data>CLMA_21_792</data>
                 </row>
@@ -7385,10 +7421,10 @@
                     <data>sys_clk_gen_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_7_1381</data>
                     <data>CLKIN2</data>
-                    <data>_GND542</data>
+                    <data>_GND528</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_542</data>
+                    <data>GND_528</data>
                     <data>Z</data>
                     <data>CLMA_21_1404</data>
                 </row>
@@ -7397,7 +7433,7 @@
                     <data>GPLL_727_769</data>
                     <data>CLKOUT1</data>
                     <data>nt_adc_base_clk1</data>
-                    <data>283</data>
+                    <data>292</data>
                     <data>2</data>
                     <data> ... </data>
                     <data> ... </data>
@@ -7419,7 +7455,7 @@
                     <data>GPLL_727_463</data>
                     <data>CLKOUT0</data>
                     <data>display_top_m0/u_hdmi_drive/cfg_clk</data>
-                    <data>126</data>
+                    <data>125</data>
                     <data>0</data>
                     <data> ... </data>
                     <data> ... </data>
@@ -7441,7 +7477,7 @@
                     <data>GPLL_7_1381</data>
                     <data>CLKOUT0</data>
                     <data>sys_clk</data>
-                    <data>647</data>
+                    <data>649</data>
                     <data>4</data>
                     <data> ... </data>
                     <data> ... </data>

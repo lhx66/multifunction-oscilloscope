@@ -1,0 +1,75 @@
+# vsim -l vsim.log -novopt work.ipsxe_fir_onboard_top_tb 
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_onboard_top_tb
+# Loading work.ipsxe_fir_onboard_top_tb
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.GTP_GRS
+# Loading work.GTP_GRS
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_onboard_top
+# Loading work.ipsxe_fir_onboard_top
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_cross_sync_v1_0
+# Loading work.ipsxe_fir_cross_sync_v1_0
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.FIR_Decimator128
+# Loading work.FIR_Decimator128
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_core_v1_2_FIR_Decimator128
+# Loading work.ipsxe_fir_core_v1_2_FIR_Decimator128
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_frame_gen
+# Loading work.ipsxe_fir_frame_gen
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_frame_chk
+# Loading work.ipsxe_fir_frame_chk
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.GTP_APM_E2
+# Loading work.GTP_APM_E2
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_data_pipeline
+# Loading work.ipsxe_fir_data_pipeline
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_distributed_shiftregister
+# Loading work.ipsxe_fir_distributed_shiftregister
+# Refreshing C:/Users/lhx/Desktop/lan_osc/ipcore/FIR_Decimator128/sim/modelsim/work.ipsxe_fir_distributed_sdpram
+# Loading work.ipsxe_fir_distributed_sdpram
+# ** Warning: (vsim-WLF-5000) WLF file currently in use: vsim.wlf
+# 
+#           File in use by: lhx  Hostname: LAPTOP-E3CFACBD  ProcessID: 1308
+# 
+#           Attempting to use alternate WLF file "./wlftf2bide".
+# ** Warning: (vsim-WLF-5001) Could not open WLF file: vsim.wlf
+# 
+#           Using alternate file: ./wlftf2bide
+# 
+# Simulation Start...
+# Simulation is failed.
+# Simulation End...
+# ** Note: $finish    : ../../example_design/bench/ipsxe_fir_onboard_top_tb.v(37)
+#    Time: 1175 ns  Iteration: 0  Instance: /ipsxe_fir_onboard_top_tb
+# 1
+# Break in Module ipsxe_fir_onboard_top_tb at ../../example_design/bench/ipsxe_fir_onboard_top_tb.v line 37
+# Simulation Breakpoint: 1
+# Break in Module ipsxe_fir_onboard_top_tb at ../../example_design/bench/ipsxe_fir_onboard_top_tb.v line 37
+# MACRO ./ipsxe_fir_onboard_top.do PAUSED at line 10
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+# Causality operation skipped due to absense of debug database file
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run
+run

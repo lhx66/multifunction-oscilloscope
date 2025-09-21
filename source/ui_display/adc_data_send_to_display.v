@@ -1,26 +1,24 @@
 `timescale 1ns/100ps
-// ÐÞÕý°æ£ºÍ³Ò»ÔÚÊ±Ðò always ¿éÊ¹ÓÃ·Ç×èÈû¸³Öµ <=£¬²¢ÐÞ¸´ prev_sample_valid µÄµ¥Ò»Çý¶¯ÎÊÌâ¡£
-// ±£Áô´¥·¢Í¬²½¡¢ÖÍ»Ø¡¢È¥¶¶¡¢deferred trigger¡¢¶ÁÐ´ÎÕÊÖÓë¶Á²à flush µÄÂß¼­¡£
-module adc_data_send_to_display #(
+module adc_data_send_to_display_core #(
     parameter integer DATA_W = 12,
     parameter integer COLUMNS = 1024,
-    parameter integer RAM_OUTPUT_LATENCY = 1,
-    parameter integer TRIG_HYST = 0,          // ÖÍ»Ø (LSB)
-    parameter integer TRIG_DEBOUNCE = 1      // ·À¶¶: Á¬Ðø N ¸öÑùµãÂú×ã´¥·¢ÅÐ¶¨
+    parameter integer RAM_OUTPUT_LATENCY = 1
 )(
     input  wire                     sys_rst_n,
-    // Ð´Óò£¨ADC Ê±ÖÓÓò£©
+    // å†™åŸŸï¼ˆADC æ—¶é’ŸåŸŸï¼‰
     input  wire                     adc_clk,
     input  wire [DATA_W-1:0]        adc_sample_in1,
     input  wire [DATA_W-1:0]        adc_sample_in2,
     input  wire [31:0]              sample_div_in,
-    input  wire [DATA_W-1:0]        trigger_level_in, // Òì²½ÊäÈëµ½ adc_clk Óò
+    // trigger input from external trigger_detector (one-cycle pulse on adc_clk domain)
+    input  wire                     trig_asserted_in,
+    input  wire [DATA_W-1:0]        trigger_level_in, // kept for compatibility (not used by core)
     input  wire                     acq_mode,
-    input  wire                     trig_en,
-    input  wire                     edge_sel,       // 0 rising, 1 falling
+    input  wire                     trig_en,          // kept for interface parity
+    input  wire                     edge_sel,         // kept for interface parity
     input  wire                     auto_trig_en,
-    input  wire [1:0]               trig_mode,      // 00 ch1, 01 ch2, 10 any
-    // ¶ÁÓò£¨HDMI/ÏÔÊ¾Ê±ÖÓÓò£©
+    input  wire [1:0]               trig_mode,        // kept for interface parity
+    // è¯»åŸŸï¼ˆHDMI/æ˜¾ç¤ºæ—¶é’ŸåŸŸï¼‰
     input  wire                     dpram_rd_clk,
     input  wire [$clog2(COLUMNS)-1:0] hdmi_x,
     input  wire                     frame_start,
@@ -37,53 +35,21 @@ module adc_data_send_to_display #(
     localparam integer HDMI_X_W = $clog2(COLUMNS);
     localparam integer PACK_W = 2*DATA_W;
 
-    // ensure streak width at least 1
-    localparam integer TRIG_STREAK_W = ($clog2(TRIG_DEBOUNCE + 1) == 0) ? 1 : $clog2(TRIG_DEBOUNCE + 1);
-
-    // ---------- Ð´ÓòÐÅºÅ£¨Ä£¿é×÷ÓÃÓò£© ----------
+    // ---------- å†™åŸŸä¿¡å· ----------
     reg [DATA_W-1:0] cur_min1, cur_max1;
     reg [DATA_W-1:0] cur_min2, cur_max2;
     reg [31:0] sample_cnt;
     reg [31:0] sample_div_pending;
     reg [31:0] samples_per_bucket_eff;
 
-    // trigger_level Í¬²½¼Ä´æ
-    reg [DATA_W-1:0] trigger_level_reg;       // Í¬ adc_clk ÓòµÄ current level
-    reg [DATA_W-1:0] trigger_level_reg_prev;  // previous value for change detection
-    reg trigger_level_reg_valid;              // ±ê¼ÇÒÑ¾­ÎÈ¶¨¹ýÒ»´Î
-
     reg armed;
     reg write_bank;
     reg [HDMI_X_W-1:0] bucket_idx;
     reg [31:0] since_idle_cnt;
 
-    // prev samples for triggering:
-    reg [DATA_W-1:0] prev_sample1;
-    reg [DATA_W-1:0] prev_sample2;
-    reg prev_sample1_valid;
-    reg prev_sample2_valid;
-
-    // NEW: flag to request clearing prev_sample_valid (only set by trigger sync block)
-    reg prev_sample_valid_clear_flag;
-
     reg [PACK_W-1:0] packed_write_data_ch1;
     reg [PACK_W-1:0] packed_write_data_ch2;
     reg write_enable_pulse;
-
-    // deferred trigger (single-shot while req_pending)
-    reg deferred_trigger;
-
-    // trigger helper (module scope)
-    reg trig_detected;
-    reg [TRIG_STREAK_W-1:0] trig_streak1;
-    reg [TRIG_STREAK_W-1:0] trig_streak2;
-    reg trig_asserted; // final debounced assertion (one-cycle)
-
-    // temporaries used in trigger computation (moved to module scope to avoid in-always decl)
-    reg [DATA_W-1:0] low_thr;
-    reg [DATA_W-1:0] high_thr;
-    reg [DATA_W-1:0] lvl_cur;
-    reg [DATA_W-1:0] lvl_prev;
 
     // write registers
     reg [ADDR_W-1:0] write_idx_reg;
@@ -104,7 +70,7 @@ module adc_data_send_to_display #(
     reg ack_sync0_adc, ack_sync1_adc;
     reg ack_sync1_adc_prev;
 
-    // ---------- ¶ÁÓòÐÅºÅ (Ä£¿é×÷ÓÃÓò) ----------
+    // ---------- è¯»åŸŸä¿¡å· ----------
     wire [PACK_W-1:0] ram_q_ch1;
     wire [PACK_W-1:0] ram_q_ch2;
 
@@ -156,29 +122,7 @@ module adc_data_send_to_display #(
         end
     end
 
-    // ---------- trigger_level Í¬²½µ½ ADC Óò£¨Á½¼¶Í¬²½£© & ±ä»¯¼ì²â ----------
-    // NOTE: ²»Ö±½ÓÐ´ prev_sample*_valid£»¶øÊÇ²úÉú prev_sample_valid_clear_flag£¬ÓÉ²ÉÑù always Ê¹ÓÃ¸Ã±êÖ¾Çå valid
-    always @(posedge adc_clk or negedge sys_rst_n) begin
-        if (!sys_rst_n) begin
-            trigger_level_reg <= {DATA_W{1'b0}};
-            trigger_level_reg_prev <= {DATA_W{1'b0}};
-            trigger_level_reg_valid <= 1'b0;
-            prev_sample_valid_clear_flag <= 1'b0;
-        end else begin
-            trigger_level_reg_prev <= trigger_level_reg;
-            trigger_level_reg <= trigger_level_in;
-            if (trigger_level_reg_valid == 1'b0) trigger_level_reg_valid <= 1'b1;
-
-            // If trigger level changed, assert a one-cycle clear flag (sample block will clear valids)
-            if (trigger_level_reg != trigger_level_reg_prev) begin
-                prev_sample_valid_clear_flag <= 1'b1;
-            end else begin
-                prev_sample_valid_clear_flag <= 1'b0;
-            end
-        end
-    end
-
-    // ---------- Ð´Óò£º²ÉÑù/´¥·¢/¾ÛºÏ/Ð´ÈëÂß¼­(º¬ÖÍ»Ø+·À¶¶) ----------
+    // ---------- å†™åŸŸï¼šé‡‡æ ·/èšåˆ/å†™å…¥é€»è¾‘ï¼ˆè§¦å‘äº‹ä»¶æ¥è‡ª trig_asserted_inï¼‰ ----------
     integer kk;
     always @(posedge adc_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
@@ -193,11 +137,6 @@ module adc_data_send_to_display #(
             write_bank <= 1'b0;
             bucket_idx <= {HDMI_X_W{1'b0}};
             since_idle_cnt <= 32'd0;
-            prev_sample1 <= {DATA_W{1'b0}};
-            prev_sample2 <= {DATA_W{1'b0}};
-            prev_sample1_valid <= 1'b0;
-            prev_sample2_valid <= 1'b0;
-            deferred_trigger <= 1'b0;
 
             packed_write_data_ch1 <= {(PACK_W){1'b0}};
             packed_write_data_ch2 <= {(PACK_W){1'b0}};
@@ -215,105 +154,28 @@ module adc_data_send_to_display #(
             req_toggle_pending_adc <= 1'b0;
             req_bank_adc <= 1'b0;
             write_bank_for_capture <= 1'b0;
-
-            trig_detected <= 1'b0;
-            trig_streak1 <= {TRIG_STREAK_W{1'b0}};
-            trig_streak2 <= {TRIG_STREAK_W{1'b0}};
-            trig_asserted <= 1'b0;
-
-            // trigger temp regs init
-            low_thr <= {DATA_W{1'b0}};
-            high_thr <= {DATA_W{1'b0}};
-            lvl_cur <= {DATA_W{1'b0}};
-            lvl_prev <= {DATA_W{1'b0}};
         end else begin
             // config updates
             sample_div_pending <= sample_div_in;
             if (sample_cnt == 0) samples_per_bucket_eff <= clamp_sample_div(sample_div_pending);
             write_enable_pulse <= 1'b0;
-            trig_asserted <= 1'b0; // default
 
-            // ---------- trigger detection with hysteresis ----------
-            lvl_cur <= trigger_level_reg;
-            lvl_prev <= trigger_level_reg_prev;
-            if (TRIG_HYST == 0) begin
-                low_thr <= lvl_cur;
-                high_thr <= lvl_cur;
-            end else begin
-                if (lvl_cur > TRIG_HYST) low_thr <= lvl_cur - TRIG_HYST;
-                else low_thr <= {DATA_W{1'b0}};
-                // clamp high
-                if ((lvl_cur + TRIG_HYST) > {DATA_W{1'b1}}) high_thr <= {DATA_W{1'b1}};
-                else high_thr <= lvl_cur + TRIG_HYST;
-            end
-
-            trig_detected <= 1'b0;
-
-            if (trig_en) begin
-                case (trig_mode)
-                    2'b00: begin // ch1
-                        if (prev_sample1_valid) begin
-                            if (edge_sel == 1'b0) begin // rising
-                                if ((prev_sample1 < low_thr) && (adc_sample_in1 >= high_thr)) trig_detected <= 1'b1;
-                            end else begin // falling
-                                if ((prev_sample1 > high_thr) && (adc_sample_in1 <= low_thr)) trig_detected <= 1'b1;
-                            end
-                        end
+            // handle external trigger pulse (from trigger_detector)
+            if (trig_asserted_in && !armed) begin
+                if (acq_mode == 1'b0) begin
+                    // è§¦å‘é‡‡é›†æ¨¡å¼ï¼šå“åº”è§¦å‘ä¿¡å·ï¼Œä½†éœ€è¦æ£€æŸ¥æ˜¯å¦ready
+                    if (!req_pending_adc) begin  // åªæœ‰æ˜¾ç¤ºç«¯readyæ—¶æ‰é‡‡é›†
+                        armed <= 1'b1;
+                        bucket_idx <= {HDMI_X_W{1'b0}};
+                        sample_cnt <= 32'd0;
+                        cur_min1 <= adc_sample_in1;
+                        cur_max1 <= adc_sample_in1;
+                        cur_min2 <= adc_sample_in2;
+                        cur_max2 <= adc_sample_in2;
+                        since_idle_cnt <= 32'd0;
                     end
-                    2'b01: begin // ch2
-                        if (prev_sample2_valid) begin
-                            if (edge_sel == 1'b0) begin
-                                if ((prev_sample2 < low_thr) && (adc_sample_in2 >= high_thr)) trig_detected <= 1'b1;
-                            end else begin
-                                if ((prev_sample2 > high_thr) && (adc_sample_in2 <= low_thr)) trig_detected <= 1'b1;
-                            end
-                        end
-                    end
-                    2'b10: begin // any
-                        if (prev_sample1_valid) begin
-                            if (edge_sel == 1'b0) begin
-                                if ((prev_sample1 < low_thr) && (adc_sample_in1 >= high_thr)) trig_detected <= 1'b1;
-                            end else begin
-                                if ((prev_sample1 > high_thr) && (adc_sample_in1 <= low_thr)) trig_detected <= 1'b1;
-                            end
-                        end
-                        if (!trig_detected && prev_sample2_valid) begin
-                            if (edge_sel == 1'b0) begin
-                                if ((prev_sample2 < low_thr) && (adc_sample_in2 >= high_thr)) trig_detected <= 1'b1;
-                            end else begin
-                                if ((prev_sample2 > high_thr) && (adc_sample_in2 <= low_thr)) trig_detected <= 1'b1;
-                            end
-                        end
-                    end
-                    default: begin
-                        if (prev_sample1_valid) begin
-                            if (edge_sel == 1'b0) begin
-                                if ((prev_sample1 < low_thr) && (adc_sample_in1 >= high_thr)) trig_detected <= 1'b1;
-                            end else begin
-                                if ((prev_sample1 > high_thr) && (adc_sample_in1 <= low_thr)) trig_detected <= 1'b1;
-                            end
-                        end
-                    end
-                endcase
-            end
-
-            // ---------- debounce handling ----------
-            if (trig_detected) begin
-                if (trig_streak1 + 1'b1 >= TRIG_DEBOUNCE) begin
-                    trig_streak1 <= {TRIG_STREAK_W{1'b0}};
-                    trig_asserted <= 1'b1;
                 end else begin
-                    trig_streak1 <= trig_streak1 + 1'b1;
-                end
-            end else begin
-                trig_streak1 <= {TRIG_STREAK_W{1'b0}};
-            end
-
-            // If final trig asserted and not armed:
-            if (trig_asserted && !armed) begin
-                if ((acq_mode == 1'b0) && req_pending_adc) begin
-                    deferred_trigger <= 1'b1;
-                end else begin
+                    // è‡ªç”±é‡‡é›†æ¨¡å¼ï¼šæ­£å¸¸é€»è¾‘
                     armed <= 1'b1;
                     bucket_idx <= {HDMI_X_W{1'b0}};
                     cur_min1 <= adc_sample_in1;
@@ -328,9 +190,20 @@ module adc_data_send_to_display #(
             // auto-trigger behavior
             if (!armed && auto_trig_en) begin
                 if (since_idle_cnt >= AUTO_TIMEOUT_SAMPLES) begin
-                    if ((acq_mode == 1'b0) && req_pending_adc) begin
-                        deferred_trigger <= 1'b1;
+                    if (acq_mode == 1'b0) begin
+                        // è§¦å‘é‡‡é›†æ¨¡å¼ï¼šæ£€æŸ¥readyçŠ¶æ€
+                        if (!req_pending_adc) begin
+                            armed <= 1'b1;
+                            bucket_idx <= {HDMI_X_W{1'b0}};
+                            sample_cnt <= 32'd0;
+                            cur_min1 <= adc_sample_in1;
+                            cur_max1 <= adc_sample_in1;
+                            cur_min2 <= adc_sample_in2;
+                            cur_max2 <= adc_sample_in2;
+                            since_idle_cnt <= 32'd0;
+                        end
                     end else begin
+                        // è‡ªç”±é‡‡é›†æ¨¡å¼ï¼šæ­£å¸¸é€»è¾‘
                         armed <= 1'b1;
                         bucket_idx <= {HDMI_X_W{1'b0}};
                         cur_min1 <= adc_sample_in1;
@@ -345,21 +218,11 @@ module adc_data_send_to_display #(
                 end
             end
 
-            if (deferred_trigger && !req_pending_adc && !armed) begin
-                deferred_trigger <= 1'b0;
-                armed <= 1'b1;
-                bucket_idx <= {HDMI_X_W{1'b0}};
-                cur_min1 <= adc_sample_in1;
-                cur_max1 <= adc_sample_in1;
-                cur_min2 <= adc_sample_in2;
-                cur_max2 <= adc_sample_in2;
-                sample_cnt <= 32'd0;
-                since_idle_cnt <= 32'd0;
-            end
-
-            // ---------- aggregation ----------
-            if ((!req_pending_adc) || (acq_mode == 1'b1)) begin
-                if (armed) begin
+            // aggregation - ä¿®å¤æ—¶åºé€»è¾‘
+            if (armed) begin
+                // åœ¨è§¦å‘æ¨¡å¼ä¸‹ï¼Œåªæœ‰å½“req_pending_adcä¸º0æ—¶æ‰èšåˆæ•°æ®
+                // åœ¨è‡ªç”±æ¨¡å¼ä¸‹ï¼Œæ€»æ˜¯èšåˆæ•°æ®
+                if ((acq_mode == 1'b0 && !req_pending_adc) || (acq_mode == 1'b1)) begin
                     if (adc_sample_in1 < cur_min1) cur_min1 <= adc_sample_in1;
                     if (adc_sample_in1 > cur_max1) cur_max1 <= adc_sample_in1;
                     if (adc_sample_in2 < cur_min2) cur_min2 <= adc_sample_in2;
@@ -435,25 +298,10 @@ module adc_data_send_to_display #(
                     sample_cnt <= 32'd0;
                 end
             end
-
-            // update prev samples and mark valid (SINGLE place updates for prev_sample*_valid)
-            prev_sample1 <= adc_sample_in1;
-            prev_sample2 <= adc_sample_in2;
-
-            // If trigger_level was changed recently, clear valid flags this cycle; otherwise set valid when we have a stable trigger_level
-            if (prev_sample_valid_clear_flag) begin
-                prev_sample1_valid <= 1'b0;
-                prev_sample2_valid <= 1'b0;
-            end else begin
-                if (trigger_level_reg_valid) begin
-                    prev_sample1_valid <= 1'b1;
-                    prev_sample2_valid <= 1'b1;
-                end
-            end
         end
     end
 
-    // ---------- ¶ÁÓò: ºÏ²¢Í¬²½ + pending + switch ----------
+    // ---------- è¯»åŸŸ: åˆå¹¶åŒæ­¥ + pending + switch ----------
     always @(posedge dpram_rd_clk or negedge sys_rst_n) begin
         if (!sys_rst_n) begin
             write_bank_sync0_rd <= 1'b0;
@@ -496,7 +344,7 @@ module adc_data_send_to_display #(
         end
     end
 
-    // ---------- ¶ÁÓò: rd_addr pipeline ----------
+    // ---------- è¯»åŸŸ: rd_addr pipeline ----------
     wire [ADDR_W-1:0] rd_addr_base = (read_bank_active == 1'b0) ? PING_BASE : PONG_BASE;
     wire [ADDR_W-1:0] hdmi_x_ext = { {(ADDR_W - HDMI_X_W){1'b0}}, hdmi_x };
     wire [ADDR_W-1:0] rd_addr_next = rd_addr_base + hdmi_x_ext;
@@ -528,7 +376,7 @@ module adc_data_send_to_display #(
         end
     end
 
-    // ---------- ¶ÁÓò: output pipeline ----------
+    // ---------- è¯»åŸŸ: output pipeline ----------
     localparam integer LAST_STAGE = (RAM_OUTPUT_LATENCY > 0) ? RAM_OUTPUT_LATENCY - 1 : 0;
     integer kk2;
     always @(posedge dpram_rd_clk or negedge sys_rst_n) begin
