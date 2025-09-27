@@ -21,7 +21,7 @@ module nco_cordic #(
     // use 64-bit intermediate
     wire [31:0] phase_inc;
     wire [63:0] mul_tmp = (64'd0 + freq_hz) * (64'd0 + FULL);
-    assign phase_inc = (CLK_FREQ == 0) ? 32'd0 : (mul_tmp / CLK_FREQ);
+    assign phase_inc = (CLK_FREQ == 0) ? 32'd0 : (mul_tmp / (CLK_FREQ/2));
 
     reg [31:0] phase_acc; // keep modulo FULL
 

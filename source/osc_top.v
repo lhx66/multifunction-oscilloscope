@@ -79,6 +79,7 @@ wire [11:0] trigger_level_in;
 wire acq_mode;
 wire edge_sel;
 wire [1:0] trig_mode;
+wire fftspring_on;
 wire [1:0]  ch1_gain_change = gain_offset_change[7:6];// 00不变,01增加,10减少
 wire [1:0]  ch2_gain_change = gain_offset_change[5:4];
 wire [1:0]  ch1_offset_change = gain_offset_change[3:2];
@@ -137,10 +138,35 @@ dds dds_m0(
     .da_data(da_data)        //输出给DA的数据
 );
 
+wire signed [31:0] phasediff;
+wire phasediff_valid_o;
+reg signed [11:0] adc1_signed;
+reg signed [11:0] adc2_signed;
+always @(posedge adc_base_clk1 or negedge sys_rst_n) begin
+    if(~sys_rst_n) begin
+        adc1_signed <= 12'd0;
+        adc2_signed <= 12'd0;
+    end else begin
+        adc1_signed <= adc_base_data1 ^ 12'h800;
+        adc2_signed <= adc_base_data2 ^ 12'h800;
+    end
+end
+assign adc_signed = adc_base_data1 - 12'd2048;
+phase_diff #(
+    .sample_rate(65_000_000)
+) phase_diff_m0(
+    .rst_n(sys_rst_n),
+    .data_clk(adc_base_clk1),
+    .data1(adc1_signed),
+    .data2(adc2_signed),
+    .freq_hz(32'd5_000),
+    .phasediff(phasediff),
+    .phasediff_valid_o(phasediff_valid_o)
+);
+
 // ------------------------------------------------------
 // command_control 实例：负责串口接收命令、返回数据
 // ------------------------------------------------------
-wire fftspring_on;
 command_control command_control_m0 (
     .clk            (sys_clk),
     .rst_n          (sys_rst_n),
@@ -154,7 +180,8 @@ command_control command_control_m0 (
     .edge_sel(edge_sel),//0 = 上升沿触发, 1 = 下降沿触发
     .trig_mode(trig_mode),// 00:ch1, 01:ch2, 10:any
     .gain_offset_change(gain_offset_change),
-    .fftspring_on(fftspring_on)
+    .fftspring_on(fftspring_on),//瀑布图开关
+    .phasediff(phasediff)
 );
 
 

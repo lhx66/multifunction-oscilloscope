@@ -3,7 +3,7 @@
 `timescale 1ns/1ps
 module real_to_complex_mixer #(
     parameter integer P_W = 44,            // product width (12 + 32)
-    parameter integer OUT_W = 44,          // output width, can be up to P_W (44)
+    parameter integer OUT_W = 28,          // output width, can be up to P_W (44)
     parameter integer MULT_LATENCY = 3,    // multiplier latency (cycles)
     parameter integer TRUNC_MODE = 0       // 0 = LOW_WITH_SAT, 1 = HIGH_NO_SAT
 )(
@@ -112,20 +112,21 @@ module real_to_complex_mixer #(
         end
     endfunction
 
-    function [OUT_W-1:0] take_high;
+        function [OUT_W-1:0] take_high;
         input [P_W-1:0] val;
-        integer msb_index;
         reg [OUT_W-1:0] tmp_ext;
         begin
             if (OUT_W >= P_W) begin
+                // sign-extend val up to OUT_W
                 tmp_ext = {{(OUT_W-P_W){val[P_W-1]}}, val};
                 take_high = tmp_ext;
             end else begin
-                msb_index = P_W - OUT_W;
-                take_high = val[P_W-1:msb_index];
+                // use constant part-select (both P_W and OUT_W are parameters)
+                take_high = val[P_W-1 : P_W-OUT_W];
             end
         end
     endfunction
+
 
     // --------------------------
     // final pipeline stage: apply truncation/saturation and register outputs

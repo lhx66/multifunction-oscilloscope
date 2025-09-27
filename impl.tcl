@@ -1126,3 +1126,24 @@ dev_map
 pnr 
 report_timing 
 gen_bit_stream 
+add_design "C:/Users/lhx/Desktop/lan_osc/source/phase_calculator/mean_calculator.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/phase_calculator/nco_cordic_sin_cos.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/phase_calculator/phase_diff.v"
+add_design "C:/Users/lhx/Desktop/lan_osc/source/phase_calculator/real_to_complex_mixer.v"
+add_design C:/Users/lhx/Desktop/lan_osc/ipcore/adder44/adder44.idf
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module phase_diff
+remove_design -force -verilog "C:/Users/lhx/Desktop/lan_osc/source/phase_diff.v"
+remove_design -verilog "C:/Users/lhx/Desktop/lan_osc/source/nco_cordic_sin_cos.v"
+remove_design -verilog "C:/Users/lhx/Desktop/lan_osc/source/real_to_complex_mixer.v"
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module simple_averager
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module phase_diff
+set_arch -family Logos2 -device PG2L200H -speedgrade -6 -package FBB676
+compile -system_verilog -top_module osc_top
+synthesize -dir {E:/pango/PDS_2022.2-SP6.4/syn/bin/synplify_pro.exe} -ads -selected_syn_tool_opt 2 
+dev_map 
+pnr 
+report_timing 
+gen_bit_stream 

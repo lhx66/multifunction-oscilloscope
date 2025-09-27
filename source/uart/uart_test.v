@@ -10,7 +10,8 @@ module command_control(
     output reg edge_sel,//0 = 上升沿触发, 1 = 下降沿触发
     output reg [1:0] trig_mode,// 00:ch1, 01:ch2, 10:any
     output reg [7:0] gain_offset_change, //{ch1_gain_change,ch2_gain_change,ch1_offset_change,ch2_offset_change}
-    output reg fftspring_on
+    output reg fftspring_on,
+    output reg phasediff
 );
 
 parameter                        CLK_FRE  = 50;//Mhz
@@ -91,7 +92,7 @@ begin
 			begin
 				tx_data_valid <= 1'b0;
 			end
-			else if(wait_cnt >= CLK_FRE * 10_00) // 避免上位机发送命令太快
+			else if(wait_cnt >= CLK_FRE * 10_000) // 避免上位机发送命令太快
 				state <= IDLE;
 		end
 		default:
@@ -202,7 +203,8 @@ always @ (posedge clk or negedge rst_n) begin
                 receive_data <= 0; end//fft瀑布图开关
 
                 default:begin
-                send_start <= 1'b0;  gain_offset_change <= 8'd0;
+                gain_offset_change <= 8'd0;
+                send_data <= {"[phase]:",phasediff,16'h0d0a};send_start <= 1'b1;  
                 end     
             endcase
     end

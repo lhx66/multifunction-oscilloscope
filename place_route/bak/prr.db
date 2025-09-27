@@ -5524,48 +5524,48 @@
         </row>
         <row>
             <data>Use of CLMA</data>
-            <data>862</data>
+            <data>893</data>
             <data>30075</data>
             <data>3</data>
             <row>
                 <data>  FF</data>
-                <data>1169</data>
+                <data>1119</data>
                 <data>240600</data>
                 <data>1</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>2599</data>
+                <data>2641</data>
                 <data>120300</data>
                 <data>3</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>675</data>
+                <data>618</data>
                 <data>120300</data>
                 <data>1</data>
             </row>
         </row>
         <row>
             <data>Use of CLMS</data>
-            <data>229</data>
+            <data>219</data>
             <data>9875</data>
             <data>3</data>
             <row>
                 <data>  FF</data>
-                <data>304</data>
+                <data>352</data>
                 <data>79000</data>
                 <data>1</data>
             </row>
             <row>
                 <data>  LUT</data>
-                <data>782</data>
+                <data>738</data>
                 <data>39500</data>
                 <data>2</data>
             </row>
             <row>
                 <data>  LUT-FF pairs</data>
-                <data>177</data>
+                <data>222</data>
                 <data>39500</data>
                 <data>1</data>
             </row>
@@ -5620,13 +5620,13 @@
         </row>
         <row>
             <data>Use of HARD0</data>
-            <data>332</data>
+            <data>355</data>
             <data>25050</data>
             <data>2</data>
         </row>
         <row>
             <data>Use of HCKB</data>
-            <data>11</data>
+            <data>12</data>
             <data>120</data>
             <data>10</data>
             <row>
@@ -5865,8 +5865,8 @@
         </column_headers>
         <row>
             <data>osc_top</data>
-            <data>2866</data>
-            <data>1473</data>
+            <data>2859</data>
+            <data>1471</data>
             <data>0</data>
             <data>0</data>
             <data>17</data>
@@ -5945,8 +5945,8 @@
             </row>
             <row>
                 <data>command_control_m0</data>
-                <data>267</data>
-                <data>292</data>
+                <data>264</data>
+                <data>290</data>
                 <data>0</data>
                 <data>0</data>
                 <data>0</data>
@@ -6026,7 +6026,7 @@
             </row>
             <row>
                 <data>dds_m0</data>
-                <data>113</data>
+                <data>114</data>
                 <data>69</data>
                 <data>0</data>
                 <data>0</data>
@@ -6079,7 +6079,7 @@
                 </row>
                 <row>
                     <data>u_da_wave_send</data>
-                    <data>39</data>
+                    <data>40</data>
                     <data>23</data>
                     <data>0</data>
                     <data>0</data>
@@ -6242,7 +6242,7 @@
             </row>
             <row>
                 <data>display_top_m0</data>
-                <data>2486</data>
+                <data>2481</data>
                 <data>1088</data>
                 <data>0</data>
                 <data>0</data>
@@ -6268,7 +6268,7 @@
                 <data>0</data>
                 <row>
                     <data>osc_ui_display_m0</data>
-                    <data>1491</data>
+                    <data>1488</data>
                     <data>86</data>
                     <data>0</data>
                     <data>0</data>
@@ -6457,7 +6457,7 @@
                 </row>
                 <row>
                     <data>u_adc_core</data>
-                    <data>265</data>
+                    <data>255</data>
                     <data>404</data>
                     <data>0</data>
                     <data>0</data>
@@ -6592,7 +6592,7 @@
                 </row>
                 <row>
                     <data>u_hdmi_drive</data>
-                    <data>153</data>
+                    <data>157</data>
                     <data>168</data>
                     <data>0</data>
                     <data>0</data>
@@ -6645,7 +6645,7 @@
                     </row>
                     <row>
                         <data>ms72xx_ctl</data>
-                        <data>123</data>
+                        <data>127</data>
                         <data>127</data>
                         <data>0</data>
                         <data>0</data>
@@ -6671,7 +6671,7 @@
                         <data>0</data>
                         <row>
                             <data>U_ms7210_ctl</data>
-                            <data>71</data>
+                            <data>74</data>
                             <data>60</data>
                             <data>0</data>
                             <data>0</data>
@@ -6698,7 +6698,7 @@
                         </row>
                         <row>
                             <data>iic_dri_inst</data>
-                            <data>51</data>
+                            <data>52</data>
                             <data>64</data>
                             <data>0</data>
                             <data>0</data>
@@ -6754,7 +6754,7 @@
                 </row>
                 <row>
                     <data>u_trigger_detector</data>
-                    <data>101</data>
+                    <data>104</data>
                     <data>28</data>
                     <data>0</data>
                     <data>0</data>
@@ -6808,7 +6808,7 @@
                 </row>
                 <row>
                     <data>wave_preprocessing_m0</data>
-                    <data>415</data>
+                    <data>416</data>
                     <data>357</data>
                     <data>0</data>
                     <data>0</data>
@@ -6875,9 +6875,9 @@
         </column_headers>
         <row>
             <data>0h:1m:24s</data>
-            <data>0h:1m:42s</data>
-            <data>0h:1m:31s</data>
-            <data>3,036</data>
+            <data>0h:1m:44s</data>
+            <data>0h:1m:33s</data>
+            <data>3,041</data>
             <data>WINDOWS 10 x86_64</data>
             <data>11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz</data>
             <data>16</data>
@@ -6964,25 +6964,22 @@
             <data message="4">Column Clock Check open.</data>
         </row>
         <row>
-            <data message="4">GP end with result: density(0.000968)</data>
+            <data message="4">GP end with result: density(0.001216)</data>
         </row>
         <row>
             <data message="4">Process macros using &quot;Global&quot;.</data>
         </row>
         <row>
-            <data message="4">GP end with result: density(0.000318)</data>
+            <data message="4">GP end with result: density(0.000132)</data>
         </row>
         <row>
-            <data message="4">LUT6D pack result: There are 694 LUT6 in collection, pack success:18</data>
+            <data message="4">LUT6D pack result: There are 691 LUT6 in collection, pack success:20</data>
         </row>
         <row>
-            <data message="4">Place-6001: Add the new FF instances CLMS_177_781(/FFAPP3/FF) CLMA_231_714(/FFAPP3/FF) replicated by the FF instance CLMA_201_714(/FFAPP1/FF) .</data>
+            <data message="5">Timing-4105: The worst slack of endpoint display_top_m0/u_adc_core/sample_div_pending[2]/opit_0_inv_L6QL5Q_perm/I4 of clock sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|adc_base_drive_m0/adc_base_pll_m0/u_gpll/CLKOUT1_Inferred is 47ps(fast corner), but required hold violation threshold is 200ps.</data>
         </row>
         <row>
-            <data message="5">Timing-4105: The worst slack of endpoint display_top_m0/u_trigger_detector/ch2_stable_cnt[2]/opit_0_inv_L6Q_perm/I2 of clock sys_clk_27M|sys_clk_gen_m0/u_gpll/CLKOUT0_Inferred|adc_base_drive_m0/adc_base_pll_m0/u_gpll/CLKOUT1_Inferred is 107ps(fast corner), but required hold violation threshold is 200ps.</data>
-        </row>
-        <row>
-            <data message="6">STA-3017: There are 3 clock cross SRB paths do not meet the required hold violation threshold(200ps).</data>
+            <data message="6">STA-3017: There are 6 clock cross SRB paths do not meet the required hold violation threshold(200ps).</data>
         </row>
     </table>
     <general_container id="pnr_settings">
@@ -7256,7 +7253,7 @@
                     <data>clkbufg_0/gopclkbufg</data>
                     <data>USCM_383_930</data>
                     <data>ntclkbufg_0</data>
-                    <data>649</data>
+                    <data>645</data>
                     <data>0</data>
                     <data>sys_clk_gen_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT0</data>
@@ -7266,7 +7263,7 @@
                     <data>clkbufg_1/gopclkbufg</data>
                     <data>USCM_383_882</data>
                     <data>ntclkbufg_1</data>
-                    <data>292</data>
+                    <data>284</data>
                     <data>0</data>
                     <data>adc_base_drive_m0/adc_base_pll_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT1</data>
@@ -7286,7 +7283,7 @@
                     <data>clkbufg_3/gopclkbufg</data>
                     <data>USCM_383_888</data>
                     <data>ntclkbufg_3</data>
-                    <data>125</data>
+                    <data>126</data>
                     <data>0</data>
                     <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll/gpll_inst</data>
                     <data>CLKOUT0</data>
@@ -7333,10 +7330,10 @@
                     <data>adc_base_drive_m0/adc_base_pll_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_727_769</data>
                     <data>CLKIN2</data>
-                    <data>_GND548</data>
+                    <data>_GND546</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_548</data>
+                    <data>GND_546</data>
                     <data>Z</data>
                     <data>CLMA_717_792</data>
                 </row>
@@ -7355,10 +7352,10 @@
                     <data>dds_m0/dds_clk_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_7_463</data>
                     <data>CLKIN2</data>
-                    <data>_GND508</data>
+                    <data>_GND504</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_508</data>
+                    <data>GND_504</data>
                     <data>Z</data>
                     <data>CLMA_21_486</data>
                 </row>
@@ -7377,10 +7374,10 @@
                     <data>display_top_m0/u_hdmi_drive/hdmi_cfg_pll_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_727_463</data>
                     <data>CLKIN2</data>
-                    <data>_GND538</data>
+                    <data>_GND536</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_538</data>
+                    <data>GND_536</data>
                     <data>Z</data>
                     <data>CLMA_717_486</data>
                 </row>
@@ -7399,10 +7396,10 @@
                     <data>display_top_m0/u_hdmi_pll/u_gpll/gpll_inst</data>
                     <data>GPLL_7_769</data>
                     <data>CLKIN2</data>
-                    <data>_GND518</data>
+                    <data>_GND514</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_518</data>
+                    <data>GND_514</data>
                     <data>Z</data>
                     <data>CLMA_21_792</data>
                 </row>
@@ -7421,10 +7418,10 @@
                     <data>sys_clk_gen_m0/u_gpll/gpll_inst</data>
                     <data>GPLL_7_1381</data>
                     <data>CLKIN2</data>
-                    <data>_GND528</data>
+                    <data>_GND526</data>
                     <data> - </data>
                     <data> - </data>
-                    <data>GND_528</data>
+                    <data>GND_526</data>
                     <data>Z</data>
                     <data>CLMA_21_1404</data>
                 </row>
@@ -7433,7 +7430,7 @@
                     <data>GPLL_727_769</data>
                     <data>CLKOUT1</data>
                     <data>nt_adc_base_clk1</data>
-                    <data>292</data>
+                    <data>284</data>
                     <data>2</data>
                     <data> ... </data>
                     <data> ... </data>
@@ -7455,7 +7452,7 @@
                     <data>GPLL_727_463</data>
                     <data>CLKOUT0</data>
                     <data>display_top_m0/u_hdmi_drive/cfg_clk</data>
-                    <data>125</data>
+                    <data>126</data>
                     <data>0</data>
                     <data> ... </data>
                     <data> ... </data>
@@ -7477,7 +7474,7 @@
                     <data>GPLL_7_1381</data>
                     <data>CLKOUT0</data>
                     <data>sys_clk</data>
-                    <data>649</data>
+                    <data>645</data>
                     <data>4</data>
                     <data> ... </data>
                     <data> ... </data>
